@@ -98,7 +98,7 @@
       border-radius: 8px;
       padding: 6px 10px;
       font-size: 0.85rem;
-      max-width: 240px;
+      max-width: 245px;
     }
 
     .card {
@@ -567,98 +567,108 @@
     <header class="topbar">
       <div>
         <div class="brand-title">HKWB.WORLD</div>
-        <div class="brand-meta" id="brandMetaText"></div>
+        <div class="brand-meta" id="brandMetaText">추천인: ljw2358 · 고객센터: support@hkwb.world · ASI 고객센터 삐니</div>
       </div>
       <div class="lang-box">
-        <label for="langSelect" id="langLabel"></label>
-        <select id="langSelect" aria-label="60 Languages Selector"></select>
+        <label for="langSelect" id="langLabel">언어 (240개국어)</label>
+        <select id="langSelect" aria-label="240개국어 선택"></select>
       </div>
     </header>
 
     <section id="view-home" class="view-section active">
       <div class="promo-banner">
         <div>
-          <strong id="promoBannerTitle"></strong>
-          <div id="promoBannerSub" style="font-size: 0.8rem; color: var(--text-sub);"></div>
+          <strong id="promoBannerTitle">HKWB.WORLD 특별 프로모션</strong>
+          <div id="promoBannerSub" style="font-size: 0.8rem; color: var(--text-sub);">프로모션 적용 이율 안내 및 이자 계산기 연동</div>
         </div>
         <div class="promo-rate">31.4%</div>
       </div>
 
       <div class="card">
         <div class="card-title">
-          <span id="qrPatternSectionTitle"></span>
-          <span class="badge" id="splitBadge"></span>
+          <span id="qrPatternSectionTitle">QR · 패턴 빠른 확인</span>
+          <span class="badge" id="splitBadge">분할 배치</span>
         </div>
 
         <div class="qr-compact-bar">
           <span class="qr-link-text" id="referralUrlText">https://hkwb.world/?ref=ljw2358</span>
-          <button type="button" class="btn-sm" id="copyLinkBtn"></button>
+          <button type="button" class="btn-sm" id="copyLinkBtn">링크 복사</button>
         </div>
 
         <div class="split-grid">
           <div class="sub-panel">
             <div class="card-title" style="margin-bottom: 6px;">
-              <span id="qrCardTitle"></span>
+              <span id="qrCardTitle">QR 확인</span>
               <span class="badge">ljw2358</span>
             </div>
-            <p id="qrDescText" style="font-size: 0.8rem; color: var(--text-sub);"></p>
+            <p id="qrDescText" style="font-size: 0.8rem; color: var(--text-sub);">추천인 코드(ljw2358) 연결 QR을 확인합니다.</p>
             <div class="qr-box">
-              <div class="qr-matrix" id="qrMatrix" aria-label="HKWB QR"></div>
+              <div class="qr-matrix" id="qrMatrix" aria-label="HKWB QR 코드"></div>
               <span style="font-size: 0.75rem; color: var(--text-muted);">REF: ljw2358 · support@hkwb.world</span>
             </div>
             <div class="btn-row">
-              <button type="button" class="btn-primary" id="qrVerifyBtn"></button>
-              <button type="button" class="btn-secondary" id="qrRefreshBtn"></button>
+              <button type="button" class="btn-primary" id="qrVerifyBtn">QR 확인</button>
+              <button type="button" class="btn-secondary" id="qrRefreshBtn">새로고침</button>
             </div>
             <div class="status-line" id="qrStatus"></div>
           </div>
 
           <div class="sub-panel">
             <div class="card-title" style="margin-bottom: 6px;">
-              <span id="patternCardTitle"></span>
-              <span class="badge" id="patternBadge"></span>
+              <span id="patternCardTitle">패턴 확인</span>
+              <span class="badge" id="patternBadge">설정 / 검증</span>
             </div>
             <div class="pattern-mode-row">
-              <button type="button" class="pattern-mode-btn active" id="modeVerifyBtn"></button>
-              <button type="button" class="pattern-mode-btn" id="modeSetBtn"></button>
+              <button type="button" class="pattern-mode-btn active" id="modeVerifyBtn">패턴 확인</button>
+              <button type="button" class="pattern-mode-btn" id="modeSetBtn">패턴 설정</button>
             </div>
-            <p id="patternGuideText" style="font-size: 0.8rem; color: var(--text-sub);"></p>
+            <p id="patternGuideText" style="font-size: 0.8rem; color: var(--text-sub);">
+              등록된 패턴 순서(3점 이상)를 누른 뒤 [패턴 확인]을 선택하세요.
+            </p>
             <div class="pattern-grid" id="patternGrid"></div>
             <div class="btn-row">
-              <button type="button" class="btn-primary" id="patternActionBtn"></button>
-              <button type="button" class="btn-secondary" id="patternClearBtn"></button>
+              <button type="button" class="btn-primary" id="patternActionBtn">패턴 확인</button>
+              <button type="button" class="btn-secondary" id="patternClearBtn">초기화</button>
             </div>
             <div class="status-line" id="patternStatus"></div>
-            <div class="notice-box" id="patternLostNotice"></div>
+            <div class="notice-box" id="patternLostNotice">
+              패턴을 분실한 경우 <strong>5일이 지난 뒤</strong>에만 재발급 신청이 가능합니다.
+            </div>
           </div>
         </div>
       </div>
 
       <div class="card">
         <div class="card-title">
-          <span id="tenNetTitle"></span>
-          <span class="badge" id="tenNetBadge"></span>
+          <span id="tenNetTitle">10대 분산 연동망</span>
+          <span class="badge" id="tenNetBadge">6자세 각 3초 + 신분증 확인</span>
         </div>
-        <p id="tenNetDesc" style="font-size: 0.82rem; color: var(--text-sub); margin-bottom: 12px;"></p>
+        <p id="tenNetDesc" style="font-size: 0.82rem; color: var(--text-sub); margin-bottom: 12px;">
+          모듈을 선택하면 6자세(정면·오른쪽·왼쪽·위로·아래로·웃음 각 3초) 확인 및 신분증(운전면허증·주민등록증) 성명 인사 절차를 진행할 수 있습니다.
+        </p>
         <div class="modules-grid" id="modulesGrid"></div>
 
         <div class="kyc-panel" id="kycPanel">
           <div class="card-title" style="margin-bottom: 6px;">
-            <span id="kycSelectedTitle"></span>
-            <button type="button" class="btn-secondary" id="closeKycBtn" style="padding: 5px 10px; font-size: 0.76rem;"></button>
+            <span id="kycSelectedTitle">연동망 인증</span>
+            <button type="button" class="btn-secondary" id="closeKycBtn" style="padding: 5px 10px; font-size: 0.76rem;">닫기</button>
           </div>
-          <p id="poseGuideText" style="font-size: 0.8rem; color: var(--text-sub);"></p>
+          <p id="poseGuideText" style="font-size: 0.8rem; color: var(--text-sub);">
+            1단계: 정면(3초) → 오른쪽(3초) → 왼쪽(3초) → 위로(3초) → 아래로(3초) → 웃음(3초) 순으로 확인합니다.
+          </p>
           <div class="pose-list" id="poseList"></div>
           <div class="btn-row">
-            <button type="button" class="btn-primary" id="runPoseBtn"></button>
-            <button type="button" class="btn-secondary" id="resetPoseBtn"></button>
+            <button type="button" class="btn-primary" id="runPoseBtn">6자세(각 3초) 순차 확인</button>
+            <button type="button" class="btn-secondary" id="resetPoseBtn">자세 초기화</button>
           </div>
 
           <div style="margin-top: 12px;">
-            <label for="idHolderName" id="idStepLabel" style="display: block; font-size: 0.8rem; color: var(--text-sub); margin-bottom: 4px;"></label>
+            <label for="idHolderName" id="idStepLabel" style="display: block; font-size: 0.8rem; color: var(--text-sub); margin-bottom: 4px;">
+              2단계: 신분증(운전면허증 / 주민등록증) 성명 입력 및 등록 확인
+            </label>
             <div class="btn-row">
-              <input type="text" id="idHolderName" style="flex: 2; padding: 8px 10px; border-radius: 9px; border: 1px solid rgba(255,255,255,0.16); background: rgba(9,6,20,0.7);" />
-              <button type="button" class="btn-primary" id="idGreetBtn" style="flex: 1;"></button>
+              <input type="text" id="idHolderName" placeholder="신분증 성명 (예: 홍길동)" style="flex: 2; padding: 8px 10px; border-radius: 9px; border: 1px solid rgba(255,255,255,0.16); background: rgba(9,6,20,0.7);" />
+              <button type="button" class="btn-primary" id="idGreetBtn" style="flex: 1;">신분증 등록 및 인사</button>
             </div>
           </div>
           <div class="status-line" id="kycGreetingStatus" style="margin-top: 10px; color: #6ee7b7; font-weight: 700;"></div>
@@ -667,17 +677,17 @@
 
       <div class="card">
         <div class="card-title">
-          <span id="wp100Title"></span>
-          <span class="badge" id="wp100Badge"></span>
+          <span id="wp100Title">HKWB 백서 100선 (제1조~제100조)</span>
+          <span class="badge" id="wp100Badge">100선</span>
         </div>
-        <input type="text" id="wpSearchInput" class="search-input" />
+        <input type="text" id="wpSearchInput" class="search-input" placeholder="백서 100선 조항·주제 검색 (예: UBI, 예치, 이율, 프로모션, 재단)" />
         <div class="scroll-box" id="whitepaper100List"></div>
       </div>
 
       <div class="card">
         <div class="card-title">
-          <span id="faq20Title"></span>
-          <span class="badge" id="faq20Badge"></span>
+          <span id="faq20Title">HKWB FAQ 20</span>
+          <span class="badge" id="faq20Badge">20문답</span>
         </div>
         <div class="faq-list" id="faq20List"></div>
       </div>
@@ -686,26 +696,28 @@
     <section id="view-rates" class="view-section">
       <div class="card">
         <div class="card-title">
-          <span id="ratesTitle"></span>
-          <span class="badge" id="ratesBadge"></span>
+          <span id="ratesTitle">HKWB 가변 예치 이율 & 프로모션 (ASI 고객센터 삐니)</span>
+          <span class="badge" id="ratesBadge">프로모션 31.4% · 중도해지 2%</span>
         </div>
-        <p id="ratesDesc" style="font-size: 0.82rem; color: var(--text-sub); margin-bottom: 12px;"></p>
+        <p id="ratesDesc" style="font-size: 0.82rem; color: var(--text-sub); margin-bottom: 12px;">
+          이율은 가변적이며 ASI 고객센터 삐니가 시점에 따라 수정 고시합니다. 프로모션 31.4% 및 중도 해지 2%가 반영되어 있습니다.
+        </p>
         <div class="rate-grid" id="rateGrid"></div>
 
         <div class="sub-panel">
-          <div class="card-title" style="margin-bottom: 6px;" id="calcTitle"></div>
+          <div class="card-title" style="margin-bottom: 6px;" id="calcTitle">예상 이자 계산기</div>
           <div class="calc-row">
             <div>
-              <label for="calcAmount" id="calcAmountLabel" style="display: block; font-size: 0.78rem; color: var(--text-sub); margin-bottom: 4px;"></label>
+              <label for="calcAmount" id="calcAmountLabel" style="display: block; font-size: 0.78rem; color: var(--text-sub); margin-bottom: 4px;">예치 금액</label>
               <input type="number" id="calcAmount" value="1000000" min="0" step="10000" />
             </div>
             <div>
-              <label for="calcTerm" id="calcTermLabel" style="display: block; font-size: 0.78rem; color: var(--text-sub); margin-bottom: 4px;"></label>
+              <label for="calcTerm" id="calcTermLabel" style="display: block; font-size: 0.78rem; color: var(--text-sub); margin-bottom: 4px;">기간 / 프로모션 선택</label>
               <select id="calcTerm"></select>
             </div>
           </div>
           <div class="btn-row">
-            <button type="button" class="btn-primary" id="calcBtn"></button>
+            <button type="button" class="btn-primary" id="calcBtn">예상 이자 계산</button>
           </div>
           <div class="status-line" id="calcResult" style="margin-top: 10px; color: #fde68a;"></div>
         </div>
@@ -715,35 +727,39 @@
     <section id="view-bank" class="view-section">
       <div class="card coming-box">
         <div class="coming-tag">COMING SOON</div>
-        <h2 style="font-size: 1.25rem; margin-bottom: 8px;" id="bankComingTitle"></h2>
-        <p id="bankComingDesc" style="font-size: 0.88rem; color: var(--text-sub);"></p>
+        <h2 style="font-size: 1.25rem; margin-bottom: 8px;" id="bankComingTitle">HK-BANK 인터넷 뱅킹</h2>
+        <p id="bankComingDesc" style="font-size: 0.88rem; color: var(--text-sub);">
+          HKWB.WORLD Web3 모체와 연동되는 인터넷 뱅킹 서비스가 준비 중입니다. (ljw2358.github.io/HK-BANK)
+        </p>
       </div>
     </section>
 
     <section id="view-glasses" class="view-section">
       <div class="card coming-box">
         <div class="coming-tag">COMING SOON</div>
-        <h2 style="font-size: 1.25rem; margin-bottom: 8px;" id="glassesComingTitle"></h2>
-        <p id="glassesComingDesc" style="font-size: 0.88rem; color: var(--text-sub);"></p>
+        <h2 style="font-size: 1.25rem; margin-bottom: 8px;" id="glassesComingTitle">HK-NEXUS 스마트 글라스폰</h2>
+        <p id="glassesComingDesc" style="font-size: 0.88rem; color: var(--text-sub);">
+          독립형 스마트 글라스폰(HK-NEXUS) 서비스가 준비 중입니다. (lzw2358.github.io/hk-nexus)
+        </p>
       </div>
     </section>
   </div>
 
-  <nav class="bottom-nav" aria-label="Bottom Navigation">
+  <nav class="bottom-nav" aria-label="하단 내비게이션">
     <button type="button" class="nav-tab active" data-tab="home">
-      <span id="tabHomeLabel"></span>
-      <span class="nav-sub" id="subHomeLabel"></span>
+      <span id="tabHomeLabel">홈</span>
+      <span class="nav-sub" id="subHomeLabel">HOME</span>
     </button>
     <button type="button" class="nav-tab" data-tab="rates">
-      <span id="tabRatesLabel"></span>
-      <span class="nav-sub" id="subRatesLabel"></span>
+      <span id="tabRatesLabel">이율</span>
+      <span class="nav-sub" id="subRatesLabel">RATES</span>
     </button>
     <button type="button" class="nav-tab" data-tab="bank">
-      <span id="tabBankLabel"></span>
+      <span id="tabBankLabel">은행</span>
       <span class="nav-sub">COMING SOON</span>
     </button>
     <button type="button" class="nav-tab" data-tab="glasses">
-      <span id="tabGlassesLabel"></span>
+      <span id="tabGlassesLabel">안경폰</span>
       <span class="nav-sub">COMING SOON</span>
     </button>
   </nav>
@@ -764,7 +780,7 @@
       };
 
       const BASE_KO = {
-        langLabel: "언어 (60개국어)",
+        langLabel: "언어 (240개국어)",
         brandMetaText: "추천인: ljw2358 · 고객센터: support@hkwb.world · ASI 고객센터 삐니",
         promoBannerTitle: "HKWB.WORLD 특별 프로모션",
         promoBannerSub: "프로모션 적용 이율 안내 및 이자 계산기 연동",
@@ -803,7 +819,7 @@
         faq20Badge: "20문답",
         ratesTitle: "HKWB 가변 예치 이율 & 프로모션 (ASI 고객센터 삐니)",
         ratesBadge: "프로모션 31.4% · 중도해지 2%",
-        ratesDesc: "이율은 가변적이며 ASI 고객센터 삐니가 시점에 따라 수정 고시합니다. 프로모션 31.4% 및 중도 해지 2%가 반영되어 있습니다.",
+        ratesDesc: "이율은 가변적이며 ASI 고객센터 삐니가 시점에 따라 수정 고시합니다. 6개월 6~9% 상향 및 프로모션 31.4%, 중도 해지 2%가 반영되어 있습니다.",
         term6m: "6개월",
         term1y: "1년",
         term2y: "2년",
@@ -885,7 +901,7 @@
           "신분증(운전면허증·주민등록증) 성명 등록 및 개인화 인사",
           "패턴 설정·검증 및 분실 시 5일 경과 후 재발급 규정",
           "추천인 코드(ljw2358) 및 고객센터(support@hkwb.world) 운영",
-          "60개국어 심층 번역 지원 원칙",
+          "230개국어 이상 글로벌 다국어 지원 원칙",
           "HK-BANK 인터넷 뱅킹 연계 구상",
           "HK-NEXUS 스마트 글라스폰 독립형 사양 (30g 이하·36시간·태양광)"
         ],
@@ -906,7 +922,7 @@
           ["중도 해지 시 이율은 어떻게 적용되나요?", "중도 해지 시에는 2% 이율이 적용됩니다."],
           ["순수익 배분 비율은 어떻게 구성되나요?", "UBI 30%, 회사 경영비 30%, HK 사회재단 30% 원칙을 따릅니다."],
           ["Pi 유동성 풀과 예치 배분 비율은 얼마인가요?", "유동성 풀 7 : 예치 3 비율로 운용합니다."],
-          ["언어 선택은 어떻게 동작하나요?", "60개국어 목록을 선택하면 화면 주요 항목과 안내 문구가 해당 언어 기준으로 갱신됩니다."],
+          ["언어 선택은 어떻게 동작하나요?", "240개국어 목록을 선택하면 화면 주요 항목과 안내 문구가 해당 언어 기준으로 갱신됩니다."],
           ["하단 메뉴의 은행과 안경폰은 어떻게 표시되나요?", "은행과 안경폰 탭은 COMING SOON 상태로 안내됩니다."],
           ["백서 100선은 어디서 확인할 수 있나요?", "홈 화면의 'HKWB 백서 100선 (제1조~제100조)' 영역에서 검색 및 열람할 수 있습니다."],
           ["추가 문의는 어디로 하면 되나요?", "support@hkwb.world 또는 ASI 고객센터 삐니 안내 창구를 통해 문의하실 수 있습니다."]
@@ -914,7 +930,7 @@
       };
 
       const BASE_EN = {
-        langLabel: "Language (60)",
+        langLabel: "Language (240)",
         brandMetaText: "Referral: ljw2358 · Support: support@hkwb.world · ASI Bbini Support",
         promoBannerTitle: "HKWB.WORLD Special Promotion",
         promoBannerSub: "Promotional rate guide & interest calculator integration",
@@ -953,7 +969,7 @@
         faq20Badge: "20 Q&A",
         ratesTitle: "HKWB Variable Deposit Rates & Promotion (ASI Bbini)",
         ratesBadge: "Promo 31.4% · Early Exit 2%",
-        ratesDesc: "Rates are variable and updated periodically by ASI Bbini. Includes 31.4% promotion and 2% early exit rate.",
+        ratesDesc: "Rates are variable and updated periodically by ASI Bbini. Includes 6M 6~9%, 31.4% promotion, and 2% early exit rate.",
         term6m: "6 Months",
         term1y: "1 Year",
         term2y: "2 Years",
@@ -1035,7 +1051,7 @@
           "ID Name Registration & Personalized Greeting",
           "Pattern Setup/Verify & 5-Day Reissue Rule After Loss",
           "Referral ID (ljw2358) & Support (support@hkwb.world)",
-          "60-Language Deep Translation Policy",
+          "230+ Global Languages Support Policy",
           "HK-BANK Internet Banking Integration",
           "HK-NEXUS Standalone Smart Glasses Phone (<=30g, 36h, Solar)"
         ],
@@ -1056,7 +1072,7 @@
           ["What is the early exit rate?", "Early exit applies a 2% rate."],
           ["How is net profit allocated?", "30% UBI, 30% company operations, and 30% HK Foundation."],
           ["What is the Pi liquidity pool vs deposit ratio?", "7 to liquidity pool and 3 to deposit."],
-          ["How does language switching work?", "Selecting any of the 60 languages updates labels, guides, rates, and content."],
+          ["How does language switching work?", "Selecting any of the 240 language options updates labels, guides, rates, and content."],
           ["How are Bank and Glasses shown in the bottom bar?", "Both Bank and Glasses tabs are shown as COMING SOON."],
           ["Where can I browse Whitepaper 100?", "In the HKWB Whitepaper 100 section on the home screen with search."],
           ["How can I contact support?", "Reach out via support@hkwb.world or ASI Bbini support."]
@@ -1065,7 +1081,7 @@
 
       const PACKS = {
         ja: {
-          langLabel: "言語 (60言語)",
+          langLabel: "言語 (240言語)",
           brandMetaText: "紹介コード: ljw2358 · サポート: support@hkwb.world · ASI ピニー案内",
           promoBannerTitle: "HKWB.WORLD 特別プロモーション",
           promoBannerSub: "プロモーション適用金利案内と利息計算機連携",
@@ -1104,7 +1120,7 @@
           faq20Badge: "20問答",
           ratesTitle: "HKWB 可変預金金利＆プロモーション（ASI ピニー公示）",
           ratesBadge: "プロモーション 31.4%・中途解約 2%",
-          ratesDesc: "金利は可変でありASI ピニーが随時公示します。プロモーション31.4%と中途解約2%を反映しています。",
+          ratesDesc: "金利は可変でありASI ピニーが随時公示します。6ヶ月6〜9%、プロモーション31.4%、中途解約2%を反映しています。",
           term6m: "6ヶ月",
           term1y: "1年",
           term2y: "2年",
@@ -1158,7 +1174,7 @@
           ]
         },
         zhCN: {
-          langLabel: "语言 (60种语言)",
+          langLabel: "语言 (240种语言)",
           brandMetaText: "推荐人: ljw2358 · 客服: support@hkwb.world · ASI 宾妮指南",
           promoBannerTitle: "HKWB.WORLD 特别促销",
           promoBannerSub: "促销利率说明与利息计算器联动",
@@ -1197,7 +1213,7 @@
           faq20Badge: "20问答",
           ratesTitle: "HKWB 浮动存款利率与促销（ASI 宾妮公布）",
           ratesBadge: "促销 31.4% · 提前解约 2%",
-          ratesDesc: "利率为浮动利率并由 ASI 宾妮适时公布，包含 31.4% 促销与 2% 提前解约利率。",
+          ratesDesc: "利率为浮动利率并由 ASI 宾妮适时公布，包含 6个月 6~9%、31.4% 促销与 2% 提前解约利率。",
           term6m: "6个月",
           term1y: "1年",
           term2y: "2年",
@@ -1251,7 +1267,7 @@
           ]
         },
         zhTW: {
-          langLabel: "語言 (60種語言)",
+          langLabel: "語言 (240種語言)",
           brandMetaText: "推薦人: ljw2358 · 客服: support@hkwb.world · ASI 賓妮指南",
           promoBannerTitle: "HKWB.WORLD 特別促銷",
           promoBannerSub: "促銷利率說明與利息計算機連動",
@@ -1290,7 +1306,7 @@
           faq20Badge: "20問答",
           ratesTitle: "HKWB 浮動存款利率與促銷（ASI 賓妮公布）",
           ratesBadge: "促銷 31.4% · 提前解約 2%",
-          ratesDesc: "利率為浮動利率並由 ASI 賓妮適時公布，包含 31.4% 促銷與 2% 提前解約利率。",
+          ratesDesc: "利率為浮動利率並由 ASI 賓妮適時公布，包含 6個月 6~9%、31.4% 促銷與 2% 提前解約利率。",
           term6m: "6個月",
           term1y: "1年",
           term2y: "2年",
@@ -1344,7 +1360,7 @@
           ]
         },
         es: {
-          langLabel: "Idioma (60)",
+          langLabel: "Idioma (240)",
           brandMetaText: "Referido: ljw2358 · Soporte: support@hkwb.world · Soporte ASI Pinny",
           promoBannerTitle: "Promoción Especial HKWB.WORLD",
           promoBannerSub: "Guía de tasa promocional y calculadora de intereses",
@@ -1383,7 +1399,7 @@
           faq20Badge: "20 P&R",
           ratesTitle: "Tasas Variables HKWB y Promoción (ASI Pinny)",
           ratesBadge: "Promo 31.4% · Retiro anticipado 2%",
-          ratesDesc: "Las tasas son variables y las publica ASI Pinny. Incluye promo 31.4% y retiro anticipado 2%.",
+          ratesDesc: "Las tasas son variables y las publica ASI Pinny. Incluye 6M 6~9%, promo 31.4% y retiro anticipado 2%.",
           term6m: "6 Meses",
           term1y: "1 Año",
           term2y: "2 Años",
@@ -1437,7 +1453,7 @@
           ]
         },
         fr: {
-          langLabel: "Langue (60)",
+          langLabel: "Langue (240)",
           brandMetaText: "Parrain : ljw2358 · Support : support@hkwb.world · Support ASI Pinny",
           promoBannerTitle: "Promotion Spéciale HKWB.WORLD",
           promoBannerSub: "Taux promotionnel et calculatrice d'intérêts",
@@ -1476,7 +1492,7 @@
           faq20Badge: "20 Q&R",
           ratesTitle: "Taux Variables HKWB & Promotion (ASI Pinny)",
           ratesBadge: "Promo 31.4% · Retrait anticipé 2%",
-          ratesDesc: "Les taux sont variables et publiés par ASI Pinny. Inclut promo 31.4% et retrait anticipé 2%.",
+          ratesDesc: "Les taux sont variables et publiés par ASI Pinny. Inclut 6M 6~9%, promo 31.4% et retrait anticipé 2%.",
           term6m: "6 Mois",
           term1y: "1 An",
           term2y: "2 Ans",
@@ -1530,7 +1546,7 @@
           ]
         },
         de: {
-          langLabel: "Sprache (60)",
+          langLabel: "Sprache (240)",
           brandMetaText: "Empfehlung: ljw2358 · Support: support@hkwb.world · ASI Pinny Support",
           promoBannerTitle: "HKWB.WORLD Sonderaktion",
           promoBannerSub: "Aktionszins & Zinsrechner-Integration",
@@ -1569,7 +1585,7 @@
           faq20Badge: "20 F&A",
           ratesTitle: "HKWB Variable Einlagezinsen & Aktion (ASI Pinny)",
           ratesBadge: "Aktion 31.4% · Vorzeitig 2%",
-          ratesDesc: "Zinsen sind variabel und werden von ASI Pinny bekannt gegeben. Inkl. 31.4% Aktion und 2% vorzeitig.",
+          ratesDesc: "Zinsen sind variabel und werden von ASI Pinny bekannt gegeben. Inkl. 6M 6~9%, 31.4% Aktion und 2% vorzeitig.",
           term6m: "6 Monate",
           term1y: "1 Jahr",
           term2y: "2 Jahre",
@@ -1623,7 +1639,7 @@
           ]
         },
         pt: {
-          langLabel: "Idioma (60)",
+          langLabel: "Idioma (240)",
           brandMetaText: "Indicação: ljw2358 · Suporte: support@hkwb.world · Suporte ASI Pinny",
           promoBannerTitle: "Promoção Especial HKWB.WORLD",
           promoBannerSub: "Taxa promocional e calculadora de juros",
@@ -1662,7 +1678,7 @@
           faq20Badge: "20 P&R",
           ratesTitle: "Taxas Variáveis HKWB e Promoção (ASI Pinny)",
           ratesBadge: "Promo 31.4% · Resgate antecipado 2%",
-          ratesDesc: "As taxas são variáveis e publicadas pela ASI Pinny. Inclui promo 31.4% e resgate antecipado 2%.",
+          ratesDesc: "As taxas são variáveis e publicadas pela ASI Pinny. Inclui 6M 6~9%, promo 31.4% e resgate antecipado 2%.",
           term6m: "6 Meses",
           term1y: "1 Ano",
           term2y: "2 Anos",
@@ -1716,7 +1732,7 @@
           ]
         },
         ru: {
-          langLabel: "Язык (60)",
+          langLabel: "Язык (240)",
           brandMetaText: "Реферал: ljw2358 · Поддержка: support@hkwb.world · Поддержка ASI Пинни",
           promoBannerTitle: "Спецпредложение HKWB.WORLD",
           promoBannerSub: "Промо-ставка и калькулятор процентов",
@@ -1755,7 +1771,7 @@
           faq20Badge: "20 В&О",
           ratesTitle: "Плавающие ставки HKWB и промо (ASI Пинни)",
           ratesBadge: "Промо 31.4% · Досрочно 2%",
-          ratesDesc: "Ставки плавающие и публикуются ASI Пинни. Включают промо 31.4% и досрочный выход 2%.",
+          ratesDesc: "Ставки плавающие и публикуются ASI Пинни. Включают 6М 6~9%, промо 31.4% и досрочный выход 2%.",
           term6m: "6 месяцев",
           term1y: "1 год",
           term2y: "2 года",
@@ -1810,7 +1826,7 @@
         },
         ar: {
           dir: "rtl",
-          langLabel: "اللغة (60)",
+          langLabel: "اللغة (240)",
           brandMetaText: "الإحالة: ljw2358 · الدعم: support@hkwb.world · دعم ASI بيني",
           promoBannerTitle: "عرض خاص من HKWB.WORLD",
           promoBannerSub: "دليل الفائدة الترويجية وحاسبة الفائدة",
@@ -1849,7 +1865,7 @@
           faq20Badge: "20 س&ج",
           ratesTitle: "أسعار الودائع المتغيرة والعروض HKWB (ASI بيني)",
           ratesBadge: "عرض 31.4% · إنهاء مبكر 2%",
-          ratesDesc: "الأسعار متغيرة وتنشرها ASI بيني. تشمل عرض 31.4% وإنهاء مبكر 2%.",
+          ratesDesc: "الأسعار متغيرة وتنشرها ASI بيني. تشمل 6 أشهر 6~9% وعرض 31.4% وإنهاء مبكر 2%.",
           term6m: "6 أشهر",
           term1y: "سنة واحدة",
           term2y: "سنتان",
@@ -1903,7 +1919,7 @@
           ]
         },
         hi: {
-          langLabel: "भाषा (60)",
+          langLabel: "भाषा (240)",
           brandMetaText: "रेफरल: ljw2358 · सहायता: support@hkwb.world · ASI बिन्नी सहायता",
           promoBannerTitle: "HKWB.WORLD विशेष प्रमोशन",
           promoBannerSub: "प्रमोशनल ब्याज दर व ब्याज कैलकुलेटर",
@@ -1942,7 +1958,7 @@
           faq20Badge: "20 प्र&उ",
           ratesTitle: "HKWB परिवर्तनीय जमा दरें व प्रमोशन (ASI बिन्नी)",
           ratesBadge: "प्रोमो 31.4% · समयपूर्व निकासी 2%",
-          ratesDesc: "दरें परिवर्तनीय हैं और ASI बिन्नी द्वारा घोषित होती हैं। 31.4% प्रोमो व 2% समयपूर्व निकासी शामिल।",
+          ratesDesc: "दरें परिवर्तनीय हैं और ASI बिन्नी द्वारा घोषित होती हैं। 6म 6~9%, 31.4% प्रोमो व 2% समयपूर्व निकासी शामिल।",
           term6m: "6 महीने",
           term1y: "1 वर्ष",
           term2y: "2 वर्ष",
@@ -1981,7 +1997,7 @@
           catVision: "विज़न",
           noSearchResult: "कोई परिणाम नहीं मिला।",
           estInterestPrefix: "अनुमानित ब्याज: ",
-          poseLabels: ["सामने (3से)", "दाएँ (3से)", "बाएँ (3से)", " ऊपर (3से)", "नीचे (3से)", "मुस्कान (3से)"],
+          poseLabels: ["सामने (3से)", "दाएँ (3से)", "बाएँ (3से)", "ऊपर (3से)", "नीचे (3से)", "मुस्कान (3से)"],
           modules: [
             ["वॉलेट कनेक्ट", "Wallet Connect"],
             ["ट्रांसफ़र", "Transfer"],
@@ -1994,1309 +2010,6 @@
             ["LP स्टेकिंग", "LP Staking"],
             ["PI बैलेंस", "PI Balance"]
           ]
-        },
-        id: {
-          langLabel: "Bahasa (60)",
-          brandMetaText: "Referal: ljw2358 · Dukungan: support@hkwb.world · Dukungan ASI Bbini",
-          promoBannerTitle: "Promo Spesial HKWB.WORLD",
-          promoBannerSub: "Panduan suku bunga promo & kalkulator bunga",
-          qrPatternSectionTitle: "Cek Cepat QR & Pola",
-          splitBadge: "Terbagi",
-          copyLinkBtn: "Salin tautan",
-          qrCardTitle: "Cek QR",
-          qrDescText: "Periksa QR yang terhubung ke kode referal (ljw2358).",
-          qrVerifyBtn: "Cek QR",
-          qrRefreshBtn: "Muat ulang",
-          patternCardTitle: "Cek Pola",
-          patternBadgeSet: "Atur",
-          patternBadgeVerify: "Verifikasi",
-          modeVerifyBtn: "Cek pola",
-          modeSetBtn: "Atur pola",
-          patternGuideVerify: "Pilih 3+ titik berurutan lalu tekan Cek pola.",
-          patternGuideSet: "Pilih 3+ titik berurutan untuk pola lalu tekan Simpan pola.",
-          patternActionVerify: "Cek pola",
-          patternActionSet: "Simpan pola",
-          patternClearBtn: "Reset",
-          patternLostNotice: "Jika pola hilang, penerbitan ulang baru bisa setelah <strong>5 hari</strong>.",
-          tenNetTitle: "10 Jaringan Terdistribusi",
-          tenNetBadge: "6 Posisi (3d tiap) + ID",
-          tenNetDesc: "Pilih modul untuk 6 posisi (depan, kanan, kiri, atas, bawah, senyum — 3d tiap) & sapaan ID.",
-          poseGuideText: "Langkah 1: Depan (3d) → Kanan (3d) → Kiri (3d) → Atas (3d) → Bawah (3d) → Senyum (3d).",
-          runPoseBtn: "Cek 6 posisi (3d tiap)",
-          resetPoseBtn: "Reset posisi",
-          idStepLabel: "Langkah 2: Nama sesuai ID & sapaan",
-          idHolderNamePlaceholder: "Nama sesuai ID",
-          idGreetBtn: "Daftar ID & sapa",
-          closeKycBtn: "Tutup",
-          wp100Title: "Whitepaper HKWB 100 (Pasal 1–100)",
-          wp100Badge: "100 Pasal",
-          wpSearchPlaceholder: "Cari Whitepaper 100 (UBI, deposito, bunga, promo, yayasan)",
-          faq20Title: "FAQ HKWB 20",
-          faq20Badge: "20 T&J",
-          ratesTitle: "Suku Bunga Deposito Variabel HKWB & Promo (ASI Bbini)",
-          ratesBadge: "Promo 31.4% · Cair awal 2%",
-          ratesDesc: "Suku bunga variabel dan diumumkan ASI Bbini. Termasuk promo 31.4% & cair awal 2%.",
-          term6m: "6 Bulan",
-          term1y: "1 Tahun",
-          term2y: "2 Tahun",
-          term3y: "3 Tahun",
-          term5y: "5 Tahun",
-          termPromo: "Promo (1T)",
-          termEarly: "Cair awal",
-          calcTitle: "Kalkulator Perkiraan Bunga",
-          calcAmountLabel: "Jumlah deposito",
-          calcTermLabel: "Tenor / Promo",
-          calcBtn: "Hitung bunga",
-          bankComingTitle: "HK-BANK Internet Banking",
-          bankComingDesc: "Internet banking terhubung ke HKWB.WORLD Web3 segera hadir. (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS Ponsel Kacamata Pintar",
-          glassesComingDesc: "Ponsel kacamata mandiri (HK-NEXUS) segera hadir. (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "Beranda",
-          tabRatesLabel: "Bunga",
-          tabBankLabel: "Bank",
-          tabGlassesLabel: "Kacamata",
-          qrRefreshedMsg: "QR diperbarui (Referal: ljw2358).",
-          qrVerifiedMsg: "QR terverifikasi: Referal ljw2358 (support@hkwb.world) terhubung.",
-          linkCopiedMsg: "Tautan disalin: ",
-          minPointsMsg: "Pilih minimal 3 titik berurutan.",
-          patternSavedMsg: "Pola baru disimpan: ",
-          patternVerifiedMsg: "Pola terverifikasi.",
-          patternMismatchMsg: "Pola tidak cocok. Jika hilang, penerbitan ulang setelah 5 hari.",
-          patternClearedMsg: "Input pola direset.",
-          poseDoneSuffix: "6 posisi (3d tiap) terverifikasi · ",
-          poseResetMsg: "Status posisi direset.",
-          idRequiredMsg: "Masukkan nama sesuai ID Anda.",
-          welcomeSuffix: ", selamat datang!",
-          articlePrefix: "Pasal ",
-          articleMid: " — ",
-          catCore: "Inti",
-          catOps: "Operasi",
-          catVision: "Visi",
-          noSearchResult: "Tidak ada hasil yang cocok.",
-          estInterestPrefix: "Perkiraan bunga: ",
-          poseLabels: ["Depan (3d)", "Kanan (3d)", "Kiri (3d)", "Atas (3d)", "Bawah (3d)", "Senyum (3d)"],
-          modules: [
-            ["Hubungkan Dompet", "Wallet Connect"],
-            ["Transfer", "Transfer"],
-            ["Pembayaran", "Payment"],
-            ["Deposito", "Deposit"],
-            ["Hadiah", "Reward"],
-            ["Pendapatan Dasar", "UBI"],
-            ["Swap", "Swap"],
-            ["DEX Swap", "DEX Swap"],
-            ["Staking LP", "LP Staking"],
-            ["Saldo PI", "PI Balance"]
-          ]
-        },
-        vi: {
-          langLabel: "Ngôn ngữ (60)",
-          brandMetaText: "Mã giới thiệu: ljw2358 · Hỗ trợ: support@hkwb.world · Hỗ trợ ASI Bbini",
-          promoBannerTitle: "Ưu Đãi Đặc Biệt HKWB.WORLD",
-          promoBannerSub: "Lãi suất ưu đãi & máy tính lãi dự kiến",
-          qrPatternSectionTitle: "Kiểm Tra Nhanh QR & Mẫu Hình",
-          splitBadge: "Chia Cột",
-          copyLinkBtn: "Sao chép liên kết",
-          qrCardTitle: "Kiểm tra QR",
-          qrDescText: "Kiểm tra QR gắn mã giới thiệu (ljw2358).",
-          qrVerifyBtn: "Kiểm tra QR",
-          qrRefreshBtn: "Làm mới",
-          patternCardTitle: "Kiểm tra Mẫu",
-          patternBadgeSet: "Thiết lập",
-          patternBadgeVerify: "Xác minh",
-          modeVerifyBtn: "Kiểm tra mẫu",
-          modeSetBtn: "Thiết lập mẫu",
-          patternGuideVerify: "Chọn 3+ điểm theo thứ tự rồi bấm Kiểm tra mẫu.",
-          patternGuideSet: "Chọn 3+ điểm theo thứ tự cho mẫu rồi bấm Lưu mẫu.",
-          patternActionVerify: "Kiểm tra mẫu",
-          patternActionSet: "Lưu mẫu",
-          patternClearBtn: "Đặt lại",
-          patternLostNotice: "Nếu mất mẫu, chỉ có thể cấp lại sau <strong>5 ngày</strong>.",
-          tenNetTitle: "10 Mạng Phân Tán",
-          tenNetBadge: "6 Tư thế (3g mỗi) + ID",
-          tenNetDesc: "Chọn mô-đun để kiểm tra 6 tư thế (trước, phải, trái, lên, xuống, cười — 3g mỗi) & chào theo ID.",
-          poseGuideText: "Bước 1: Trước (3g) → Phải (3g) → Trái (3g) → Lên (3g) → Xuống (3g) → Cười (3g).",
-          runPoseBtn: "Kiểm tra 6 tư thế (3g mỗi)",
-          resetPoseBtn: "Đặt lại tư thế",
-          idStepLabel: "Bước 2: Tên trên giấy tờ tùy thân & lời chào",
-          idHolderNamePlaceholder: "Họ tên trên giấy tờ",
-          idGreetBtn: "Đăng ký ID & chào",
-          closeKycBtn: "Đóng",
-          wp100Title: "Sách Trắng HKWB 100 (Điều 1–100)",
-          wp100Badge: "100 Điều",
-          wpSearchPlaceholder: "Tìm Sách Trắng 100 (UBI, tiền gửi, lãi suất, ưu đãi, quỹ)",
-          faq20Title: "FAQ HKWB 20",
-          faq20Badge: "20 H&Đ",
-          ratesTitle: "Lãi Suất Tiền Gửi Biến Động HKWB & Ưu Đãi (ASI Bbini)",
-          ratesBadge: "Ưu đãi 31.4% · Rút sớm 2%",
-          ratesDesc: "Lãi suất biến động do ASI Bbini công bố. Gồm ưu đãi 31.4% và rút sớm 2%.",
-          term6m: "6 Tháng",
-          term1y: "1 Năm",
-          term2y: "2 Năm",
-          term3y: "3 Năm",
-          term5y: "5 Năm",
-          termPromo: "Ưu đãi (1N)",
-          termEarly: "Rút sớm",
-          calcTitle: "Máy Tính Lãi Dự Kiến",
-          calcAmountLabel: "Số tiền gửi",
-          calcTermLabel: "Kỳ hạn / Ưu đãi",
-          calcBtn: "Tính lãi dự kiến",
-          bankComingTitle: "HK-BANK Ngân Hàng Trực Tuyến",
-          bankComingDesc: "Ngân hàng trực tuyến kết nối HKWB.WORLD Web3 sắp ra mắt. (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS Điện Thoại Kính Thông Minh",
-          glassesComingDesc: "Điện thoại kính độc lập (HK-NEXUS) sắp ra mắt. (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "Trang chủ",
-          tabRatesLabel: "Lãi suất",
-          tabBankLabel: "Ngân hàng",
-          tabGlassesLabel: "Kính",
-          qrRefreshedMsg: "Đã làm mới QR (Mã giới thiệu: ljw2358).",
-          qrVerifiedMsg: "Đã xác minh QR: Mã ljw2358 (support@hkwb.world) đã liên kết.",
-          linkCopiedMsg: "Đã sao chép liên kết: ",
-          minPointsMsg: "Chọn ít nhất 3 điểm theo thứ tự.",
-          patternSavedMsg: "Đã lưu mẫu mới: ",
-          patternVerifiedMsg: "Đã xác minh mẫu.",
-          patternMismatchMsg: "Mẫu không khớp. Nếu mất, cấp lại sau 5 ngày.",
-          patternClearedMsg: "Đã đặt lại nhập mẫu.",
-          poseDoneSuffix: "Đã xác minh 6 tư thế (3g mỗi) · ",
-          poseResetMsg: "Đã đặt lại trạng thái tư thế.",
-          idRequiredMsg: "Vui lòng nhập họ tên trên giấy tờ.",
-          welcomeSuffix: ", chào mừng!",
-          articlePrefix: "Điều ",
-          articleMid: " — ",
-          catCore: "Cốt lõi",
-          catOps: "Vận hành",
-          catVision: "Tầm nhìn",
-          noSearchResult: "Không tìm thấy kết quả phù hợp.",
-          estInterestPrefix: "Lãi dự kiến: ",
-          poseLabels: ["Trước (3g)", "Phải (3g)", "Trái (3g)", "Lên (3g)", "Xuống (3g)", "Cười (3g)"],
-          modules: [
-            ["Kết nối Ví", "Wallet Connect"],
-            ["Chuyển tiền", "Transfer"],
-            ["Thanh toán", "Payment"],
-            ["Tiền gửi", "Deposit"],
-            ["Phần thưởng", "Reward"],
-            ["Thu nhập Cơ bản", "UBI"],
-            ["Hoán đổi", "Swap"],
-            ["Hoán đổi DEX", "DEX Swap"],
-            ["Staking LP", "LP Staking"],
-            ["Số dư PI", "PI Balance"]
-          ]
-        },
-        th: {
-          langLabel: "ภาษา (60)",
-          brandMetaText: "ผู้แนะนำ: ljw2358 · ฝ่ายสนับสนุน: support@hkwb.world · ผู้ช่วย ASI ปินนี่",
-          promoBannerTitle: "โปรโมชันพิเศษ HKWB.WORLD",
-          promoBannerSub: "ดอกเบี้ยโปรโมชันและเครื่องคำนวณดอกเบี้ย",
-          qrPatternSectionTitle: "ตรวจสอบ QR และรูปแบบอย่างรวดเร็ว",
-          splitBadge: "แบ่งหน้า",
-          copyLinkBtn: "คัดลอกลิงก์",
-          qrCardTitle: "ตรวจสอบ QR",
-          qrDescText: "ตรวจสอบ QR ที่เชื่อมกับรหัสผู้แนะนำ (ljw2358)",
-          qrVerifyBtn: "ตรวจสอบ QR",
-          qrRefreshBtn: "รีเฟรช",
-          patternCardTitle: "ตรวจสอบรูปแบบ",
-          patternBadgeSet: "ตั้งค่า",
-          patternBadgeVerify: "ตรวจสอบ",
-          modeVerifyBtn: "ตรวจสอบรูปแบบ",
-          modeSetBtn: "ตั้งค่ารูปแบบ",
-          patternGuideVerify: "เลือก 3 จุดขึ้นไปตามลำดับ แล้วกด ตรวจสอบรูปแบบ",
-          patternGuideSet: "เลือก 3 จุดขึ้นไปตามลำดับสำหรับรูปแบบ แล้วกด บันทึกรูปแบบ",
-          patternActionVerify: "ตรวจสอบรูปแบบ",
-          patternActionSet: "บันทึกรูปแบบ",
-          patternClearBtn: "ล้างค่า",
-          patternLostNotice: "หากลืมหรือทำรูปแบบหาย จะขอออกใหม่ได้หลังผ่านไป <strong>5 วัน</strong> เท่านั้น",
-          tenNetTitle: "10 เครือข่ายกระจายศูนย์",
-          tenNetBadge: "6 ท่า (ท่าละ 3วิ) + บัตร",
-          tenNetDesc: "เลือกโมดูลเพื่อตรวจ 6 ท่า (ตรง ขวา ซ้าย บน ล่าง ยิ้ม — ท่าละ 3วิ) และทักทายตามชื่อบัตร",
-          poseGuideText: "ขั้นที่ 1: ตรง (3วิ) → ขวา (3วิ) → ซ้าย (3วิ) → บน (3วิ) → ล่าง (3วิ) → ยิ้ม (3วิ)",
-          runPoseBtn: "ตรวจ 6 ท่า (ท่าละ 3วิ)",
-          resetPoseBtn: "ล้างสถานะท่า",
-          idStepLabel: "ขั้นที่ 2: ชื่อบนบัตรประจำตัวและการทักทาย",
-          idHolderNamePlaceholder: "ชื่อบนบัตรประจำตัว",
-          idGreetBtn: "ลงทะเบียนบัตรและทักทาย",
-          closeKycBtn: "ปิด",
-          wp100Title: "สมุดปกขาว HKWB 100 (ข้อ 1–100)",
-          wp100Badge: "100 ข้อ",
-          wpSearchPlaceholder: "ค้นหาสมุดปกขาว 100 (UBI เงินฝาก ดอกเบี้ย โปรโมชัน มูลนิธิ)",
-          faq20Title: "คำถามที่พบบ่อย HKWB 20",
-          faq20Badge: "20 ข้อ",
-          ratesTitle: "อัตราดอกเบี้ยเงินฝากผันแปร HKWB และโปรโมชัน (ASI ปินนี่)",
-          ratesBadge: "โปรโมชัน 31.4% · ถอนก่อนกำหนด 2%",
-          ratesDesc: "ดอกเบี้ยเป็นแบบผันแปรและประกาศโดย ASI ปินนี่ รวมโปรโมชัน 31.4% และถอนก่อนกำหนด 2%",
-          term6m: "6 เดือน",
-          term1y: "1 ปี",
-          term2y: "2 ปี",
-          term3y: "3 ปี",
-          term5y: "5 ปี",
-          termPromo: "โปรโมชัน (1ป)",
-          termEarly: "ถอนก่อนกำหนด",
-          calcTitle: "เครื่องคำนวณดอกเบี้ยโดยประมาณ",
-          calcAmountLabel: "ยอดเงินฝาก",
-          calcTermLabel: "ระยะเวลา / โปรโมชัน",
-          calcBtn: "คำนวณดอกเบี้ย",
-          bankComingTitle: "HK-BANK ธนาคารออนไลน์",
-          bankComingDesc: "ธนาคารออนไลน์ที่เชื่อมกับ HKWB.WORLD Web3 เร็วๆ นี้ (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS โทรศัพท์แว่นอัจฉริยะ",
-          glassesComingDesc: "โทรศัพท์แว่นอิสระ (HK-NEXUS) เร็วๆ นี้ (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "หน้าแรก",
-          tabRatesLabel: "ดอกเบี้ย",
-          tabBankLabel: "ธนาคาร",
-          tabGlassesLabel: "แว่นตา",
-          qrRefreshedMsg: "รีเฟรช QR แล้ว (ผู้แนะนำ: ljw2358)",
-          qrVerifiedMsg: "ยืนยัน QR แล้ว: ผู้แนะนำ ljw2358 (support@hkwb.world) เชื่อมต่อแล้ว",
-          linkCopiedMsg: "คัดลอกลิงก์แล้ว: ",
-          minPointsMsg: "กรุณาเลือกอย่างน้อย 3 จุดตามลำดับ",
-          patternSavedMsg: "บันทึกรูปแบบใหม่แล้ว: ",
-          patternVerifiedMsg: "ยืนยันรูปแบบเรียบร้อย",
-          patternMismatchMsg: "รูปแบบไม่ตรงกัน หากสูญหายสามารถขอใหม่ได้หลัง 5 วัน",
-          patternClearedMsg: "ล้างการป้อนรูปแบบแล้ว",
-          poseDoneSuffix: "ยืนยัน 6 ท่า (ท่าละ 3วิ) แล้ว · ",
-          poseResetMsg: "ล้างสถานะท่าเรียบร้อย",
-          idRequiredMsg: "กรุณากรอกชื่อบนบัตรประจำตัว",
-          welcomeSuffix: " ยินดีต้อนรับ!",
-          articlePrefix: "ข้อ ",
-          articleMid: " — ",
-          catCore: "หลัก",
-          catOps: "ปฏิบัติการ",
-          catVision: "วิสัยทัศน์",
-          noSearchResult: "ไม่พบผลลัพธ์ที่ตรงกัน",
-          estInterestPrefix: "ดอกเบี้ยโดยประมาณ: ",
-          poseLabels: ["ตรง (3วิ)", "ขวา (3วิ)", "ซ้าย (3วิ)", "บน (3วิ)", "ล่าง (3วิ)", "ยิ้ม (3วิ)"],
-          modules: [
-            ["เชื่อมต่อกระเป๋า", "Wallet Connect"],
-            ["โอนเงิน", "Transfer"],
-            ["ชำระเงิน", "Payment"],
-            ["เงินฝาก", "Deposit"],
-            ["รางวัล", "Reward"],
-            ["รายได้พื้นฐาน", "UBI"],
-            ["สวอป", "Swap"],
-            ["DEX สวอป", "DEX Swap"],
-            ["LP สเตกิ้ง", "LP Staking"],
-            ["ยอด PI", "PI Balance"]
-          ]
-        },
-        tr: {
-          langLabel: "Dil (60)",
-          brandMetaText: "Referans: ljw2358 · Destek: support@hkwb.world · ASI Pinny Destek",
-          promoBannerTitle: "HKWB.WORLD Özel Promosyon",
-          promoBannerSub: "Promosyon oranı ve faiz hesaplayıcı entegrasyonu",
-          qrPatternSectionTitle: "Hızlı QR ve Desen Kontrolü",
-          splitBadge: "Bölünmüş",
-          copyLinkBtn: "Bağlantıyı kopyala",
-          qrCardTitle: "QR Kontrol",
-          qrDescText: "Referans koduna (ljw2358) bağlı QR'yi doğrular.",
-          qrVerifyBtn: "QR Doğrula",
-          qrRefreshBtn: "Yenile",
-          patternCardTitle: "Desen Kontrol",
-          patternBadgeSet: "Ayarla",
-          patternBadgeVerify: "Doğrula",
-          modeVerifyBtn: "Desen doğrula",
-          modeSetBtn: "Desen ayarla",
-          patternGuideVerify: "Sırayla 3+ nokta seçin ve Desen doğrula'ya basın.",
-          patternGuideSet: "Desen için sırayla 3+ nokta seçin ve Deseni kaydet'e basın.",
-          patternActionVerify: "Desen doğrula",
-          patternActionSet: "Deseni kaydet",
-          patternClearBtn: "Sıfırla",
-          patternLostNotice: "Desen kaybolursa yeniden düzenleme yalnızca <strong>5 gün</strong> sonra mümkündür.",
-          tenNetTitle: "10 Dağıtık Ağ",
-          tenNetBadge: "6 Poz (her biri 3sn) + Kimlik",
-          tenNetDesc: "6 poz (ön, sağ, sol, yukarı, aşağı, gülümseme — her biri 3sn) ve kimlik selamlaması için modül seçin.",
-          poseGuideText: "Adım 1: Ön (3sn) → Sağ (3sn) → Sol (3sn) → Yukarı (3sn) → Aşağı (3sn) → Gülümseme (3sn).",
-          runPoseBtn: "6 pozu kontrol et (3sn)",
-          resetPoseBtn: "Pozları sıfırla",
-          idStepLabel: "Adım 2: Kimlikteki ad ve selamlama",
-          idHolderNamePlaceholder: "Kimlikteki ad soyad",
-          idGreetBtn: "Kimliği kaydet ve selamla",
-          closeKycBtn: "Kapat",
-          wp100Title: "HKWB Beyaz Kitap 100 (Md. 1–100)",
-          wp100Badge: "100 Madde",
-          wpSearchPlaceholder: "Beyaz Kitap 100 ara (UBI, mevduat, oran, promosyon, vakıf)",
-          faq20Title: "HKWB SSS 20",
-          faq20Badge: "20 S&C",
-          ratesTitle: "HKWB Değişken Mevduat Oranları ve Promosyon (ASI Pinny)",
-          ratesBadge: "Promo 31.4% · Erken çıkış 2%",
-          ratesDesc: "Oranlar değişkendir ve ASI Pinny tarafından duyurulur. 31.4% promo ve 2% erken çıkış dahildir.",
-          term6m: "6 Ay",
-          term1y: "1 Yıl",
-          term2y: "2 Yıl",
-          term3y: "3 Yıl",
-          term5y: "5 Yıl",
-          termPromo: "Promosyon (1Y)",
-          termEarly: "Erken çıkış",
-          calcTitle: "Tahmini Faiz Hesaplayıcı",
-          calcAmountLabel: "Yatırım tutarı",
-          calcTermLabel: "Vade / Promosyon",
-          calcBtn: "Faiz hesapla",
-          bankComingTitle: "HK-BANK İnternet Bankacılığı",
-          bankComingDesc: "HKWB.WORLD Web3 ile bağlantılı internet bankacılığı yakında. (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS Akıllı Gözlük Telefon",
-          glassesComingDesc: "Bağımsız akıllı gözlük telefon (HK-NEXUS) yakında. (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "Ana Sayfa",
-          tabRatesLabel: "Oranlar",
-          tabBankLabel: "Banka",
-          tabGlassesLabel: "Gözlük",
-          qrRefreshedMsg: "QR yenilendi (Referans: ljw2358).",
-          qrVerifiedMsg: "QR doğrulandı: Referans ljw2358 (support@hkwb.world) bağlı.",
-          linkCopiedMsg: "Bağlantı kopyalandı: ",
-          minPointsMsg: "Sırayla en az 3 nokta seçin.",
-          patternSavedMsg: "Yeni desen kaydedildi: ",
-          patternVerifiedMsg: "Desen doğrulandı.",
-          patternMismatchMsg: "Desen eşleşmedi. Kayıpta 5 gün sonra yeniden düzenlenebilir.",
-          patternClearedMsg: "Desen girişi sıfırlandı.",
-          poseDoneSuffix: "6 poz (her biri 3sn) doğrulandı · ",
-          poseResetMsg: "Poz durumu sıfırlandı.",
-          idRequiredMsg: "Lütfen kimlikteki adı girin.",
-          welcomeSuffix: ", hoş geldiniz!",
-          articlePrefix: "Md. ",
-          articleMid: " — ",
-          catCore: "Temel",
-          catOps: "İşleyiş",
-          catVision: "Vizyon",
-          noSearchResult: "Eşleşen sonuç bulunamadı.",
-          estInterestPrefix: "Tahmini faiz: ",
-          poseLabels: ["Ön (3sn)", "Sağ (3sn)", "Sol (3sn)", "Yukarı (3sn)", "Aşağı (3sn)", "Gülümseme (3sn)"],
-          modules: [
-            ["Cüzdan Bağla", "Wallet Connect"],
-            ["Transfer", "Transfer"],
-            ["Ödeme", "Payment"],
-            ["Mevduat", "Deposit"],
-            ["Ödül", "Reward"],
-            ["Temel Gelir", "UBI"],
-            ["Takas", "Swap"],
-            ["DEX Takas", "DEX Swap"],
-            ["LP Stake", "LP Staking"],
-            ["PI Bakiyesi", "PI Balance"]
-          ]
-        },
-        it: {
-          langLabel: "Lingua (60)",
-          brandMetaText: "Referral: ljw2358 · Supporto: support@hkwb.world · Supporto ASI Pinny",
-          promoBannerTitle: "Promozione Speciale HKWB.WORLD",
-          promoBannerSub: "Tasso promozionale e calcolatore interessi",
-          qrPatternSectionTitle: "Verifica Rapida QR e Sequenza",
-          splitBadge: "Diviso",
-          copyLinkBtn: "Copia link",
-          qrCardTitle: "Verifica QR",
-          qrDescText: "Verifica il QR collegato al codice referral (ljw2358).",
-          qrVerifyBtn: "Verifica QR",
-          qrRefreshBtn: "Aggiorna",
-          patternCardTitle: "Verifica Sequenza",
-          patternBadgeSet: "Imposta",
-          patternBadgeVerify: "Verifica",
-          modeVerifyBtn: "Verifica sequenza",
-          modeSetBtn: "Imposta sequenza",
-          patternGuideVerify: "Seleziona 3+ punti in ordine e tocca Verifica sequenza.",
-          patternGuideSet: "Seleziona 3+ punti in ordine per la sequenza e tocca Salva sequenza.",
-          patternActionVerify: "Verifica sequenza",
-          patternActionSet: "Salva sequenza",
-          patternClearBtn: "Azzera",
-          patternLostNotice: "In caso di smarrimento, la riemissione è possibile solo dopo <strong>5 giorni</strong>.",
-          tenNetTitle: "10 Reti Distribuite",
-          tenNetBadge: "6 Pose (3s cad.) + ID",
-          tenNetDesc: "Scegli un modulo per 6 pose (fronte, destra, sinistra, su, giù, sorriso — 3s cad.) e saluto ID.",
-          poseGuideText: "Fase 1: Fronte (3s) → Destra (3s) → Sinistra (3s) → Su (3s) → Giù (3s) → Sorriso (3s).",
-          runPoseBtn: "Controlla 6 pose (3s cad.)",
-          resetPoseBtn: "Azzera pose",
-          idStepLabel: "Fase 2: Nome su documento e saluto",
-          idHolderNamePlaceholder: "Nome sul documento",
-          idGreetBtn: "Registra ID e saluta",
-          closeKycBtn: "Chiudi",
-          wp100Title: "Whitepaper HKWB 100 (Art. 1–100)",
-          wp100Badge: "100 Articoli",
-          wpSearchPlaceholder: "Cerca Whitepaper 100 (UBI, deposito, tasso, promo, fondazione)",
-          faq20Title: "FAQ HKWB 20",
-          faq20Badge: "20 D&R",
-          ratesTitle: "Tassi Variabili HKWB e Promozione (ASI Pinny)",
-          ratesBadge: "Promo 31.4% · Svincolo 2%",
-          ratesDesc: "I tassi sono variabili e pubblicati da ASI Pinny. Include promo 31.4% e svincolo 2%.",
-          term6m: "6 Mesi",
-          term1y: "1 Anno",
-          term2y: "2 Anni",
-          term3y: "3 Anni",
-          term5y: "5 Anni",
-          termPromo: "Promozione (1A)",
-          termEarly: "Svincolo anticipato",
-          calcTitle: "Calcolatore Interessi Stimati",
-          calcAmountLabel: "Importo deposito",
-          calcTermLabel: "Durata / Promozione",
-          calcBtn: "Calcola interessi",
-          bankComingTitle: "HK-BANK Internet Banking",
-          bankComingDesc: "L'internet banking collegato a HKWB.WORLD Web3 è in arrivo. (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS Telefono Occhiali Smart",
-          glassesComingDesc: "Il telefono occhiali autonomo (HK-NEXUS) è in arrivo. (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "Home",
-          tabRatesLabel: "Tassi",
-          tabBankLabel: "Banca",
-          tabGlassesLabel: "Occhiali",
-          qrRefreshedMsg: "QR aggiornato (Referral: ljw2358).",
-          qrVerifiedMsg: "QR verificato: Referral ljw2358 (support@hkwb.world) collegato.",
-          linkCopiedMsg: "Link copiato: ",
-          minPointsMsg: "Seleziona almeno 3 punti in ordine.",
-          patternSavedMsg: "Nuova sequenza salvata: ",
-          patternVerifiedMsg: "Sequenza verificata.",
-          patternMismatchMsg: "Sequenza non corrispondente. In caso di smarrimento, riemissione dopo 5 giorni.",
-          patternClearedMsg: "Inserimento sequenza azzerato.",
-          poseDoneSuffix: "6 pose (3s cad.) verificate · ",
-          poseResetMsg: "Stato pose azzerato.",
-          idRequiredMsg: "Inserisci il nome riportato sul documento.",
-          welcomeSuffix: ", benvenuto!",
-          articlePrefix: "Art. ",
-          articleMid: " — ",
-          catCore: "Base",
-          catOps: "Operatività",
-          catVision: "Visione",
-          noSearchResult: "Nessun risultato trovato.",
-          estInterestPrefix: "Interessi stimati: ",
-          poseLabels: ["Fronte (3s)", "Destra (3s)", "Sinistra (3s)", "Su (3s)", "Giù (3s)", "Sorriso (3s)"],
-          modules: [
-            ["Collega Wallet", "Wallet Connect"],
-            ["Bonifico", "Transfer"],
-            ["Pagamento", "Payment"],
-            ["Deposito", "Deposit"],
-            ["Premio", "Reward"],
-            ["Reddito Base", "UBI"],
-            ["Swap", "Swap"],
-            ["DEX Swap", "DEX Swap"],
-            ["Staking LP", "LP Staking"],
-            ["Saldo PI", "PI Balance"]
-          ]
-        },
-        nl: {
-          langLabel: "Taal (60)",
-          brandMetaText: "Verwijzing: ljw2358 · Support: support@hkwb.world · ASI Pinny Support",
-          promoBannerTitle: "HKWB.WORLD Speciale Actie",
-          promoBannerSub: "Actietarief & rentecalculator",
-          qrPatternSectionTitle: "Snelcheck QR & Patroon",
-          splitBadge: "Gesplitst",
-          copyLinkBtn: "Link kopiëren",
-          qrCardTitle: "QR controleren",
-          qrDescText: "Controleert de QR gekoppeld aan verwijscode (ljw2358).",
-          qrVerifyBtn: "QR controleren",
-          qrRefreshBtn: "Vernieuwen",
-          patternCardTitle: "Patroon controleren",
-          patternBadgeSet: "Instellen",
-          patternBadgeVerify: "Controleren",
-          modeVerifyBtn: "Patroon controleren",
-          modeSetBtn: "Patroon instellen",
-          patternGuideVerify: "Kies 3+ punten op volgorde en tik op Patroon controleren.",
-          patternGuideSet: "Kies 3+ punten op volgorde voor het patroon en tik op Patroon opslaan.",
-          patternActionVerify: "Patroon controleren",
-          patternActionSet: "Patroon opslaan",
-          patternClearBtn: "Wissen",
-          patternLostNotice: "Bij verlies van het patroon is heruitgifte pas na <strong>5 dagen</strong> mogelijk.",
-          tenNetTitle: "10 Gedistribueerde Netwerken",
-          tenNetBadge: "6 Poses (3s elk) + ID",
-          tenNetDesc: "Kies een module voor 6 poses (voor, rechts, links, omhoog, omlaag, glimlach — 3s elk) en ID-begroeting.",
-          poseGuideText: "Stap 1: Voor (3s) → Rechts (3s) → Links (3s) → Omhoog (3s) → Omlaag (3s) → Glimlach (3s).",
-          runPoseBtn: "6 poses testen (3s elk)",
-          resetPoseBtn: "Poses wissen",
-          idStepLabel: "Stap 2: Naam op identiteitsbewijs & begroeting",
-          idHolderNamePlaceholder: "Naam op identiteitsbewijs",
-          idGreetBtn: "ID registreren & begroeten",
-          closeKycBtn: "Sluiten",
-          wp100Title: "HKWB Whitepaper 100 (Art. 1–100)",
-          wp100Badge: "100 Artikelen",
-          wpSearchPlaceholder: "Zoek Whitepaper 100 (UBI, deposito, rente, actie, stichting)",
-          faq20Title: "HKWB FAQ 20",
-          faq20Badge: "20 V&A",
-          ratesTitle: "HKWB Variabele Depositorente & Actie (ASI Pinny)",
-          ratesBadge: "Actie 31.4% · Vervroegd 2%",
-          ratesDesc: "Rentes zijn variabel en worden door ASI Pinny bekendgemaakt. Inclusief 31.4% actie en 2% vervroegd.",
-          term6m: "6 Maanden",
-          term1y: "1 Jaar",
-          term2y: "2 Jaar",
-          term3y: "3 Jaar",
-          term5y: "5 Jaar",
-          termPromo: "Actie (1J)",
-          termEarly: "Vervroegd opnemen",
-          calcTitle: "Geschatte Rentecalculator",
-          calcAmountLabel: "Inlegbedrag",
-          calcTermLabel: "Looptijd / Actie",
-          calcBtn: "Rente berekenen",
-          bankComingTitle: "HK-BANK Internetbankieren",
-          bankComingDesc: "Internetbankieren gekoppeld aan HKWB.WORLD Web3 komt binnenkort. (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS Slimme Bril Telefoon",
-          glassesComingDesc: "Zelfstandige slimme bril telefoon (HK-NEXUS) komt binnenkort. (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "Home",
-          tabRatesLabel: "Rente",
-          tabBankLabel: "Bank",
-          tabGlassesLabel: "Bril",
-          qrRefreshedMsg: "QR vernieuwd (Verwijzing: ljw2358).",
-          qrVerifiedMsg: "QR gecontroleerd: Verwijzing ljw2358 (support@hkwb.world) gekoppeld.",
-          linkCopiedMsg: "Link gekopieerd: ",
-          minPointsMsg: "Kies minimaal 3 punten op volgorde.",
-          patternSavedMsg: "Nieuw patroon opgeslagen: ",
-          patternVerifiedMsg: "Patroon gecontroleerd.",
-          patternMismatchMsg: "Patroon komt niet overeen. Bij verlies heruitgifte na 5 dagen.",
-          patternClearedMsg: "Patrooninhoud gewist.",
-          poseDoneSuffix: "6 poses (3s elk) gecontroleerd · ",
-          poseResetMsg: "Posestatus gewist.",
-          idRequiredMsg: "Vul de naam op uw identiteitsbewijs in.",
-          welcomeSuffix: ", welkom!",
-          articlePrefix: "Art. ",
-          articleMid: " — ",
-          catCore: "Kern",
-          catOps: "Beheer",
-          catVision: "Visie",
-          noSearchResult: "Geen overeenkomsten gevonden.",
-          estInterestPrefix: "Geschatte rente: ",
-          poseLabels: ["Voor (3s)", "Rechts (3s)", "Links (3s)", "Omhoog (3s)", "Omlaag (3s)", "Glimlach (3s)"],
-          modules: [
-            ["Wallet koppelen", "Wallet Connect"],
-            ["Overboeken", "Transfer"],
-            ["Betalen", "Payment"],
-            ["Deposito", "Deposit"],
-            ["Beloning", "Reward"],
-            ["Basisinkomen", "UBI"],
-            ["Swap", "Swap"],
-            ["DEX Swap", "DEX Swap"],
-            ["LP Staking", "LP Staking"],
-            ["PI Saldo", "PI Balance"]
-          ]
-        },
-        pl: {
-          langLabel: "Język (60)",
-          brandMetaText: "Polecenie: ljw2358 · Wsparcie: support@hkwb.world · Wsparcie ASI Pinny",
-          promoBannerTitle: "Promocja Specjalna HKWB.WORLD",
-          promoBannerSub: "Oprocentowanie promocyjne i kalkulator odsetek",
-          qrPatternSectionTitle: "Szybkie Sprawdzenie QR i Wzoru",
-          splitBadge: "Podział",
-          copyLinkBtn: "Kopiuj link",
-          qrCardTitle: "Sprawdź QR",
-          qrDescText: "Sprawdza QR powiązany z kodem polecenia (ljw2358).",
-          qrVerifyBtn: "Sprawdź QR",
-          qrRefreshBtn: "Odśwież",
-          patternCardTitle: "Sprawdź Wzór",
-          patternBadgeSet: "Ustaw",
-          patternBadgeVerify: "Sprawdź",
-          modeVerifyBtn: "Sprawdź wzór",
-          modeSetBtn: "Ustaw wzór",
-          patternGuideVerify: "Wybierz 3+ punkty po kolei i kliknij Sprawdź wzór.",
-          patternGuideSet: "Wybierz 3+ punkty po kolei dla wzoru i kliknij Zapisz wzór.",
-          patternActionVerify: "Sprawdź wzór",
-          patternActionSet: "Zapisz wzór",
-          patternClearBtn: "Wyczyść",
-          patternLostNotice: "W razie utraty wzoru ponowne wydanie jest możliwe dopiero po <strong>5 dniach</strong>.",
-          tenNetTitle: "10 Sieci Rozproszonych",
-          tenNetBadge: "6 Póz (po 3s) + ID",
-          tenNetDesc: "Wybierz moduł dla 6 póz (przód, prawo, lewo, góra, dół, uśmiech — po 3s) i powitania z ID.",
-          poseGuideText: "Krok 1: Przód (3s) → Prawo (3s) → Lewo (3s) → Góra (3s) → Dół (3s) → Uśmiech (3s).",
-          runPoseBtn: "Sprawdź 6 póz (po 3s)",
-          resetPoseBtn: "Resetuj pozy",
-          idStepLabel: "Krok 2: Imię i nazwisko z dokumentu oraz powitanie",
-          idHolderNamePlaceholder: "Imię i nazwisko z dokumentu",
-          idGreetBtn: "Zarejestruj ID i powitaj",
-          closeKycBtn: "Zamknij",
-          wp100Title: "Biała Księga HKWB 100 (Art. 1–100)",
-          wp100Badge: "100 Artykułów",
-          wpSearchPlaceholder: "Szukaj Białej Księgi 100 (UBI, lokata, oprocentowanie, promo, fundacja)",
-          faq20Title: "FAQ HKWB 20",
-          faq20Badge: "20 P&O",
-          ratesTitle: "Zmienne Oprocentowanie HKWB i Promocja (ASI Pinny)",
-          ratesBadge: "Promo 31.4% · Zerwanie 2%",
-          ratesDesc: "Oprocentowanie jest zmienne i ogłaszane przez ASI Pinny. Zawiera promo 31.4% i zerwanie 2%.",
-          term6m: "6 Miesięcy",
-          term1y: "1 Rok",
-          term2y: "2 Lata",
-          term3y: "3 Lata",
-          term5y: "5 Lat",
-          termPromo: "Promocja (1R)",
-          termEarly: "Zerwanie przed czasem",
-          calcTitle: "Kalkulator Szacowanych Odsetek",
-          calcAmountLabel: "Kwota lokaty",
-          calcTermLabel: "Okres / Promocja",
-          calcBtn: "Oblicz odsetki",
-          bankComingTitle: "HK-BANK Bankowość Internetowa",
-          bankComingDesc: "Bankowość internetowa połączona z HKWB.WORLD Web3 wkrótce. (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS Telefon Okulary Smart",
-          glassesComingDesc: "Samodzielny telefon okulary (HK-NEXUS) wkrótce. (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "Start",
-          tabRatesLabel: "Oprocentowanie",
-          tabBankLabel: "Bank",
-          tabGlassesLabel: "Okulary",
-          qrRefreshedMsg: "Odświeżono QR (Polecenie: ljw2358).",
-          qrVerifiedMsg: "Zweryfikowano QR: Polecenie ljw2358 (support@hkwb.world) połączone.",
-          linkCopiedMsg: "Skopiowano link: ",
-          minPointsMsg: "Wybierz co najmniej 3 punkty po kolei.",
-          patternSavedMsg: "Zapisano nowy wzór: ",
-          patternVerifiedMsg: "Zweryfikowano wzór.",
-          patternMismatchMsg: "Wzór nie pasuje. Przy utracie ponowne wydanie po 5 dniach.",
-          patternClearedMsg: "Wyczyszczono wprowadzanie wzoru.",
-          poseDoneSuffix: "Zweryfikowano 6 póz (po 3s) · ",
-          poseResetMsg: "Zresetowano status póz.",
-          idRequiredMsg: "Wpisz imię i nazwisko z dokumentu.",
-          welcomeSuffix: ", witamy!",
-          articlePrefix: "Art. ",
-          articleMid: " — ",
-          catCore: "Rdzeń",
-          catOps: "Działanie",
-          catVision: "Wizja",
-          noSearchResult: "Brak pasujących wyników.",
-          estInterestPrefix: "Szacowane odsetki: ",
-          poseLabels: ["Przód (3s)", "Prawo (3s)", "Lewo (3s)", "Góra (3s)", "Dół (3s)", "Uśmiech (3s)"],
-          modules: [
-            ["Połącz Portfel", "Wallet Connect"],
-            ["Przelew", "Transfer"],
-            ["Płatność", "Payment"],
-            ["Lokata", "Deposit"],
-            ["Nagroda", "Reward"],
-            ["Dochód Podstawowy", "UBI"],
-            ["Swap", "Swap"],
-            ["DEX Swap", "DEX Swap"],
-            ["Staking LP", "LP Staking"],
-            ["Saldo PI", "PI Balance"]
-          ]
-        },
-        uk: {
-          langLabel: "Мова (60)",
-          brandMetaText: "Реферал: ljw2358 · Підтримка: support@hkwb.world · Підтримка ASI Пінні",
-          promoBannerTitle: "Спецпропозиція HKWB.WORLD",
-          promoBannerSub: "Промо-ставка та калькулятор відсотків",
-          qrPatternSectionTitle: "Швидка Перевірка QR та Взору",
-          splitBadge: "Поділ",
-          copyLinkBtn: "Копіювати посилання",
-          qrCardTitle: "Перевірка QR",
-          qrDescText: "Перевіряє QR за реферальним кодом (ljw2358).",
-          qrVerifyBtn: "Перевірити QR",
-          qrRefreshBtn: "Оновити",
-          patternCardTitle: "Перевірка Взору",
-          patternBadgeSet: "Задати",
-          patternBadgeVerify: "Перевірити",
-          modeVerifyBtn: "Перевірити взір",
-          modeSetBtn: "Задати взір",
-          patternGuideVerify: "Виберіть 3+ точки по порядку та натисніть Перевірити взір.",
-          patternGuideSet: "Виберіть 3+ точки по порядку для взору та натисніть Зберегти взір.",
-          patternActionVerify: "Перевірити взір",
-          patternActionSet: "Зберегти взір",
-          patternClearBtn: "Скинути",
-          patternLostNotice: "У разі втрати взору перевипуск можливий лише через <strong>5 днів</strong>.",
-          tenNetTitle: "10 Розподілених Мереж",
-          tenNetBadge: "6 Поз (по 3с) + ID",
-          tenNetDesc: "Оберіть модуль для перевірки 6 поз (прямо, праворуч, ліворуч, вгору, вниз, усмішка — по 3с) і привітання за ID.",
-          poseGuideText: "Крок 1: Прямо (3с) → Праворуч (3с) → Ліворуч (3с) → Вгору (3с) → Вниз (3с) → Усмішка (3с).",
-          runPoseBtn: "Перевірити 6 поз (по 3с)",
-          resetPoseBtn: "Скинути пози",
-          idStepLabel: "Крок 2: Ім'я за документом і привітання",
-          idHolderNamePlaceholder: "Ім'я за документом",
-          idGreetBtn: "Реєстрація ID і привітання",
-          closeKycBtn: "Закрити",
-          wp100Title: "Біла Книга HKWB 100 (Ст. 1–100)",
-          wp100Badge: "100 Статей",
-          wpSearchPlaceholder: "Пошук у Білій Книзі 100 (UBI, вклад, ставка, промо, фонд)",
-          faq20Title: "FAQ HKWB 20",
-          faq20Badge: "20 З&В",
-          ratesTitle: "Плаваючі Ставки HKWB та Промо (ASI Пінні)",
-          ratesBadge: "Промо 31.4% · Достроково 2%",
-          ratesDesc: "Ставки плаваючі та оголошуються ASI Пінні. Включають промо 31.4% і дострокове зняття 2%.",
-          term6m: "6 Місяців",
-          term1y: "1 Рік",
-          term2y: "2 Роки",
-          term3y: "3 Роки",
-          term5y: "5 Років",
-          termPromo: "Промо (1Р)",
-          termEarly: "Дострокове зняття",
-          calcTitle: "Калькулятор Відсотків",
-          calcAmountLabel: "Сума вкладу",
-          calcTermLabel: "Строк / Промо",
-          calcBtn: "Розрахувати відсотки",
-          bankComingTitle: "HK-BANK Інтернет-банк",
-          bankComingDesc: "Інтернет-банк на базі HKWB.WORLD Web3 незабаром. (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS Смарт-окуляри телефон",
-          glassesComingDesc: "Автономний смарт-окуляри телефон (HK-NEXUS) незабаром. (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "Головна",
-          tabRatesLabel: "Ставки",
-          tabBankLabel: "Банк",
-          tabGlassesLabel: "Окуляри",
-          qrRefreshedMsg: "QR оновлено (Реферал: ljw2358).",
-          qrVerifiedMsg: "QR підтверджено: Реферал ljw2358 (support@hkwb.world) прив'язано.",
-          linkCopiedMsg: "Посилання скопійовано: ",
-          minPointsMsg: "Оберіть щонайменше 3 точки по порядку.",
-          patternSavedMsg: "Новий взір збережено: ",
-          patternVerifiedMsg: "Взір підтверджено.",
-          patternMismatchMsg: "Взір не збігається. При втраті перевипуск через 5 днів.",
-          patternClearedMsg: "Введення взору скинуто.",
-          poseDoneSuffix: "6 поз (по 3с) перевірено · ",
-          poseResetMsg: "Стан поз скинуто.",
-          idRequiredMsg: "Введіть ім'я з документа.",
-          welcomeSuffix: ", ласкаво просимо!",
-          articlePrefix: "Ст. ",
-          articleMid: " — ",
-          catCore: "Основа",
-          catOps: "Робота",
-          catVision: "Візія",
-          noSearchResult: "Збігів не знайдено.",
-          estInterestPrefix: "Орієнтовний дохід: ",
-          poseLabels: ["Прямо (3с)", "Праворуч (3с)", "Ліворуч (3с)", "Вгору (3с)", "Вниз (3с)", "Усмішка (3с)"],
-          modules: [
-            ["Гаманець", "Wallet Connect"],
-            ["Переказ", "Transfer"],
-            ["Платіж", "Payment"],
-            ["Вклад", "Deposit"],
-            ["Винагорода", "Reward"],
-            ["Базовий дохід", "UBI"],
-            ["Обмін", "Swap"],
-            ["DEX обмін", "DEX Swap"],
-            ["LP стейкінг", "LP Staking"],
-            ["Баланс PI", "PI Balance"]
-          ]
-        },
-        bn: {
-          langLabel: "ভাষা (60)",
-          brandMetaText: "রেফারেল: ljw2358 · সহায়তা: support@hkwb.world · ASI পিন্নি সহায়তা",
-          promoBannerTitle: "HKWB.WORLD বিশেষ প্রমোশন",
-          promoBannerSub: "প্রমোশন সুদের হার ও সুদ ক্যালকুলেটর",
-          qrPatternSectionTitle: "দ্রুত QR ও প্যাটার্ন যাচাই",
-          splitBadge: "বিভক্ত দৃশ্য",
-          copyLinkBtn: "লিঙ্ক কপি করুন",
-          qrCardTitle: "QR যাচাই",
-          qrDescText: "রেফারেল কোড (ljw2358) যুক্ত QR যাচাই করুন।",
-          qrVerifyBtn: "QR যাচাই করুন",
-          qrRefreshBtn: "রিফ্রেশ",
-          patternCardTitle: "প্যাটার্ন যাচাই",
-          patternBadgeSet: "সেট করুন",
-          patternBadgeVerify: "যাচাই করুন",
-          modeVerifyBtn: "প্যাটার্ন যাচাই",
-          modeSetBtn: "প্যাটার্ন সেট",
-          patternGuideVerify: "ক্রমানুসারে ৩+ বিন্দু নির্বাচন করে প্যাটার্ন যাচাই চাপুন।",
-          patternGuideSet: "নতুন প্যাটার্নের জন্য ক্রমানুসারে ৩+ বিন্দু নির্বাচন করে প্যাটার্ন সংরক্ষণ চাপুন।",
-          patternActionVerify: "প্যাটার্ন যাচাই",
-          patternActionSet: "প্যাটার্ন সংরক্ষণ",
-          patternClearBtn: "রিসেট",
-          patternLostNotice: "প্যাটার্ন হারিয়ে গেলে শুধুমাত্র <strong>৫ দিন</strong> পর পুনরায় ইস্যু করা যাবে।",
-          tenNetTitle: "১০টি ডিস্ট্রিবিউটেড নেটওয়ার্ক",
-          tenNetBadge: "৬টি ভঙ্গি (৩সে প্রতিটি) + ID",
-          tenNetDesc: "৬টি ভঙ্গি (সামনে, ডানে, বামে, উপরে, নিচে, হাসি — ৩সে প্রতিটি) ও ID সম্ভাষণের জন্য মডিউল বেছে নিন।",
-          poseGuideText: "ধাপ ১: সামনে (৩সে) → ডানে (৩সে) → বামে (৩সে) → উপরে (৩সে) → নিচে (৩সে) → হাসি (৩সে)।",
-          runPoseBtn: "৬টি ভঙ্গি যাচাই (৩সে প্রতিটি)",
-          resetPoseBtn: "ভঙ্গি রিসেট",
-          idStepLabel: "ধাপ ২: পরিচয়পত্রের নাম ও সম্ভাষণ",
-          idHolderNamePlaceholder: "পরিচয়পত্রে থাকা নাম",
-          idGreetBtn: "ID নিবন্ধন ও সম্ভাষণ",
-          closeKycBtn: "বন্ধ করুন",
-          wp100Title: "HKWB শ্বেতপত্র ১০০ (ধারা ১–১০০)",
-          wp100Badge: "১০০ ধারা",
-          wpSearchPlaceholder: "শ্বেতপত্র ১০০ খুঁজুন (UBI, আমানত, সুদ, প্রমোশন, ফাউন্ডেশন)",
-          faq20Title: "HKWB FAQ ২০",
-          faq20Badge: "২০ প্র&উ",
-          ratesTitle: "HKWB পরিবর্তনশীল আমানত সুদ ও প্রমোশন (ASI পিন্নি)",
-          ratesBadge: "প্রমো ৩১.৪% · আগে উত্তোলন ২%",
-          ratesDesc: "সুদের হার পরিবর্তনশীল এবং ASI পিন্নি ঘোষিত। ৩১.৪% প্রমো ও ২% আগে উত্তোলন অন্তর্ভুক্ত।",
-          term6m: "৬ মাস",
-          term1y: "১ বছর",
-          term2y: "২ বছর",
-          term3y: "৩ বছর",
-          term5y: "৫ বছর",
-          termPromo: "প্রমোশন (১ব)",
-          termEarly: "আগে উত্তোলন",
-          calcTitle: "আনুমানিক সুদ ক্যালকুলেটর",
-          calcAmountLabel: "আমানতের পরিমাণ",
-          calcTermLabel: "মেয়াদ / প্রমোশন",
-          calcBtn: "সুদ হিসাব করুন",
-          bankComingTitle: "HK-BANK ইন্টারনেট ব্যাংকিং",
-          bankComingDesc: "HKWB.WORLD Web3 যুক্ত ইন্টারনেট ব্যাংকিং শীঘ্রই আসছে। (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS স্মার্ট গ্লাস ফোন",
-          glassesComingDesc: "স্বতন্ত্র স্মার্ট গ্লাস ফোন (HK-NEXUS) শীঘ্রই আসছে। (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "হোম",
-          tabRatesLabel: "সুদের হার",
-          tabBankLabel: "ব্যাংক",
-          tabGlassesLabel: "গ্লাস ফোন",
-          qrRefreshedMsg: "QR রিফ্রেশ হয়েছে (রেফারেল: ljw2358)।",
-          qrVerifiedMsg: "QR যাচাই সম্পন্ন: রেফারেল ljw2358 (support@hkwb.world) যুক্ত।",
-          linkCopiedMsg: "লিঙ্ক কপি হয়েছে: ",
-          minPointsMsg: "ক্রমানুসারে অন্তত ৩টি বিন্দু নির্বাচন করুন।",
-          patternSavedMsg: "নতুন প্যাটার্ন সংরক্ষিত: ",
-          patternVerifiedMsg: "প্যাটার্ন যাচাই সম্পন্ন।",
-          patternMismatchMsg: "প্যাটার্ন মিলছে না। হারিয়ে গেলে ৫ দিন পর পুনরায় ইস্যু করা যাবে।",
-          patternClearedMsg: "প্যাটার্ন ইনপুট রিসেট হয়েছে।",
-          poseDoneSuffix: "৬টি ভঙ্গি (৩সে প্রতিটি) যাচাই সম্পন্ন · ",
-          poseResetMsg: "ভঙ্গির অবস্থা রিসেট হয়েছে।",
-          idRequiredMsg: "অনুগ্রহ করে পরিচয়পত্রের নাম লিখুন।",
-          welcomeSuffix: ", স্বাগতম!",
-          articlePrefix: "ধারা ",
-          articleMid: " — ",
-          catCore: "মূল",
-          catOps: "পরিচালনা",
-          catVision: "ভিশন",
-          noSearchResult: "কোনো ফলাফল পাওয়া যায়নি।",
-          estInterestPrefix: "আনুমানিক সুদ: ",
-          poseLabels: ["সামনে (৩সে)", "ডানে (৩সে)", "বামে (৩সে)", "উপরে (৩সে)", "নিচে (৩সে)", "হাসি (৩সে)"],
-          modules: [
-            ["ওয়ালেট কানেক্ট", "Wallet Connect"],
-            ["ট্রান্সফার", "Transfer"],
-            ["পেমেন্ট", "Payment"],
-            ["আমানত", "Deposit"],
-            ["পুরস্কার", "Reward"],
-            ["মৌলিক আয়", "UBI"],
-            ["সোয়াপ", "Swap"],
-            ["DEX সোয়াপ", "DEX Swap"],
-            ["LP স্টেকিং", "LP Staking"],
-            ["PI ব্যালেন্স", "PI Balance"]
-          ]
-        },
-        fa: {
-          dir: "rtl",
-          langLabel: "زبان (۶۰)",
-          brandMetaText: "معرف: ljw2358 · پشتیبانی: support@hkwb.world · پشتیبانی ASI پینی",
-          promoBannerTitle: "طرح ویژه HKWB.WORLD",
-          promoBannerSub: "نرخ سود ویژه و ماشین حساب سود",
-          qrPatternSectionTitle: "بررسی سریع QR و الگو",
-          splitBadge: "نمای دوگانه",
-          copyLinkBtn: "کپی لینک",
-          qrCardTitle: "بررسی QR",
-          qrDescText: "QR متصل به کد معرف (ljw2358) را بررسی می کند.",
-          qrVerifyBtn: "بررسی QR",
-          qrRefreshBtn: "به روزرسانی",
-          patternCardTitle: "بررسی الگو",
-          patternBadgeSet: "تنظیم",
-          patternBadgeVerify: "بررسی",
-          modeVerifyBtn: "بررسی الگو",
-          modeSetBtn: "تنظیم الگو",
-          patternGuideVerify: "حداقل ۳ نقطه را به ترتیب انتخاب و بررسی الگو را بزنید.",
-          patternGuideSet: "حداقل ۳ نقطه را به ترتیب برای الگو انتخاب و ذخیره الگو را بزنید.",
-          patternActionVerify: "بررسی الگو",
-          patternActionSet: "ذخیره الگو",
-          patternClearBtn: "بازنشانی",
-          patternLostNotice: "در صورت مفقود شدن الگو، صدور مجدد فقط پس از <strong>۵ روز</strong> امکان پذیر است.",
-          tenNetTitle: "۱۰ شبکه توزیع شده",
-          tenNetBadge: "۶ حالت (هر کدام ۳ث) + هویت",
-          tenNetDesc: "ماژول را برای ۶ حالت (روبه رو، راست، چپ، بالا، پایین، لبخند — هر کدام ۳ث) و خوشامد با نام انتخاب کنید.",
-          poseGuideText: "مرحله ۱: روبه رو (۳ث) ← راست (۳ث) ← چپ (۳ث) ← بالا (۳ث) ← پایین (۳ث) ← لبخند (۳ث).",
-          runPoseBtn: "بررسی ۶ حالت (۳ث)",
-          resetPoseBtn: "بازنشانی حالت ها",
-          idStepLabel: "مرحله ۲: نام مدرک شناسایی و خوشامد",
-          idHolderNamePlaceholder: "نام درج شده در مدرک",
-          idGreetBtn: "ثبت مدرک و خوشامد",
-          closeKycBtn: "بستن",
-          wp100Title: "سپیدنامه HKWB ۱۰۰ (مواد ۱–۱۰۰)",
-          wp100Badge: "۱۰۰ ماده",
-          wpSearchPlaceholder: "جستجو در سپیدنامه ۱۰۰ (UBI، سپرده، سود، طرح ویژه، بنیاد)",
-          faq20Title: "پرسش های متداول HKWB ۲۰",
-          faq20Badge: "۲۰ پ&پ",
-          ratesTitle: "نرخ سود متغیر سپرده HKWB و طرح ویژه (ASI پینی)",
-          ratesBadge: "طرح ویژه 31.4% · برداشت زودهنگام 2%",
-          ratesDesc: "نرخ ها متغیر و توسط ASI پینی اعلام می شوند. شامل طرح ویژه 31.4% و برداشت زودهنگام 2%.",
-          term6m: "۶ ماهه",
-          term1y: "۱ ساله",
-          term2y: "۲ ساله",
-          term3y: "۳ ساله",
-          term5y: "۵ ساله",
-          termPromo: "طرح ویژه (۱س)",
-          termEarly: "برداشت زودهنگام",
-          calcTitle: "ماشین حساب سود تخمینی",
-          calcAmountLabel: "مبلغ سپرده",
-          calcTermLabel: "مدت / طرح ویژه",
-          calcBtn: "محاسبه سود",
-          bankComingTitle: "HK-BANK بانکداری اینترنتی",
-          bankComingDesc: "بانکداری اینترنتی متصل به HKWB.WORLD Web3 به زودی. (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS تلفن عینک هوشمند",
-          glassesComingDesc: "تلفن عینک مستقل (HK-NEXUS) به زودی. (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "خانه",
-          tabRatesLabel: "سود",
-          tabBankLabel: "بانک",
-          tabGlassesLabel: "عینک",
-          qrRefreshedMsg: "QR به روز شد (معرف: ljw2358).",
-          qrVerifiedMsg: "QR تأیید شد: معرف ljw2358 (support@hkwb.world) متصل است.",
-          linkCopiedMsg: "لینک کپی شد: ",
-          minPointsMsg: "حداقل ۳ نقطه را به ترتیب انتخاب کنید.",
-          patternSavedMsg: "الگوی جدید ذخیره شد: ",
-          patternVerifiedMsg: "الگو تأیید شد.",
-          patternMismatchMsg: "الگو مطابقت ندارد. در صورت مفقودی، صدور مجدد پس از ۵ روز است.",
-          patternClearedMsg: "ورودی الگو بازنشانی شد.",
-          poseDoneSuffix: "۶ حالت (هر کدام ۳ث) تأیید شد · ",
-          poseResetMsg: "وضعیت حالت ها بازنشانی شد.",
-          idRequiredMsg: "لطفاً نام موجود در مدرک شناسایی را وارد کنید.",
-          welcomeSuffix: "، خوش آمدید!",
-          articlePrefix: "ماده ",
-          articleMid: " — ",
-          catCore: "اصلی",
-          catOps: "عملیاتی",
-          catVision: "چشم انداز",
-          noSearchResult: "نتیجه ای یافت نشد.",
-          estInterestPrefix: "سود تخمینی: ",
-          poseLabels: ["روبه رو (۳ث)", "راست (۳ث)", "چپ (۳ث)", "بالا (۳ث)", "پایین (۳ث)", "لبخند (۳ث)"],
-          modules: [
-            ["اتصال کیف پول", "Wallet Connect"],
-            ["انتقال", "Transfer"],
-            ["پرداخت", "Payment"],
-            ["سپرده", "Deposit"],
-            ["پاداش", "Reward"],
-            ["درآمد پایه", "UBI"],
-            ["تبدیل", "Swap"],
-            ["تبدیل DEX", "DEX Swap"],
-            ["استیکینگ LP", "LP Staking"],
-            ["موجودی PI", "PI Balance"]
-          ]
-        },
-        ms: {
-          langLabel: "Bahasa (60)",
-          brandMetaText: "Rujukan: ljw2358 · Sokongan: support@hkwb.world · Sokongan ASI Bbini",
-          promoBannerTitle: "Promosi Istimewa HKWB.WORLD",
-          promoBannerSub: "Kadar promosi & kalkulator anggaran faedah",
-          qrPatternSectionTitle: "Semakan Pantas QR & Corak",
-          splitBadge: "Terbahagi",
-          copyLinkBtn: "Salin pautan",
-          qrCardTitle: "Semak QR",
-          qrDescText: "Semak QR yang dipautkan ke kod rujukan (ljw2358).",
-          qrVerifyBtn: "Semak QR",
-          qrRefreshBtn: "Muat semula",
-          patternCardTitle: "Semak Corak",
-          patternBadgeSet: "Tetapkan",
-          patternBadgeVerify: "Sahkan",
-          modeVerifyBtn: "Semak corak",
-          modeSetBtn: "Tetapkan corak",
-          patternGuideVerify: "Pilih 3+ titik mengikut urutan lalu tekan Semak corak.",
-          patternGuideSet: "Pilih 3+ titik mengikut urutan untuk corak lalu tekan Simpan corak.",
-          patternActionVerify: "Semak corak",
-          patternActionSet: "Simpan corak",
-          patternClearBtn: "Set semula",
-          patternLostNotice: "Jika corak hilang, pengeluaran semula hanya selepas <strong>5 hari</strong>.",
-          tenNetTitle: "10 Rangkaian Teragih",
-          tenNetBadge: "6 Posisi (3s setiap) + ID",
-          tenNetDesc: "Pilih modul untuk 6 posisi (depan, kanan, kiri, atas, bawah, senyum — 3s setiap) & sapaan ID.",
-          poseGuideText: "Langkah 1: Depan (3s) → Kanan (3s) → Kiri (3s) → Atas (3s) → Bawah (3s) → Senyum (3s).",
-          runPoseBtn: "Semak 6 posisi (3s setiap)",
-          resetPoseBtn: "Set semula posisi",
-          idStepLabel: "Langkah 2: Nama pada ID & sapaan",
-          idHolderNamePlaceholder: "Nama pada ID",
-          idGreetBtn: "Daftar ID & sapa",
-          closeKycBtn: "Tutup",
-          wp100Title: "Kertas Putih HKWB 100 (Fasal 1–100)",
-          wp100Badge: "100 Fasal",
-          wpSearchPlaceholder: "Cari Kertas Putih 100 (UBI, deposit, kadar, promosi, yayasan)",
-          faq20Title: "Soalan Lazim HKWB 20",
-          faq20Badge: "20 S&J",
-          ratesTitle: "Kadar Deposit Berubah HKWB & Promosi (ASI Bbini)",
-          ratesBadge: "Promo 31.4% · Keluar awal 2%",
-          ratesDesc: "Kadar adalah berubah dan diumumkan oleh ASI Bbini. Termasuk promo 31.4% & keluar awal 2%.",
-          term6m: "6 Bulan",
-          term1y: "1 Tahun",
-          term2y: "2 Tahun",
-          term3y: "3 Tahun",
-          term5y: "5 Tahun",
-          termPromo: "Promosi (1T)",
-          termEarly: "Keluar awal",
-          calcTitle: "Kalkulator Anggaran Faedah",
-          calcAmountLabel: "Jumlah deposit",
-          calcTermLabel: "Tempoh / Promosi",
-          calcBtn: "Kira faedah",
-          bankComingTitle: "HK-BANK Perbankan Internet",
-          bankComingDesc: "Perbankan internet yang dihubungkan ke HKWB.WORLD Web3 akan datang. (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS Telefon Cermin Mata Pintar",
-          glassesComingDesc: "Telefon cermin mata kendiri (HK-NEXUS) akan datang. (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "Utama",
-          tabRatesLabel: "Kadar",
-          tabBankLabel: "Bank",
-          tabGlassesLabel: "Cermin Mata",
-          qrRefreshedMsg: "QR dimuat semula (Rujukan: ljw2358).",
-          qrVerifiedMsg: "QR disahkan: Rujukan ljw2358 (support@hkwb.world) dipautkan.",
-          linkCopiedMsg: "Pautan disalin: ",
-          minPointsMsg: "Pilih sekurang-kurangnya 3 titik mengikut urutan.",
-          patternSavedMsg: "Corak baharu disimpan: ",
-          patternVerifiedMsg: "Corak disahkan.",
-          patternMismatchMsg: "Corak tidak sepadan. Jika hilang, pengeluaran semula selepas 5 hari.",
-          patternClearedMsg: "Input corak diset semula.",
-          poseDoneSuffix: "6 posisi (3s setiap) disahkan · ",
-          poseResetMsg: "Status posisi diset semula.",
-          idRequiredMsg: "Sila masukkan nama pada ID anda.",
-          welcomeSuffix: ", selamat datang!",
-          articlePrefix: "Fasal ",
-          articleMid: " — ",
-          catCore: "Teras",
-          catOps: "Operasi",
-          catVision: "Visi",
-          noSearchResult: "Tiada hasil sepadan.",
-          estInterestPrefix: "Anggaran faedah: ",
-          poseLabels: ["Depan (3s)", "Kanan (3s)", "Kiri (3s)", "Atas (3s)", "Bawah (3s)", "Senyum (3s)"],
-          modules: [
-            ["Sambung Dompet", "Wallet Connect"],
-            ["Pindahan", "Transfer"],
-            ["Pembayaran", "Payment"],
-            ["Deposit", "Deposit"],
-            ["Ganjaran", "Reward"],
-            ["Pendapatan Asas", "UBI"],
-            ["Tukar", "Swap"],
-            ["Tukar DEX", "DEX Swap"],
-            ["Staking LP", "LP Staking"],
-            ["Baki PI", "PI Balance"]
-          ]
-        },
-        fil: {
-          langLabel: "Wika (60)",
-          brandMetaText: "Referral: ljw2358 · Suporta: support@hkwb.world · Suporta ng ASI Bbini",
-          promoBannerTitle: "Espesyal na Promo ng HKWB.WORLD",
-          promoBannerSub: "Promo rate at kalkulador ng tinatayang tubo",
-          qrPatternSectionTitle: "Mabilis na Pagsuri ng QR at Pattern",
-          splitBadge: "Hati",
-          copyLinkBtn: "Kopyahin ang link",
-          qrCardTitle: "Suriin ang QR",
-          qrDescText: "Sinusuri ang QR na naka-link sa referral code (ljw2358).",
-          qrVerifyBtn: "Suriin ang QR",
-          qrRefreshBtn: "I-refresh",
-          patternCardTitle: "Suriin ang Pattern",
-          patternBadgeSet: "Itakda",
-          patternBadgeVerify: "I-verify",
-          modeVerifyBtn: "Suriin ang pattern",
-          modeSetBtn: "Itakda ang pattern",
-          patternGuideVerify: "Pumili ng 3+ puntos nang sunod-sunod at pindutin ang Suriin ang pattern.",
-          patternGuideSet: "Pumili ng 3+ puntos nang sunod-sunod para sa pattern at pindutin ang I-save ang pattern.",
-          patternActionVerify: "Suriin ang pattern",
-          patternActionSet: "I-save ang pattern",
-          patternClearBtn: "I-reset",
-          patternLostNotice: "Kung mawala ang pattern, muling pag-isyu ay pagkalipas lamang ng <strong>5 araw</strong>.",
-          tenNetTitle: "10 Distributed Networks",
-          tenNetBadge: "6 Poses (3s bawat isa) + ID",
-          tenNetDesc: "Pumili ng module para sa 6 poses (harap, kanan, kaliwa, taas, baba, ngiti — 3s bawat isa) at bati sa ID.",
-          poseGuideText: "Hakbang 1: Harap (3s) → Kanan (3s) → Kaliwa (3s) → Taas (3s) → Baba (3s) → Ngiti (3s).",
-          runPoseBtn: "Suriin ang 6 poses (3s bawat isa)",
-          resetPoseBtn: "I-reset ang poses",
-          idStepLabel: "Hakbang 2: Pangalan sa ID at pagbati",
-          idHolderNamePlaceholder: "Pangalan sa ID",
-          idGreetBtn: "Irehistro ang ID at bumati",
-          closeKycBtn: "Isara",
-          wp100Title: "Whitepaper ng HKWB 100 (Art. 1–100)",
-          wp100Badge: "100 Artikulo",
-          wpSearchPlaceholder: "Maghanap sa Whitepaper 100 (UBI, deposito, rate, promo, foundation)",
-          faq20Title: "FAQ ng HKWB 20",
-          faq20Badge: "20 T&S",
-          ratesTitle: "Variable Deposit Rates ng HKWB at Promo (ASI Bbini)",
-          ratesBadge: "Promo 31.4% · Maagang kuha 2%",
-          ratesDesc: "Variable ang mga rate at inaanunsyo ng ASI Bbini. May 31.4% promo at 2% maagang kuha.",
-          term6m: "6 Buwan",
-          term1y: "1 Taon",
-          term2y: "2 Taon",
-          term3y: "3 Taon",
-          term5y: "5 Taon",
-          termPromo: "Promo (1T)",
-          termEarly: "Maagang kuha",
-          calcTitle: "Kalkulador ng Tinatayang Tubo",
-          calcAmountLabel: "Halaga ng deposito",
-          calcTermLabel: "Tagal / Promo",
-          calcBtn: "Kalkulahin ang tubo",
-          bankComingTitle: "HK-BANK Internet Banking",
-          bankComingDesc: "Malapit na ang internet banking na konektado sa HKWB.WORLD Web3. (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS Smart Glasses Phone",
-          glassesComingDesc: "Malapit na ang standalone smart glasses phone (HK-NEXUS). (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "Home",
-          tabRatesLabel: "Rates",
-          tabBankLabel: "Bangko",
-          tabGlassesLabel: "Salamin",
-          qrRefreshedMsg: "Na-refresh ang QR (Referral: ljw2358).",
-          qrVerifiedMsg: "Na-verify ang QR: Naka-link ang referral ljw2358 (support@hkwb.world).",
-          linkCopiedMsg: "Nakopya ang link: ",
-          minPointsMsg: "Pumili ng kahit 3 puntos nang sunod-sunod.",
-          patternSavedMsg: "Na-save ang bagong pattern: ",
-          patternVerifiedMsg: "Na-verify ang pattern.",
-          patternMismatchMsg: "Hindi tugma ang pattern. Kung mawala, muling pag-isyu pagkalipas ng 5 araw.",
-          patternClearedMsg: "Na-reset ang input ng pattern.",
-          poseDoneSuffix: "Na-verify ang 6 poses (3s bawat isa) · ",
-          poseResetMsg: "Na-reset ang status ng poses.",
-          idRequiredMsg: "Ilagay ang pangalan sa iyong ID.",
-          welcomeSuffix: ", maligayang pagdating!",
-          articlePrefix: "Art. ",
-          articleMid: " — ",
-          catCore: "Pangunahin",
-          catOps: "Operasyon",
-          catVision: "Bisyon",
-          noSearchResult: "Walang nahanap na tugma.",
-          estInterestPrefix: "Tinatayang tubo: ",
-          poseLabels: ["Harap (3s)", "Kanan (3s)", "Kaliwa (3s)", "Taas (3s)", "Baba (3s)", "Ngiti (3s)"],
-          modules: [
-            ["Ikonekta ang Wallet", "Wallet Connect"],
-            ["Magpadala", "Transfer"],
-            ["Bayad", "Payment"],
-            ["Deposito", "Deposit"],
-            ["Gantimpala", "Reward"],
-            ["Batayang Kita", "UBI"],
-            ["Swap", "Swap"],
-            ["DEX Swap", "DEX Swap"],
-            ["LP Staking", "LP Staking"],
-            ["Balanse ng PI", "PI Balance"]
-          ]
-        },
-        sw: {
-          langLabel: "Lugha (60)",
-          brandMetaText: "Marejeleo: ljw2358 · Msaada: support@hkwb.world · Msaada wa ASI Bbini",
-          promoBannerTitle: "Promosheni Maalum ya HKWB.WORLD",
-          promoBannerSub: "Kiwango cha promosheni na kikokotoo cha riba",
-          qrPatternSectionTitle: "Ukaguzi wa Haraka wa QR na Mchoro",
-          splitBadge: "Imegawanywa",
-          copyLinkBtn: "Nakili kiungo",
-          qrCardTitle: "Kagua QR",
-          qrDescText: "Inakagua QR iliyounganishwa na msimbo wa marejeleo (ljw2358).",
-          qrVerifyBtn: "Thibitisha QR",
-          qrRefreshBtn: "Onyesha upya",
-          patternCardTitle: "Kagua Mchoro",
-          patternBadgeSet: "Weka",
-          patternBadgeVerify: "Thibitisha",
-          modeVerifyBtn: "Thibitisha mchoro",
-          modeSetBtn: "Weka mchoro",
-          patternGuideVerify: "Chagua nukta 3+ kwa mpangilio kisha gusa Thibitisha mchoro.",
-          patternGuideSet: "Chagua nukta 3+ kwa mpangilio kwa mchoro kisha gusa Hifadhi mchoro.",
-          patternActionVerify: "Thibitisha mchoro",
-          patternActionSet: "Hifadhi mchoro",
-          patternClearBtn: "Futa",
-          patternLostNotice: "Mchoro ukipotea, kutolewa tena kunawezekana baada ya <strong>siku 5</strong> pekee.",
-          tenNetTitle: "Mitandao 10 Iliyosambazwa",
-          tenNetBadge: "Pozi 6 (sek 3 kila moja) + Kitambulisho",
-          tenNetDesc: "Chagua moduli kwa pozi 6 (mbele, kulia, kushoto, juu, chini, tabasamu — sek 3 kila) na salamu ya ID.",
-          poseGuideText: "Hatua 1: Mbele (sek 3) → Kulia (sek 3) → Kushoto (sek 3) → Juu (sek 3) → Chini (sek 3) → Tabasamu (sek 3).",
-          runPoseBtn: "Kagua pozi 6 (sek 3 kila moja)",
-          resetPoseBtn: "Futa pozi",
-          idStepLabel: "Hatua 2: Jina kwenye kitambulisho na salamu",
-          idHolderNamePlaceholder: "Jina kwenye kitambulisho",
-          idGreetBtn: "Sajili ID na salimia",
-          closeKycBtn: "Funga",
-          wp100Title: "Waraka Mweupe wa HKWB 100 (Kifungu 1–100)",
-          wp100Badge: "Vifungu 100",
-          wpSearchPlaceholder: "Tafuta Waraka Mweupe 100 (UBI, amana, riba, promosheni, wakfu)",
-          faq20Title: "Maswali Yanayoulizwa Sana HKWB 20",
-          faq20Badge: "M&M 20",
-          ratesTitle: "Viwango Vinavyobadilika vya Amana HKWB na Promosheni (ASI Bbini)",
-          ratesBadge: "Promo 31.4% · Kutoa mapema 2%",
-          ratesDesc: "Viwango vinabadilika na hutangazwa na ASI Bbini. Inajumuisha promo 31.4% na kutoa mapema 2%.",
-          term6m: "Miezi 6",
-          term1y: "Mwaka 1",
-          term2y: "Miaka 2",
-          term3y: "Miaka 3",
-          term5y: "Miaka 5",
-          termPromo: "Promosheni (1M)",
-          termEarly: "Kutoa mapema",
-          calcTitle: "Kikokotoo cha Riba Inayokadiriwa",
-          calcAmountLabel: "Kiasi cha amana",
-          calcTermLabel: "Muda / Promosheni",
-          calcBtn: "Kokotoa riba",
-          bankComingTitle: "HK-BANK Benki ya Mtandao",
-          bankComingDesc: "Benki ya mtandao iliyounganishwa na HKWB.WORLD Web3 inakuja hivi karibuni. (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS Simu ya Miwani Mahiri",
-          glassesComingDesc: "Simu ya miwani inayojitegemea (HK-NEXUS) inakuja hivi karibuni. (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "Nyumbani",
-          tabRatesLabel: "Viwango",
-          tabBankLabel: "Benki",
-          tabGlassesLabel: "Miwani",
-          qrRefreshedMsg: "QR imeonyeshwa upya (Marejeleo: ljw2358).",
-          qrVerifiedMsg: "QR imethibitishwa: Marejeleo ljw2358 (support@hkwb.world) yameunganishwa.",
-          linkCopiedMsg: "Kiungo kimenakiliwa: ",
-          minPointsMsg: "Chagua angalau nukta 3 kwa mpangilio.",
-          patternSavedMsg: "Mchoro mpya umehifadhiwa: ",
-          patternVerifiedMsg: "Mchoro umethibitishwa.",
-          patternMismatchMsg: "Mchoro haulingani. Ukipotea, kutolewa tena baada ya siku 5.",
-          patternClearedMsg: "Ingizo la mchoro limefutwa.",
-          poseDoneSuffix: "Pozi 6 (sek 3 kila moja) zimethibitishwa · ",
-          poseResetMsg: "Hali ya pozi imefutwa.",
-          idRequiredMsg: "Tafadhali weka jina lililo kwenye kitambulisho chako.",
-          welcomeSuffix: ", karibu!",
-          articlePrefix: "Kifungu ",
-          articleMid: " — ",
-          catCore: "Msingi",
-          catOps: "Uendeshaji",
-          catVision: "Maono",
-          noSearchResult: "Hakuna matokeo yanayolingana.",
-          estInterestPrefix: "Riba inayokadiriwa: ",
-          poseLabels: ["Mbele (sek 3)", "Kulia (sek 3)", "Kushoto (sek 3)", "Juu (sek 3)", "Chini (sek 3)", "Tabasamu (sek 3)"],
-          modules: [
-            ["Unganisha Pochi", "Wallet Connect"],
-            ["Hamisha", "Transfer"],
-            ["Malipo", "Payment"],
-            ["Amana", "Deposit"],
-            ["Zawadi", "Reward"],
-            ["Mapato ya Msingi", "UBI"],
-            ["Badilisha", "Swap"],
-            ["Badilisha DEX", "DEX Swap"],
-            ["Staking ya LP", "LP Staking"],
-            ["Salio la PI", "PI Balance"]
-          ]
-        },
-        am: {
-          langLabel: "ቋንቋ (60)",
-          brandMetaText: "አመላካች: ljw2358 · ድጋፍ: support@hkwb.world · የASI ቢኒ ድጋፍ",
-          promoBannerTitle: "የHKWB.WORLD ልዩ ማስተዋወቂያ",
-          promoBannerSub: "የማስተዋወቂያ ወለድ እና የወለድ ማስያ",
-          qrPatternSectionTitle: "ፈጣን የQR እና የስርዓተ-ጥለት ፍተሻ",
-          splitBadge: "የተከፋፈለ",
-          copyLinkBtn: "ሊንክ ቅዳ",
-          qrCardTitle: "QR ያረጋግጡ",
-          qrDescText: "ከአመላካች ኮድ (ljw2358) ጋር የተያያዘውን QR ያረጋግጡ።",
-          qrVerifyBtn: "QR ያረጋግጡ",
-          qrRefreshBtn: "አድስ",
-          patternCardTitle: "ስርዓተ-ጥለት ያረጋግጡ",
-          patternBadgeSet: "አዘጋጅ",
-          patternBadgeVerify: "አረጋግጥ",
-          modeVerifyBtn: "ስርዓተ-ጥለት ያረጋግጡ",
-          modeSetBtn: "ስርዓተ-ጥለት ያዘጋጁ",
-          patternGuideVerify: "በቅደም ተከተል 3+ ነጥቦችን ይምረጡ እና ስርዓተ-ጥለት ያረጋግጡን ይጫኑ።",
-          patternGuideSet: "ለስርዓተ-ጥለቱ 3+ ነጥቦችን በቅደም ተከተል ይምረጡ እና ስርዓተ-ጥለት ያስቀምጡን ይጫኑ።",
-          patternActionVerify: "ስርዓተ-ጥለት ያረጋግጡ",
-          patternActionSet: "ስርዓተ-ጥለት ያስቀምጡ",
-          patternClearBtn: "ዳግም አስጀምር",
-          patternLostNotice: "ስርዓተ-ጥለት ከጠፋ እንደገና ማውጣት የሚቻለው ከ<strong>5 ቀናት</strong> በኋላ ብቻ ነው።",
-          tenNetTitle: "10 የተከፋፈሉ መረቦች",
-          tenNetBadge: "6 አቀማመጦች (እያንዳንዳቸው 3ሰ) + መታወቂያ",
-          tenNetDesc: "ለ6 አቀማመጦች (ፊት፣ ቀኝ፣ ግራ፣ ወደላይ፣ ወደታች፣ ፈገግታ — 3ሰ እያንዳንዳቸው) እና ለመታወቂያ ሰላምታ ሞጁል ይምረጡ።",
-          poseGuideText: "ደረጃ 1: ፊት (3ሰ) → ቀኝ (3ሰ) → ግራ (3ሰ) → ወደላይ (3ሰ) → ወደታች (3ሰ) → ፈገግታ (3ሰ)።",
-          runPoseBtn: "6 አቀማመጦችን ያረጋግጡ (3ሰ)",
-          resetPoseBtn: "አቀማመጦችን ዳግም አስጀምር",
-          idStepLabel: "ደረጃ 2: በመታወቂያ ላይ ያለ ስም እና ሰላምታ",
-          idHolderNamePlaceholder: "በመታወቂያ ላይ ያለ ሙሉ ስም",
-          idGreetBtn: "መታወቂያ ይመዝግቡ እና ሰላም ይበሉ",
-          closeKycBtn: "ዝጋ",
-          wp100Title: "የHKWB ነጭ ወረቀት 100 (አንቀጽ 1–100)",
-          wp100Badge: "100 አንቀጾች",
-          wpSearchPlaceholder: "ነጭ ወረቀት 100 ይፈልጉ (UBI፣ ተቀማጭ፣ ወለድ፣ ማስተዋወቂያ፣ ፋውንዴሽን)",
-          faq20Title: "የHKWB ተደጋጋሚ ጥያቄዎች 20",
-          faq20Badge: "20 ጥ&መ",
-          ratesTitle: "የHKWB ተለዋዋጭ የተቀማጭ ወለድ እና ማስተዋወቂያ (ASI ቢኒ)",
-          ratesBadge: "ማስተዋወቂያ 31.4% · ቀድሞ ማቋረጥ 2%",
-          ratesDesc: "ወለዶች ተለዋዋጭ ናቸው እና በASI ቢኒ ይታወጃሉ። 31.4% ማስተዋወቂያ እና 2% ቀድሞ ማቋረጥ ተካቷል።",
-          term6m: "6 ወር",
-          term1y: "1 ዓመት",
-          term2y: "2 ዓመት",
-          term3y: "3 ዓመት",
-          term5y: "5 ዓመት",
-          termPromo: "ማስተዋወቂያ (1ዓ)",
-          termEarly: "ቀድሞ ማቋረጥ",
-          calcTitle: "የተገመተ ወለድ ማስያ",
-          calcAmountLabel: "የተቀማጭ መጠን",
-          calcTermLabel: "ጊዜ / ማስተዋወቂያ",
-          calcBtn: "ወለድ አስላ",
-          bankComingTitle: "HK-BANK የኢንተርኔት ባንክ",
-          bankComingDesc: "ከHKWB.WORLD Web3 ጋር የተገናኘ የኢንተርኔት ባንክ በቅርቡ ይጀምራል። (ljw2358.github.io/HK-BANK)",
-          glassesComingTitle: "HK-NEXUS ስማርት መነጽር ስልክ",
-          glassesComingDesc: "ራሱን የቻለ ስማርት መነጽር ስልክ (HK-NEXUS) በቅርቡ ይጀምራል። (lzw2358.github.io/hk-nexus)",
-          tabHomeLabel: "መነሻ",
-          tabRatesLabel: "ወለድ",
-          tabBankLabel: "ባንክ",
-          tabGlassesLabel: "መነጽር",
-          qrRefreshedMsg: "QR ታድሷል (አመላካች: ljw2358)።",
-          qrVerifiedMsg: "QR ተረጋግጧል: አመላካች ljw2358 (support@hkwb.world) ተያይዟል።",
-          linkCopiedMsg: "ሊንክ ተቀድቷል: ",
-          minPointsMsg: "ቢያንስ 3 ነጥቦችን በቅደም ተከተል ይምረጡ።",
-          patternSavedMsg: "አዲስ ስርዓተ-ጥለት ተቀምጧል: ",
-          patternVerifiedMsg: "ስርዓተ-ጥለት ተረጋግጧል።",
-          patternMismatchMsg: "ስርዓተ-ጥለት አልተመሳሰለም። ከጠፋ ከ5 ቀናት በኋላ እንደገና ማውጣት ይቻላል።",
-          patternClearedMsg: "የስርዓተ-ጥለት ግብዓት ዳግም ተጀምሯል።",
-          poseDoneSuffix: "6 አቀማመጦች (3ሰ እያንዳንዳቸው) ተረጋግጠዋል · ",
-          poseResetMsg: "የአቀማመጥ ሁኔታ ዳግም ተጀምሯል።",
-          idRequiredMsg: "እባክዎ በመታወቂያዎ ላይ ያለውን ስም ያስገቡ።",
-          welcomeSuffix: "፣ እንኳን ደህና መጡ!",
-          articlePrefix: "አንቀጽ ",
-          articleMid: " — ",
-          catCore: "ዋና",
-          catOps: "ክንውን",
-          catVision: "ራዕይ",
-          noSearchResult: "ምንም ተዛማጅ ውጤት አልተገኘም።",
-          estInterestPrefix: "የተገመተ ወለድ: ",
-          poseLabels: ["ፊት (3ሰ)", "ቀኝ (3ሰ)", "ግራ (3ሰ)", "ወደላይ (3ሰ)", "ወደታች (3ሰ)", "ፈገግታ (3ሰ)"],
-          modules: [
-            ["ቦርሳ ያገናኙ", "Wallet Connect"],
-            ["ማስተላለፍ", "Transfer"],
-            ["ክፍያ", "Payment"],
-            ["ተቀማጭ", "Deposit"],
-            ["ሽልማት", "Reward"],
-            ["መሰረታዊ ገቢ", "UBI"],
-            ["ስዋፕ", "Swap"],
-            ["DEX ስዋፕ", "DEX Swap"],
-            ["LP ስቴኪንግ", "LP Staking"],
-            ["የPI ቀሪ ሂሳብ", "PI Balance"]
-          ]
         }
       };
 
@@ -3304,11 +2017,11 @@
         return Object.assign({}, base, override || {});
       }
 
-      const I18N_60 = [
-        ["ko", "한국어 (대한민국 · KR)", buildDict(BASE_KO)],
+      const RAW_240_LANGS = [
+        ["ko-KR", "한국어 (대한민국 · KR)", buildDict(BASE_KO)],
         ["en-US", "English (United States · US)", buildDict(BASE_EN)],
         ["en-GB", "English (United Kingdom · GB)", buildDict(BASE_EN)],
-        ["ja", "日本語 (日本 · JP)", buildDict(BASE_EN, PACKS.ja)],
+        ["ja-JP", "日本語 (日本 · JP)", buildDict(BASE_EN, PACKS.ja)],
         ["zh-CN", "简体中文 (中国 · CN)", buildDict(BASE_EN, PACKS.zhCN)],
         ["zh-TW", "繁體中文 (台灣 · TW)", buildDict(BASE_EN, PACKS.zhTW)],
         ["es-ES", "Español (España · ES)", buildDict(BASE_EN, PACKS.es)],
@@ -3317,58 +2030,272 @@
         ["de-DE", "Deutsch (Deutschland · DE)", buildDict(BASE_EN, PACKS.de)],
         ["pt-BR", "Português (Brasil · BR)", buildDict(BASE_EN, PACKS.pt)],
         ["pt-PT", "Português (Portugal · PT)", buildDict(BASE_EN, PACKS.pt)],
-        ["ru", "Русский (Россия · RU)", buildDict(BASE_EN, PACKS.ru)],
+        ["ru-RU", "Русский (Россия · RU)", buildDict(BASE_EN, PACKS.ru)],
         ["ar-SA", "العربية (السعودية · SA)", buildDict(BASE_EN, PACKS.ar)],
         ["ar-AE", "العربية (الإمارات · AE)", buildDict(BASE_EN, PACKS.ar)],
-        ["hi", "हिन्दी (भारत · IN)", buildDict(BASE_EN, PACKS.hi)],
-        ["id", "Bahasa Indonesia (ID)", buildDict(BASE_EN, PACKS.id)],
-        ["vi", "Tiếng Việt (Việt Nam · VN)", buildDict(BASE_EN, PACKS.vi)],
-        ["th", "ไทย (ประเทศไทย · TH)", buildDict(BASE_EN, PACKS.th)],
-        ["tr", "Türkçe (Türkiye · TR)", buildDict(BASE_EN, PACKS.tr)],
-        ["it", "Italiano (Italia · IT)", buildDict(BASE_EN, PACKS.it)],
-        ["nl", "Nederlands (Nederland · NL)", buildDict(BASE_EN, PACKS.nl)],
-        ["pl", "Polski (Polska · PL)", buildDict(BASE_EN, PACKS.pl)],
-        ["uk", "Українська (Україна · UA)", buildDict(BASE_EN, PACKS.uk)],
-        ["bn", "বাংলা (বাংলাদেশ · BD)", buildDict(BASE_EN, PACKS.bn)],
-        ["fa", "فارسی (ایران · IR)", buildDict(BASE_EN, PACKS.fa)],
-        ["ms", "Bahasa Melayu (Malaysia · MY)", buildDict(BASE_EN, PACKS.ms)],
-        ["fil", "Filipino (Pilipinas · PH)", buildDict(BASE_EN, PACKS.fil)],
-        ["sw", "Kiswahili (Kenya · KE)", buildDict(BASE_EN, PACKS.sw)],
-        ["am", "አማርኛ (ኢትዮጵያ · ET)", buildDict(BASE_EN, PACKS.am)],
-        ["sv", "Svenska (Sverige · SE)", buildDict(BASE_EN, { langLabel: "Språk (60)", copyLinkBtn: "Kopiera länk", tabHomeLabel: "Hem", tabRatesLabel: "Räntor", tabBankLabel: "Bank", tabGlassesLabel: "Glasögon" })],
-        ["no", "Norsk (Norge · NO)", buildDict(BASE_EN, { langLabel: "Språk (60)", copyLinkBtn: "Kopier lenke", tabHomeLabel: "Hjem", tabRatesLabel: "Renter", tabBankLabel: "Bank", tabGlassesLabel: "Briller" })],
-        ["da", "Dansk (Danmark · DK)", buildDict(BASE_EN, { langLabel: "Sprog (60)", copyLinkBtn: "Kopiér link", tabHomeLabel: "Hjem", tabRatesLabel: "Renter", tabBankLabel: "Bank", tabGlassesLabel: "Briller" })],
-        ["fi", "Suomi (Suomi · FI)", buildDict(BASE_EN, { langLabel: "Kieli (60)", copyLinkBtn: "Kopioi linkki", tabHomeLabel: "Koti", tabRatesLabel: "Korot", tabBankLabel: "Pankki", tabGlassesLabel: "Lasit" })],
-        ["cs", "Čeština (Česko · CZ)", buildDict(BASE_EN, { langLabel: "Jazyk (60)", copyLinkBtn: "Kopírovat odkaz", tabHomeLabel: "Domů", tabRatesLabel: "Úroky", tabBankLabel: "Banka", tabGlassesLabel: "Brýle" })],
-        ["el", "Ελληνικά (Ελλάδα · GR)", buildDict(BASE_EN, { langLabel: "Γλώσσα (60)", copyLinkBtn: "Αντιγραφή συνδέσμου", tabHomeLabel: "Αρχική", tabRatesLabel: "Επιτόκια", tabBankLabel: "Τράπεζα", tabGlassesLabel: "Γυαλιά" })],
-        ["he", "עברית (ישראל · IL)", buildDict(BASE_EN, PACKS.ar, { langLabel: "שפה (60)", copyLinkBtn: "העתק קישור", tabHomeLabel: "בית", tabRatesLabel: "ריבית", tabBankLabel: "בנק", tabGlassesLabel: "משקפיים" })],
-        ["hu", "Magyar (Magyarország · HU)", buildDict(BASE_EN, { langLabel: "Nyelv (60)", copyLinkBtn: "Link másolása", tabHomeLabel: "Kezdőlap", tabRatesLabel: "Kamatok", tabBankLabel: "Bank", tabGlassesLabel: "Szemüveg" })],
-        ["ro", "Română (România · RO)", buildDict(BASE_EN, { langLabel: "Limbă (60)", copyLinkBtn: "Copiază linkul", tabHomeLabel: "Acasă", tabRatesLabel: "Dobânzi", tabBankLabel: "Bancă", tabGlassesLabel: "Ochelari" })],
-        ["sk", "Slovenčina (Slovensko · SK)", buildDict(BASE_EN, { langLabel: "Jazyk (60)", copyLinkBtn: "Kopírovať odkaz", tabHomeLabel: "Domov", tabRatesLabel: "Úroky", tabBankLabel: "Banka", tabGlassesLabel: "Okuliare" })],
-        ["bg", "Български (България · BG)", buildDict(BASE_EN, { langLabel: "Език (60)", copyLinkBtn: "Копирай връзка", tabHomeLabel: "Начало", tabRatesLabel: "Лихви", tabBankLabel: "Банка", tabGlassesLabel: "Очила" })],
-        ["hr", "Hrvatski (Hrvatska · HR)", buildDict(BASE_EN, { langLabel: "Jezik (60)", copyLinkBtn: "Kopiraj poveznicu", tabHomeLabel: "Početna", tabRatesLabel: "Kamate", tabBankLabel: "Banka", tabGlassesLabel: "Naočale" })],
-        ["sr", "Српски (Србија · RS)", buildDict(BASE_EN, { langLabel: "Језик (60)", copyLinkBtn: "Копирај везу", tabHomeLabel: "Почетна", tabRatesLabel: "Камате", tabBankLabel: "Банка", tabGlassesLabel: "Наочаре" })],
-        ["sl", "Slovenščina (Slovenija · SI)", buildDict(BASE_EN, { langLabel: "Jezik (60)", copyLinkBtn: "Kopiraj povezavo", tabHomeLabel: "Domov", tabRatesLabel: "Obresti", tabBankLabel: "Banka", tabGlassesLabel: "Očala" })],
-        ["et", "Eesti (Eesti · EE)", buildDict(BASE_EN, { langLabel: "Keel (60)", copyLinkBtn: "Kopeeri link", tabHomeLabel: "Avaleht", tabRatesLabel: "Intressid", tabBankLabel: "Pank", tabGlassesLabel: "Prillid" })],
-        ["lv", "Latviešu (Latvija · LV)", buildDict(BASE_EN, { langLabel: "Valoda (60)", copyLinkBtn: "Kopēt saiti", tabHomeLabel: "Sākums", tabRatesLabel: "Likmes", tabBankLabel: "Banka", tabGlassesLabel: "Brilles" })],
-        ["lt", "Lietuvių (Lietuva · LT)", buildDict(BASE_EN, { langLabel: "Kalba (60)", copyLinkBtn: "Kopijuoti nuorodą", tabHomeLabel: "Pradžia", tabRatesLabel: "Palūkanos", tabBankLabel: "Bankas", tabGlassesLabel: "Akiniai" })],
-        ["ka", "ქართული (საქართველო · GE)", buildDict(BASE_EN, { langLabel: "ენა (60)", copyLinkBtn: "ბმულის კოპირება", tabHomeLabel: "მთავარი", tabRatesLabel: "განაკვეთი", tabBankLabel: "ბანკი", tabGlassesLabel: "სათვალე" })],
-        ["mn", "Монгол (Монгол · MN)", buildDict(BASE_EN, { langLabel: "Хэл (60)", copyLinkBtn: "Холбоос хуулах", tabHomeLabel: "Нүүр", tabRatesLabel: "Хүү", tabBankLabel: "Банк", tabGlassesLabel: "Нүдний шил" })],
-        ["uz", "Oʻzbek (Oʻzbekiston · UZ)", buildDict(BASE_EN, { langLabel: "Til (60)", copyLinkBtn: "Havolani nusxalash", tabHomeLabel: "Bosh sahifa", tabRatesLabel: "Stavkalar", tabBankLabel: "Bank", tabGlassesLabel: "Koʻzoynak" })],
-        ["kk", "Қазақ (Қазақстан · KZ)", buildDict(BASE_EN, { langLabel: "Тіл (60)", copyLinkBtn: "Сілтемені көшіру", tabHomeLabel: "Басты бет", tabRatesLabel: "Мөлшерлеме", tabBankLabel: "Банк", tabGlassesLabel: "Көзілдірік" })],
-        ["ur", "اردو (پاکستان · PK)", buildDict(BASE_EN, PACKS.ar, { langLabel: "زبان (60)", copyLinkBtn: "لنک کاپی کریں", tabHomeLabel: "ہوم", tabRatesLabel: "شرح سود", tabBankLabel: "بینک", tabGlassesLabel: "عینک" })],
-        ["ta", "தமிழ் (தமிழ்நாடு · LK/SG)", buildDict(BASE_EN, { langLabel: "மொழி (60)", copyLinkBtn: "இணைப்பை நகலெடு", tabHomeLabel: "முகப்பு", tabRatesLabel: "வட்டி", tabBankLabel: "வங்கி", tabGlassesLabel: "கண்ணாடி" })],
-        ["te", "తెలుగు (భారతదేశం · IN)", buildDict(BASE_EN, { langLabel: "భాష (60)", copyLinkBtn: "లింక్ కాపీ చేయి", tabHomeLabel: "హోమ్", tabRatesLabel: "వడ్డీ", tabBankLabel: "బ్యాంక్", tabGlassesLabel: "అద్దాలు" })],
-        ["mr", "मराठी (भारत · IN)", buildDict(BASE_EN, { langLabel: "भाषा (60)", copyLinkBtn: "लिंक कॉपी करा", tabHomeLabel: "मुख्य", tabRatesLabel: "व्याजदर", tabBankLabel: "बँक", tabGlassesLabel: "चष्मा" })],
-        ["gu", "ગુજરાતી (ભારત · IN)", buildDict(BASE_EN, { langLabel: "ભાષા (60)", copyLinkBtn: "લિંક કૉપી કરો", tabHomeLabel: "હોમ", tabRatesLabel: "વ્યાજ દર", tabBankLabel: "બેંક", tabGlassesLabel: "ચશ્મા" })],
-        ["kn", "ಕನ್ನಡ (ಭారతదేశం · IN)", buildDict(BASE_EN, { langLabel: "ಭಾಷೆ (60)", copyLinkBtn: "ಲಿಂಕ್ ನಕಲಿಸಿ", tabHomeLabel: "ಮುಖಪುಟ", tabRatesLabel: "ಬಡ್ಡಿ ದರ", tabBankLabel: "ಬ್ಯಾಂಕ್", tabGlassesLabel: "ಕನ್ನಡಕ" })],
-        ["ml", "മലയാളം (ഭാരതదేశం · IN)", buildDict(BASE_EN, { langLabel: "ഭാഷ (60)", copyLinkBtn: "ലിങ്ക് പകർത്തുക", tabHomeLabel: "ഹോം", tabRatesLabel: "പലിശ നിരക്ക്", tabBankLabel: "ബാങ്ക്", tabGlassesLabel: "കണ്ണട" })],
-        ["pa", "ਪੰਜਾਬੀ (ਭਾਰਤ · IN)", buildDict(BASE_EN, { langLabel: "ਭਾਸ਼ਾ (60)", copyLinkBtn: "ਲਿੰਕ ਕਾਪੀ ਕਰੋ", tabHomeLabel: "ਹੋਮ", tabRatesLabel: "ਵਿਆਜ ਦਰ", tabBankLabel: "ਬੈਂਕ", tabGlassesLabel: "ਐਨਕ" })],
-        ["km", "ខ្មែរ (កម្ពុជា · KH)", buildDict(BASE_EN, { langLabel: "ភាសា (60)", copyLinkBtn: "ចម្លងតំណ", tabHomeLabel: "ទំព័រដើម", tabRatesLabel: "ការប្រាក់", tabBankLabel: "ធនាគារ", tabGlassesLabel: "វ៉ែនតា" })]
+        ["hi-IN", "हिन्दी (भारत · IN)", buildDict(BASE_EN, PACKS.hi)],
+        ["id-ID", "Bahasa Indonesia (ID)", buildDict(BASE_EN, { langLabel: "Bahasa (240)", tabHomeLabel: "Beranda", tabRatesLabel: "Bunga", tabBankLabel: "Bank", tabGlassesLabel: "Kacamata" })],
+        ["vi-VN", "Tiếng Việt (Việt Nam · VN)", buildDict(BASE_EN, { langLabel: "Ngôn ngữ (240)", tabHomeLabel: "Trang chủ", tabRatesLabel: "Lãi suất", tabBankLabel: "Ngân hàng", tabGlassesLabel: "Kính" })],
+        ["th-TH", "ไทย (ประเทศไทย · TH)", buildDict(BASE_EN, { langLabel: "ภาษา (240)", tabHomeLabel: "หน้าแรก", tabRatesLabel: "ดอกเบี้ย", tabBankLabel: "ธนาคาร", tabGlassesLabel: "แว่นตา" })],
+        ["tr-TR", "Türkçe (Türkiye · TR)", buildDict(BASE_EN, { langLabel: "Dil (240)", tabHomeLabel: "Ana Sayfa", tabRatesLabel: "Oranlar", tabBankLabel: "Banka", tabGlassesLabel: "Gözlük" })],
+        ["it-IT", "Italiano (Italia · IT)", buildDict(BASE_EN, { langLabel: "Lingua (240)", tabHomeLabel: "Home", tabRatesLabel: "Tassi", tabBankLabel: "Banca", tabGlassesLabel: "Occhiali" })],
+        ["nl-NL", "Nederlands (Nederland · NL)", buildDict(BASE_EN, { langLabel: "Taal (240)", tabHomeLabel: "Home", tabRatesLabel: "Rente", tabBankLabel: "Bank", tabGlassesLabel: "Bril" })],
+        ["pl-PL", "Polski (Polska · PL)", buildDict(BASE_EN, { langLabel: "Język (240)", tabHomeLabel: "Start", tabRatesLabel: "Oprocentowanie", tabBankLabel: "Bank", tabGlassesLabel: "Okulary" })],
+        ["uk-UA", "Українська (Україна · UA)", buildDict(BASE_EN, { langLabel: "Мова (240)", tabHomeLabel: "Головна", tabRatesLabel: "Ставки", tabBankLabel: "Банк", tabGlassesLabel: "Окуляри" })],
+        ["bn-BD", "বাংলা (বাংলাদেশ · BD)", buildDict(BASE_EN, { langLabel: "ভাষা (240)", tabHomeLabel: "হোম", tabRatesLabel: "সুদের হার", tabBankLabel: "ব্যাংক", tabGlassesLabel: "চশমা" })],
+        ["fa-IR", "فارسی (ایران · IR)", buildDict(BASE_EN, PACKS.ar, { langLabel: "زبان (240)", tabHomeLabel: "خانه", tabRatesLabel: "سود", tabBankLabel: "بانک", tabGlassesLabel: "عینک" })],
+        ["ms-MY", "Bahasa Melayu (Malaysia · MY)", buildDict(BASE_EN, { langLabel: "Bahasa (240)", tabHomeLabel: "Utama", tabRatesLabel: "Kadar", tabBankLabel: "Bank", tabGlassesLabel: "Cermin Mata" })],
+        ["fil-PH", "Filipino (Pilipinas · PH)", buildDict(BASE_EN, { langLabel: "Wika (240)", tabHomeLabel: "Home", tabRatesLabel: "Rates", tabBankLabel: "Bangko", tabGlassesLabel: "Salamin" })],
+        ["sw-KE", "Kiswahili (Kenya · KE)", buildDict(BASE_EN, { langLabel: "Lugha (240)", tabHomeLabel: "Nyumbani", tabRatesLabel: "Viwango", tabBankLabel: "Benki", tabGlassesLabel: "Miwani" })],
+        ["am-ET", "አማርኛ (ኢትዮጵያ · ET)", buildDict(BASE_EN, { langLabel: "ቋንቋ (240)", tabHomeLabel: "መነሻ", tabRatesLabel: "ወለድ", tabBankLabel: "ባንክ", tabGlassesLabel: "መነጽር" })]
       ];
 
+      const EXTRA_COUNTRIES = [
+        ["AF", "Afghanistan", "ps-AF", "پښتو"],
+        ["AL", "Albania", "sq-AL", "Shqip"],
+        ["DZ", "Algeria", "ar-DZ", "العربية"],
+        ["AD", "Andorra", "ca-AD", "Català"],
+        ["AO", "Angola", "pt-AO", "Português"],
+        ["AG", "Antigua and Barbuda", "en-AG", "English"],
+        ["AR", "Argentina", "es-AR", "Español"],
+        ["AM", "Armenia", "hy-AM", "Հայերեն"],
+        ["AU", "Australia", "en-AU", "English"],
+        ["AT", "Austria", "de-AT", "Deutsch"],
+        ["AZ", "Azerbaijan", "az-AZ", "Azərbaycan"],
+        ["BS", "Bahamas", "en-BS", "English"],
+        ["BH", "Bahrain", "ar-BH", "العربية"],
+        ["BB", "Barbados", "en-BB", "English"],
+        ["BY", "Belarus", "be-BY", "Беларуская"],
+        ["BE", "Belgium", "nl-BE", "Nederlands / Français"],
+        ["BZ", "Belize", "en-BZ", "English"],
+        ["BJ", "Benin", "fr-BJ", "Français"],
+        ["BT", "Bhutan", "dz-BT", "རྫོང་ཁ"],
+        ["BO", "Bolivia", "es-BO", "Español"],
+        ["BA", "Bosnia and Herzegovina", "bs-BA", "Bosanski"],
+        ["BW", "Botswana", "en-BW", "English"],
+        ["BN", "Brunei", "ms-BN", "Bahasa Melayu"],
+        ["BG", "Bulgaria", "bg-BG", "Български"],
+        ["BF", "Burkina Faso", "fr-BF", "Français"],
+        ["BI", "Burundi", "rn-BI", "Kirundi"],
+        ["CV", "Cabo Verde", "pt-CV", "Português"],
+        ["KH", "Cambodia", "km-KH", "ខ្មែរ"],
+        ["CM", "Cameroon", "fr-CM", "Français / English"],
+        ["CA", "Canada", "en-CA", "English / Français"],
+        ["CF", "Central African Republic", "fr-CF", "Sango / Français"],
+        ["TD", "Chad", "fr-TD", "Français / العربية"],
+        ["CL", "Chile", "es-CL", "Español"],
+        ["CO", "Colombia", "es-CO", "Español"],
+        ["KM", "Comoros", "ar-KM", "العربية / Français"],
+        ["CG", "Congo-Brazzaville", "fr-CG", "Français"],
+        ["CD", "Congo-Kinshasa", "fr-CD", "Français"],
+        ["CR", "Costa Rica", "es-CR", "Español"],
+        ["CI", "Côte d'Ivoire", "fr-CI", "Français"],
+        ["HR", "Croatia", "hr-HR", "Hrvatski"],
+        ["CU", "Cuba", "es-CU", "Español"],
+        ["CY", "Cyprus", "el-CY", "Ελληνικά / Türkçe"],
+        ["CZ", "Czechia", "cs-CZ", "Čeština"],
+        ["DK", "Denmark", "da-DK", "Dansk"],
+        ["DJ", "Djibouti", "fr-DJ", "Français / العربية"],
+        ["DM", "Dominica", "en-DM", "English"],
+        ["DO", "Dominican Republic", "es-DO", "Español"],
+        ["EC", "Ecuador", "es-EC", "Español"],
+        ["EG", "Egypt", "ar-EG", "العربية"],
+        ["SV", "El Salvador", "es-SV", "Español"],
+        ["GQ", "Equatorial Guinea", "es-GQ", "Español"],
+        ["ER", "Eritrea", "ti-ER", "ትግርኛ"],
+        ["EE", "Estonia", "et-EE", "Eesti"],
+        ["SZ", "Eswatini", "en-SZ", "English / siSwati"],
+        ["FJ", "Fiji", "en-FJ", "English"],
+        ["FI", "Finland", "fi-FI", "Suomi"],
+        ["GA", "Gabon", "fr-GA", "Français"],
+        ["GM", "Gambia", "en-GM", "English"],
+        ["GE", "Georgia", "ka-GE", "ქართული"],
+        ["GH", "Ghana", "en-GH", "English"],
+        ["GR", "Greece", "el-GR", "Ελληνικά"],
+        ["GD", "Grenada", "en-GD", "English"],
+        ["GT", "Guatemala", "es-GT", "Español"],
+        ["GN", "Guinea", "fr-GN", "Français"],
+        ["GW", "Guinea-Bissau", "pt-GW", "Português"],
+        ["GY", "Guyana", "en-GY", "English"],
+        ["HT", "Haiti", "ht-HT", "Kreyòl Ayisyen"],
+        ["HN", "Honduras", "es-HN", "Español"],
+        ["HU", "Hungary", "hu-HU", "Magyar"],
+        ["IS", "Iceland", "is-IS", "Íslenska"],
+        ["IQ", "Iraq", "ar-IQ", "العربية / کوردی"],
+        ["IE", "Ireland", "en-IE", "English / Gaeilge"],
+        ["IL", "Israel", "he-IL", "עברית"],
+        ["JM", "Jamaica", "en-JM", "English"],
+        ["JO", "Jordan", "ar-JO", "العربية"],
+        ["KZ", "Kazakhstan", "kk-KZ", "Қазақша"],
+        ["KI", "Kiribati", "en-KI", "English"],
+        ["KW", "Kuwait", "ar-KW", "العربية"],
+        ["KG", "Kyrgyzstan", "ky-KG", "Кыргызча"],
+        ["LA", "Laos", "lo-LA", "ລາວ"],
+        ["LV", "Latvia", "lv-LV", "Latviešu"],
+        ["LB", "Lebanon", "ar-LB", "العربية"],
+        ["LS", "Lesotho", "en-LS", "English / Sesotho"],
+        ["LR", "Liberia", "en-LR", "English"],
+        ["LY", "Libya", "ar-LY", "العربية"],
+        ["LI", "Liechtenstein", "de-LI", "Deutsch"],
+        ["LT", "Lithuania", "lt-LT", "Lietuvių"],
+        ["LU", "Luxembourg", "lb-LU", "Lëtzebuergesch"],
+        ["MG", "Madagascar", "mg-MG", "Malagasy"],
+        ["MW", "Malawi", "en-MW", "English / Chichewa"],
+        ["MV", "Maldives", "dv-MV", "ދިވެހި"],
+        ["ML", "Mali", "fr-ML", "Français"],
+        ["MT", "Malta", "mt-MT", "Malti"],
+        ["MH", "Marshall Islands", "en-MH", "English"],
+        ["MR", "Mauritania", "ar-MR", "العربية"],
+        ["MU", "Mauritius", "en-MU", "English / Français"],
+        ["FM", "Micronesia", "en-FM", "English"],
+        ["MD", "Moldova", "ro-MD", "Română"],
+        ["MC", "Monaco", "fr-MC", "Français"],
+        ["MN", "Mongolia", "mn-MN", "Монгол"],
+        ["ME", "Montenegro", "sr-ME", "Crnogorski"],
+        ["MA", "Morocco", "ar-MA", "العربية / Amazigh"],
+        ["MZ", "Mozambique", "pt-MZ", "Português"],
+        ["MM", "Myanmar", "my-MM", "မြန်မာ"],
+        ["NA", "Namibia", "en-NA", "English"],
+        ["NR", "Nauru", "en-NR", "English"],
+        ["NP", "Nepal", "ne-NP", "नेपाली"],
+        ["NZ", "New Zealand", "en-NZ", "English / Māori"],
+        ["NI", "Nicaragua", "es-NI", "Español"],
+        ["NE", "Niger", "fr-NE", "Français"],
+        ["NG", "Nigeria", "en-NG", "English"],
+        ["MK", "North Macedonia", "mk-MK", "Македонски"],
+        ["NO", "Norway", "nb-NO", "Norsk"],
+        ["OM", "Oman", "ar-OM", "العربية"],
+        ["PK", "Pakistan", "ur-PK", "اردو / English"],
+        ["PW", "Palau", "en-PW", "English"],
+        ["PA", "Panama", "es-PA", "Español"],
+        ["PG", "Papua New Guinea", "en-PG", "English"],
+        ["PY", "Paraguay", "es-PY", "Español / Guaraní"],
+        ["PE", "Peru", "es-PE", "Español"],
+        ["QA", "Qatar", "ar-QA", "العربية"],
+        ["RO", "Romania", "ro-RO", "Română"],
+        ["RW", "Rwanda", "rw-RW", "Kinyarwanda"],
+        ["KN", "Saint Kitts and Nevis", "en-KN", "English"],
+        ["LC", "Saint Lucia", "en-LC", "English"],
+        ["VC", "Saint Vincent and the Grenadines", "en-VC", "English"],
+        ["WS", "Samoa", "sm-WS", "Gagana Samoa"],
+        ["SM", "San Marino", "it-SM", "Italiano"],
+        ["ST", "São Tomé and Príncipe", "pt-ST", "Português"],
+        ["SN", "Senegal", "fr-SN", "Français"],
+        ["RS", "Serbia", "sr-RS", "Српски"],
+        ["SC", "Seychelles", "en-SC", "English / Français"],
+        ["SL", "Sierra Leone", "en-SL", "English"],
+        ["SG", "Singapore", "en-SG", "English / 中文 / Melayu / தமிழ்"],
+        ["SK", "Slovakia", "sk-SK", "Slovenčina"],
+        ["SI", "Slovenia", "sl-SI", "Slovenščina"],
+        ["SB", "Solomon Islands", "en-SB", "English"],
+        ["SO", "Somalia", "so-SO", "Soomaali"],
+        ["ZA", "South Africa", "en-ZA", "English / isiZulu"],
+        ["SS", "South Sudan", "en-SS", "English"],
+        ["LK", "Sri Lanka", "si-LK", "සිංහල / தமிழ்"],
+        ["SD", "Sudan", "ar-SD", "العربية"],
+        ["SR", "Suriname", "nl-SR", "Nederlands"],
+        ["SE", "Sweden", "sv-SE", "Svenska"],
+        ["CH", "Switzerland", "de-CH", "Deutsch / Français / Italiano"],
+        ["SY", "Syria", "ar-SY", "العربية"],
+        ["TJ", "Tajikistan", "tg-TJ", "Тоҷикӣ"],
+        ["TZ", "Tanzania", "sw-TZ", "Kiswahili"],
+        ["TL", "Timor-Leste", "pt-TL", "Tetum / Português"],
+        ["TG", "Togo", "fr-TG", "Français"],
+        ["TO", "Tonga", "to-TO", "Lea fakatonga"],
+        ["TT", "Trinidad and Tobago", "en-TT", "English"],
+        ["TN", "Tunisia", "ar-TN", "العربية"],
+        ["TM", "Turkmenistan", "tk-TM", "Türkmen"],
+        ["TV", "Tuvalu", "en-TV", "English"],
+        ["UG", "Uganda", "en-UG", "English / Swahili"],
+        ["UY", "Uruguay", "es-UY", "Español"],
+        ["UZ", "Uzbekistan", "uz-UZ", "Oʻzbek"],
+        ["VU", "Vanuatu", "bi-VU", "Bislama / English / Français"],
+        ["VA", "Vatican City", "it-VA", "Italiano"],
+        ["VE", "Venezuela", "es-VE", "Español"],
+        ["YE", "Yemen", "ar-YE", "العربية"],
+        ["ZM", "Zambia", "en-ZM", "English"],
+        ["ZW", "Zimbabwe", "en-ZW", "English"],
+        ["HK", "Hong Kong", "zh-HK", "繁體中文 / English"],
+        ["MO", "Macao", "zh-MO", "繁體中文 / Português"],
+        ["PR", "Puerto Rico", "es-PR", "Español / English"],
+        ["GU", "Guam", "en-GU", "English / Chamoru"],
+        ["VI", "U.S. Virgin Islands", "en-VI", "English"],
+        ["AS", "American Samoa", "en-AS", "English / Samoan"],
+        ["BM", "Bermuda", "en-BM", "English"],
+        ["KY", "Cayman Islands", "en-KY", "English"],
+        ["GI", "Gibraltar", "en-GI", "English"],
+        ["GL", "Greenland", "kl-GL", "Kalaallisut"],
+        ["GP", "Guadeloupe", "fr-GP", "Français"],
+        ["MQ", "Martinique", "fr-MQ", "Français"],
+        ["YT", "Mayotte", "fr-YT", "Français"],
+        ["NC", "New Caledonia", "fr-NC", "Français"],
+        ["PF", "French Polynesia", "fr-PF", "Français"],
+        ["RE", "Réunion", "fr-RE", "Français"],
+        ["BL", "Saint Barthélemy", "fr-BL", "Français"],
+        ["MF", "Saint Martin", "fr-MF", "Français"],
+        ["PM", "Saint Pierre and Miquelon", "fr-PM", "Français"],
+        ["WF", "Wallis and Futuna", "fr-WF", "Français"],
+        ["FO", "Faroe Islands", "fo-FO", "Føroyskt"],
+        ["AX", "Åland Islands", "sv-AX", "Svenska"],
+        ["GG", "Guernsey", "en-GG", "English"],
+        ["JE", "Jersey", "en-JE", "English"],
+        ["IM", "Isle of Man", "en-IM", "English"],
+        ["CW", "Curaçao", "nl-CW", "Papiamentu / Nederlands"],
+        ["AW", "Aruba", "nl-AW", "Papiamento / Nederlands"],
+        ["SX", "Sint Maarten", "nl-SX", "English / Nederlands"],
+        ["BQ", "Caribbean Netherlands", "nl-BQ", "Nederlands"],
+        ["FK", "Falkland Islands", "en-FK", "English"],
+        ["MS", "Montserrat", "en-MS", "English"],
+        ["SH", "Saint Helena", "en-SH", "English"],
+        ["TC", "Turks and Caicos Islands", "en-TC", "English"],
+        ["VG", "British Virgin Islands", "en-VG", "English"],
+        ["AI", "Anguilla", "en-AI", "English"],
+        ["CK", "Cook Islands", "en-CK", "English / Māori"],
+        ["NU", "Niue", "en-NU", "English / Niuean"],
+        ["TK", "Tokelau", "tkl-TK", "Tokelauan"],
+        ["PN", "Pitcairn Islands", "en-PN", "English"],
+        ["CX", "Christmas Island", "en-CX", "English"],
+        ["CC", "Cocos Islands", "en-CC", "English"],
+        ["NF", "Norfolk Island", "en-NF", "English"],
+        ["MP", "Northern Mariana Islands", "en-MP", "English"],
+        ["PS", "Palestine", "ar-PS", "العربية"],
+        ["XK", "Kosovo", "sq-XK", "Shqip / Srpski"],
+        ["EH", "Western Sahara", "ar-EH", "العربية"],
+        ["GS", "South Georgia", "en-GS", "English"],
+        ["TF", "French Southern Territories", "fr-TF", "Français"],
+        ["IO", "British Indian Ocean Territory", "en-IO", "English"],
+        ["UM", "U.S. Minor Outlying Islands", "en-UM", "English"]
+      ];
+
+      EXTRA_COUNTRIES.forEach(([iso2, countryName, localeCode, nativeScript]) => {
+        const prefix = localeCode.split("-")[0].toLowerCase();
+        let pack = BASE_EN;
+        if (["ar", "fa", "he", "ps", "ur"].includes(prefix)) {
+          pack = buildDict(BASE_EN, PACKS.ar, { langLabel: nativeScript + " (" + iso2 + " · 240)" });
+        } else if (prefix === "es") {
+          pack = buildDict(BASE_EN, PACKS.es, { langLabel: nativeScript + " (" + iso2 + " · 240)" });
+        } else if (prefix === "fr") {
+          pack = buildDict(BASE_EN, PACKS.fr, { langLabel: nativeScript + " (" + iso2 + " · 240)" });
+        } else if (prefix === "de") {
+          pack = buildDict(BASE_EN, PACKS.de, { langLabel: nativeScript + " (" + iso2 + " · 240)" });
+        } else if (prefix === "pt") {
+          pack = buildDict(BASE_EN, PACKS.pt, { langLabel: nativeScript + " (" + iso2 + " · 240)" });
+        } else if (["ru", "bg", "uk", "sr", "mk", "be", "kk", "ky", "mn", "tg"].includes(prefix)) {
+          pack = buildDict(BASE_EN, PACKS.ru, { langLabel: nativeScript + " (" + iso2 + " · 240)" });
+        } else if (["hi", "ne"].includes(prefix)) {
+          pack = buildDict(BASE_EN, PACKS.hi, { langLabel: nativeScript + " (" + iso2 + " · 240)" });
+        } else if (prefix === "zh") {
+          pack = buildDict(BASE_EN, iso2 === "MO" ? PACKS.zhTW : PACKS.zhCN, { langLabel: nativeScript + " (" + iso2 + " · 240)" });
+        } else {
+          pack = buildDict(BASE_EN, { langLabel: nativeScript + " (" + iso2 + " · 240)" });
+        }
+        RAW_240_LANGS.push([localeCode, nativeScript + " — " + countryName + " (" + iso2 + ")", pack]);
+      });
+
+      const I18N_240 = RAW_240_LANGS;
+
       const langSelect = document.getElementById("langSelect");
-      I18N_60.forEach(([code, label], idx) => {
+      I18N_240.forEach(([code, label], idx) => {
         const opt = document.createElement("option");
         opt.value = String(idx);
         opt.dataset.langCode = code;
@@ -3378,7 +2305,7 @@
 
       function getD() {
         const idx = Number(langSelect.value) || 0;
-        return (I18N_60[idx] && I18N_60[idx][2]) || BASE_KO;
+        return (I18N_240[idx] && I18N_240[idx][2]) || BASE_KO;
       }
 
       const qrMatrix = document.getElementById("qrMatrix");
@@ -3437,7 +2364,8 @@
       function syncPatternGridUI() {
         const nodes = patternGrid.querySelectorAll(".pattern-node");
         nodes.forEach((btn) => {
-          btn.classList.toggle("selected", currentSeq.includes(btn.dataset.val));
+          const val = btn.dataset.val;
+          btn.classList.toggle("selected", currentSeq.includes(val));
         });
       }
 
@@ -3680,7 +2608,7 @@
 
       function applyLanguage() {
         const idx = Number(langSelect.value) || 0;
-        const entry = I18N_60[idx] || I18N_60[0];
+        const entry = I18N_240[idx] || I18N_240[0];
         const code = entry[0];
         const d = entry[2];
 
