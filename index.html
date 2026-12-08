@@ -35,7 +35,7 @@
         var(--bg-page);
       color: var(--text-main);
       min-height: 100vh;
-      padding-bottom: 92px;
+      padding-bottom: 98px;
       line-height: 1.48;
     }
 
@@ -136,7 +136,7 @@
       border-radius: 18px;
       background: linear-gradient(155deg, rgba(88, 28, 135, 0.52), rgba(23, 37, 84, 0.75));
       border: 1px solid rgba(192, 132, 252, 0.3);
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
 
     .hero-title {
@@ -177,6 +177,46 @@
       font-size: 0.82rem;
       font-weight: 700;
       color: #e2e8f0;
+    }
+
+    /* 작은 QR 확인 버튼 + 양파 껍질 펼침 바 */
+    .qr-compact-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      margin-bottom: 12px;
+      background:
+        radial-gradient(circle at 18% 20%, rgba(255, 255, 255, 0.24), transparent 45%),
+        linear-gradient(135deg, rgba(6, 182, 212, 0.22), rgba(124, 58, 237, 0.24));
+      border: 1px solid rgba(165, 243, 252, 0.45);
+      backdrop-filter: blur(8px);
+    }
+
+    .qr-mini-btn {
+      padding: 6px 12px;
+      border-radius: 9px;
+      border: 1px solid rgba(250, 204, 21, 0.65);
+      background: rgba(250, 204, 21, 0.16);
+      color: #fde047;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .peel-btn {
+      padding: 6px 10px;
+      border-radius: 9px;
+      border: 1px solid rgba(165, 243, 252, 0.45);
+      background: rgba(15, 23, 42, 0.72);
+      color: #cffafe;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
     }
 
     .section-heading {
@@ -293,7 +333,7 @@
       font-weight: 600;
     }
 
-    /* 양파 껍질 아코디언 (1겹 · 2겹 · 3겹 + QR/패턴 양파 껍질) */
+    /* 양파 껍질 아코디언 */
     .onion-layer {
       border-radius: 16px;
       background: var(--card-bg);
@@ -327,45 +367,6 @@
 
     .onion-layer.open > .onion-body {
       display: block;
-    }
-
-    /* 작은 QR 확인 버튼 + 양파 껍질 펼침 */
-    .qr-compact-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 10px 12px;
-      border-radius: 14px;
-      margin-bottom: 12px;
-      background:
-        radial-gradient(circle at 18% 20%, rgba(255, 255, 255, 0.24), transparent 45%),
-        linear-gradient(135deg, rgba(6, 182, 212, 0.22), rgba(124, 58, 237, 0.24));
-      border: 1px solid rgba(165, 243, 252, 0.45);
-      backdrop-filter: blur(8px);
-    }
-
-    .qr-mini-btn {
-      padding: 6px 12px;
-      border-radius: 9px;
-      border: 1px solid rgba(250, 204, 21, 0.65);
-      background: rgba(250, 204, 21, 0.16);
-      color: #fde047;
-      font-size: 0.8rem;
-      font-weight: 800;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-
-    .peel-btn {
-      padding: 6px 10px;
-      border-radius: 9px;
-      border: 1px solid rgba(165, 243, 252, 0.45);
-      background: rgba(15, 23, 42, 0.72);
-      color: #cffafe;
-      font-size: 0.76rem;
-      font-weight: 700;
-      cursor: pointer;
     }
 
     .qr-box-grid {
@@ -578,7 +579,7 @@
       color: var(--text-main);
     }
 
-    /* 고정 언어 선택 바 (하단 내비 위) */
+    /* 고정 언어 선택 바 */
     .floating-lang-bar {
       position: fixed;
       left: 0;
@@ -618,7 +619,7 @@
       font-size: 0.84rem;
     }
 
-    /* 하단 4탭 (홈 · 이율 · 은행 · 안경폰) */
+    /* 하단 4탭 */
     .bottom-four-nav {
       position: fixed;
       left: 0;
@@ -1096,7 +1097,7 @@
     </section>
   </div>
 
-  <!-- 하단 언어 바 (60 LANGS / 240개국어 지원) -->
+  <!-- 하단 언어 바 (240개국어 지원) -->
   <div class="floating-lang-bar">
     <div class="floating-lang-inner">
       <span class="lang-count-label" id="langBarBadge">🌐 240 LANGS</span>
@@ -1152,7 +1153,7 @@
         ["el-GR", "Ελληνικά (Ελλάδα · GR)"], ["he-IL", "עברית (ישראל · IL)"], ["fa-IR", "فارسی (ایران · IR)"],
         ["ur-PK", "اردو (پاکستان · PK)"], ["bn-BD", "বাংলা (বাংলাদেশ · BD)"], ["ta-IN", "தமிழ் (இந்தியா · TA)"],
         ["te-IN", "తెలుగు (భారత్ · TE)"], ["mr-IN", "मराठी (भारत · MR)"], ["gu-IN", "ગુજરાતી (ભારત · GU)"],
-        ["kn-IN", "ಕನ್ನಡ (ಭಾರತ · KN)"], ["ml-IN", "മലയാളം (ഇന്ത്യ · ML)"], ["pa-IN", "ਪੰਜਾਬੀ (ਭਾਰਤ · PA)"],
+        ["kn-IN", "ಕನ್ನಡ (ಭారತ · KN)"], ["ml-IN", "മലയാളം (ഇന്ത്യ · ML)"], ["pa-IN", "ਪੰਜਾਬੀ (ਭారਤ · PA)"],
         ["ms-MY", "Bahasa Melayu (MY)"], ["tl-PH", "Tagalog / Filipino (PH)"], ["sw-KE", "Kiswahili (Kenya · KE)"],
         ["am-ET", "አማርኛ (ኢትዮጵያ · AM)"], ["zu-ZA", "isiZulu (South Africa · ZA)"], ["af-ZA", "Afrikaans (ZA)"],
         ["hu-HU", "Magyar (Magyarország · HU)"], ["ro-RO", "Română (România · RO)"], ["bg-BG", "Български (България · BG)"],
