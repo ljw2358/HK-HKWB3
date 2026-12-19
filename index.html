@@ -153,7 +153,6 @@
   th, td { border: 1px solid var(--line-soft); padding: 6px 4px; text-align: center; }
   th { background: rgba(255, 212, 94, 0.16); color: var(--gold); }
 
-  /* 최하단 네모 3개 고정바 (모바일/웹뷰 safe-area 및 z-index 보강) */
   .eco-bar {
     position: fixed !important;
     left: 0 !important;
@@ -179,7 +178,6 @@
   .eco-btn.bank { background: var(--emerald-btn); }
   .eco-btn.nexus { background: var(--purple-btn); }
 
-  /* 8대 분산 연동망 개별 팝업창 */
   .node-popup-backdrop {
     position: fixed; inset: 0; z-index: 120;
     background: rgba(2, 6, 18, 0.78); backdrop-filter: blur(5px);
@@ -504,7 +502,6 @@
   </section>
 </div>
 
-<!-- 8대 분산 연동망 개별 팝업창 -->
 <div class="node-popup-backdrop" id="nodePopupBackdrop" onclick="if(event.target===this)closeNodePopup()">
   <div class="node-popup-win" role="dialog" aria-modal="true" aria-labelledby="nodePopupTitle">
     <div class="node-popup-head">
@@ -556,6 +553,12 @@
     ["am", "57. አማርኛ"], ["ne", "58. नेपाली"], ["si", "59. සිංහල"], ["is", "60. Íslenska"]
   ];
 
+  const KO_NODES = {
+    wallet: ["지갑연결", "연동 · 상태"], transfer: ["송금", "주소 · 전송"], pay: ["결제", "수단 · 승인"],
+    deposit: ["예치", "기간 · 이율"], reward: ["보상", "활동 · 수령"], ubi: ["기본소득", "UBI · 수령"],
+    lp: ["LP 스테이킹", "유동성 · 예치"], pi: ["PI 수량", "원장 · 검증"]
+  };
+
   const I18N = {
     ko: {
       heroTitle: "인류와 기술이 공존하는 차세대 디지털 금융",
@@ -570,6 +573,8 @@
       netTitle: "분산 연동망 (8대 모듈 · 개별 팝업)", testPiBtn: "🧪 테스트 파이로 분산 연동망 테스트", goBottomSecBtn: "QR · 패턴 하단 이동",
       reliefStrip: "인도주의 연계 파트너: 국경없는의사회 · 세이브더칠드런 · 유엔난민기구",
       testPiStatusLbl: "테스트 파이(Test-Pi) 연동망 상태:", testPiStatusMsg: "대기 중 — 각 8대 모듈을 클릭하면 해당 모듈 전용 팝업창이 열립니다.",
+      testPiDonePrefix: "테스트 파이 (8대 모듈):", testPiDoneMsg: "8대 분산 연동망 개별 팝업·엔드포인트 점검 완료.",
+      popupOpenFmt: "{name} 팝업", popupOpenMsg: "전용 팝업창이 열렸습니다.", popupExecFmt: "{name} 실행 완료",
       onionTitle: "예치 수량 · 이자 계산 · 실행 (1겹 · 2겹 · 3겹)", quickPiBtn: "⚡ 파이 1,000개 · 1년 즉시 테스트",
       layer1Title: "🧅 1겹 · 예치 수단(원화·달러·파이·카드) · 수량 & 기간별 이율 선택",
       mKrw: "원화 (KRW)", mUsd: "달러 (USD)", mPi: "파이 (π)", mCard: "카드 결제",
@@ -610,16 +615,26 @@
       legalAmlBtn: "AML / KYC 및 MiCA·CLARITY·각국 자산법 준수",
       legalAmlBody1: "1. AML / KYC 절차 자금세탁방지(AML) 및 고객확인(KYC) 기준에 따라 비정상 거래 패턴을 점검하고, 규제 요건에 부합하는 신원·출처 확인 절차를 적용합니다.",
       legalAmlBody2: "2. MiCA · CLARITY 및 각국 법제 정합성 EU MiCA(암호자산시장법), 미국 디지털 자산 입법 프레임워크(CLARITY 등), 대한민국 및 각국의 가상자산·금융 법령을 위반하거나 회피하지 않도록 투명한 공시와 건전성 기준을 준수합니다.",
+      nodes: KO_NODES
+    },
+    en: {
+      heroTitle: "Next-Gen Digital Finance Where Humanity & Tech Coexist",
+      dashTitle: "Personal Asset Dashboard", zoomBtn: "Zoom View",
+      netTitle: "Distributed Network (8 Modules · Popups)", testPiBtn: "🧪 Test Network with Test-Pi", goBottomSecBtn: "Jump to QR · Pattern",
+      testPiStatusLbl: "Test-Pi Network Status:", testPiStatusMsg: "Ready — click any of the 8 modules to open its popup.",
+      testPiDonePrefix: "Test-Pi (8 Modules):", testPiDoneMsg: "All 8 modules and endpoints checked.",
+      popupOpenFmt: "{name} Popup", popupOpenMsg: "Dedicated popup opened.", popupExecFmt: "{name} Executed",
+      onionTitle: "Deposit Amount · Interest Calculator · Execution", quickPiBtn: "⚡ Quick Test: 1,000 Pi · 1 Year",
+      btnExec: "Execute Deposit", btnEarly: "Early Exit (2%)", sendBtn: "Send",
       nodes: {
-        wallet: ["지갑연결", "연동 · 상태"], transfer: ["송금", "주소 · 전송"], pay: ["결제", "수단 · 승인"],
-        deposit: ["예치", "기간 · 이율"], reward: ["보상", "활동 · 수령"], ubi: ["기본소득", "UBI · 수령"],
-        lp: ["LP 스테이킹", "유동성 · 예치"], pi: ["PI 수량", "원장 · 검증"]
+        wallet: ["Wallet Link", "Link · Status"], transfer: ["Transfer", "Address · Send"], pay: ["Pay", "Method · Auth"],
+        deposit: ["Deposit", "Term · Rate"], reward: ["Reward", "Activity · Claim"], ubi: ["Basic Income", "UBI · Claim"],
+        lp: ["LP Staking", "Liquidity · Lock"], pi: ["PI Balance", "Ledger · Verify"]
       }
     },
-    en: { heroTitle: "Next-Gen Digital Finance Where Humanity & Tech Coexist", dashTitle: "Personal Asset Dashboard", zoomBtn: "Zoom View", netTitle: "Distributed Network (8 Modules · Popups)", testPiBtn: "🧪 Test Network with Test-Pi", goBottomSecBtn: "Jump to QR · Pattern", onionTitle: "Deposit Amount · Interest Calculator · Execution", quickPiBtn: "⚡ Quick Test: 1,000 Pi · 1 Year", btnExec: "Execute Deposit", btnEarly: "Early Exit (2%)", sendBtn: "Send" },
-    "zh-CN": { heroTitle: "人与技术共存的新一代数字金融", dashTitle: "个人资产仪表盘", netTitle: "分布式联动网络（8大模块·独立弹窗）", sendBtn: "发送" },
-    "zh-TW": { heroTitle: "人與技術共存的新一代數位金融", dashTitle: "個人資產儀表板", netTitle: "分散式聯動網路（8大模組·獨立彈窗）", sendBtn: "傳送" },
-    ja: { heroTitle: "人と技術が共存する次世代デジタル金融", dashTitle: "個人資産ダッシュボード", netTitle: "分散連動ネットワーク（8モジュール・個別ポップアップ）", sendBtn: "送信" }
+    "zh-CN": { heroTitle: "人与技术共存的新一代数字金融", dashTitle: "个人资产仪表盘", netTitle: "分布式联动网络（8大模块·独立弹窗）", sendBtn: "发送", nodes: KO_NODES },
+    "zh-TW": { heroTitle: "人與技術共存的新一代數位金融", dashTitle: "個人資產儀表板", netTitle: "分散式聯動網路（8大模組·獨立彈窗）", sendBtn: "傳送", nodes: KO_NODES },
+    ja: { heroTitle: "人と技術が共存する次世代デジタル金融", dashTitle: "個人資産ダッシュボード", netTitle: "分散連動ネットワーク（8モジュール・個別ポップアップ）", sendBtn: "送信", nodes: KO_NODES }
   };
 
   const WP_6_SECTIONS = [
@@ -636,7 +651,9 @@
     "8대 분산 연동망은 각각 전용 팝업창으로 열리며, HKWB +2% 상향 및 중도 해지 2% 기준을 따릅니다."
   ]);
 
-  let currentLang = "ko", currentMethod = "PI", liveInterestVal = 482658.5782, activePopupNodeId = null;
+  let currentLang = localStorage.getItem("hkwb_lang") || "ko";
+  if (!I18N[currentLang]) currentLang = "ko";
+  let currentMethod = "PI", liveInterestVal = 482658.5782, activePopupNodeId = null;
 
   function initLangSelect() {
     const sel = document.getElementById("langSelect");
@@ -648,14 +665,15 @@
     return dict[key] || I18N.ko[key] || "";
   }
   function setLanguage(lang) {
-    currentLang = lang;
-    document.documentElement.lang = lang;
+    currentLang = I18N[lang] ? lang : "ko";
+    localStorage.setItem("hkwb_lang", currentLang);
+    document.documentElement.lang = currentLang;
     document.querySelectorAll("[data-i18n]").forEach(el => {
-      const val = getLocalizedString(lang, el.getAttribute("data-i18n"));
+      const val = getLocalizedString(currentLang, el.getAttribute("data-i18n"));
       if (val) el.textContent = val;
     });
     document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
-      const val = getLocalizedString(lang, el.getAttribute("data-i18n-placeholder"));
+      const val = getLocalizedString(currentLang, el.getAttribute("data-i18n-placeholder"));
       if (val) el.placeholder = val;
     });
     renderNodes();
@@ -672,11 +690,16 @@
   function toggleZoom() { document.getElementById("mainWrap").classList.toggle("zoomed"); }
   function scrollToBottomSec() { document.getElementById("bottomSecurityArea").scrollIntoView({ behavior: "smooth" }); }
 
+  function getNodeLabel(nodeId) {
+    const dict = (I18N[currentLang] && I18N[currentLang].nodes) || KO_NODES;
+    return (dict[nodeId] && dict[nodeId][0]) || KO_NODES[nodeId][0];
+  }
+
   function renderNodes() {
     const grid = document.getElementById("netGrid");
-    const langNodes = (I18N[currentLang] && I18N[currentLang].nodes) || I18N.ko.nodes || {};
+    const langNodes = (I18N[currentLang] && I18N[currentLang].nodes) || KO_NODES;
     grid.innerHTML = NODES_10.map(n => {
-      const pair = langNodes[n.id] || [n.name, n.desc];
+      const pair = langNodes[n.id] || KO_NODES[n.id] || [n.name, n.desc];
       return `
         <button type="button" class="net-tile" id="node_${n.id}" onclick="openNodePopup('${n.id}')">
           <div class="net-icon">${n.icon}</div>
@@ -691,8 +714,9 @@
     const cfg = NODES_8_CONFIG[nodeId];
     if (!cfg) return;
     activePopupNodeId = nodeId;
+    const nodeLabel = getNodeLabel(nodeId);
     document.querySelectorAll(".net-tile").forEach(t => t.classList.toggle("active", t.id === "node_" + nodeId));
-    document.getElementById("nodePopupTitle").textContent = `${cfg.icon} ${cfg.name} — 전용 팝업창`;
+    document.getElementById("nodePopupTitle").textContent = `${cfg.icon} ${nodeLabel} — 전용 팝업창`;
     document.getElementById("nodePopupBody").innerHTML = `
       <div class="meta-box" style="margin-bottom:10px;">
         <strong>엔드포인트</strong>
@@ -706,26 +730,31 @@
         <button type="button" class="btn-dark" onclick="closeNodePopup()">닫기</button>
       </div>
     `;
-    document.getElementById("nodePopupLog").textContent = `[${cfg.name}] 팝업 열림 · Test-Pi 연동 준비 완료`;
+    document.getElementById("nodePopupLog").textContent = `[${nodeLabel}] 팝업 열림 · Test-Pi 연동 준비 완료`;
     document.getElementById("nodePopupBackdrop").classList.add("open");
-    document.getElementById("testPiLog").innerHTML = `<strong>[${cfg.name} 팝업]:</strong><span>전용 팝업창이 열렸습니다. (${cfg.endpoint})</span>`;
+    const prefix = getLocalizedString(currentLang, "popupOpenFmt").replace("{name}", nodeLabel);
+    const msg = getLocalizedString(currentLang, "popupOpenMsg");
+    document.getElementById("testPiLog").innerHTML = `<strong>[${prefix}]:</strong><span>${msg} (${cfg.endpoint})</span>`;
   }
 
   function executeNodePopup(nodeId) {
     const cfg = NODES_8_CONFIG[nodeId];
+    const nodeLabel = getNodeLabel(nodeId);
     const val = document.getElementById("popupInputVal")?.value.trim() || "";
     const memo = document.getElementById("popupMemoVal")?.value.trim() || "";
-    const payload = { module: nodeId, title: cfg.name, value: val, memo, referral: "ljw2358", ts: new Date().toISOString() };
+    const payload = { module: nodeId, title: nodeLabel, value: val, memo, referral: "ljw2358", ts: new Date().toISOString() };
     document.getElementById("nodePopupLog").textContent = JSON.stringify(payload, null, 2);
-    document.getElementById("testPiLog").innerHTML = `<strong>[${cfg.name} 실행 완료]:</strong><span>${val} (${memo || "ljw2358"})</span>`;
+    const prefix = getLocalizedString(currentLang, "popupExecFmt").replace("{name}", nodeLabel);
+    document.getElementById("testPiLog").innerHTML = `<strong>[${prefix}]:</strong><span>${val} (${memo || "ljw2358"})</span>`;
   }
 
   function openDetachedPopup() {
     if (!activePopupNodeId) return;
     const cfg = NODES_8_CONFIG[activePopupNodeId];
+    const nodeLabel = getNodeLabel(activePopupNodeId);
     const win = window.open("", `hkwb_popup_${activePopupNodeId}`, "width=460,height=520");
     if (!win) { alert("브라우저 팝업 차단을 해제해 주세요."); return; }
-    win.document.write(`<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><title>${cfg.name} · HKWB</title><style>body{font-family:sans-serif;background:#0a1028;color:#f8fafc;padding:20px;}code{color:#5eead4;}</style></head><body><h2>${cfg.icon} ${cfg.name}</h2><p>Endpoint: <code>${cfg.endpoint}</code></p><p>Referral: ljw2358</p></body></html>`);
+    win.document.write(`<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><title>${nodeLabel} · HKWB</title><style>body{font-family:sans-serif;background:#0a1028;color:#f8fafc;padding:20px;}code{color:#5eead4;}</style></head><body><h2>${cfg.icon} ${nodeLabel}</h2><p>Endpoint: <code>${cfg.endpoint}</code></p><p>Referral: ljw2358</p></body></html>`);
   }
 
   function closeNodePopup() { document.getElementById("nodePopupBackdrop").classList.remove("open"); }
@@ -738,7 +767,9 @@
         if (tile) tile.classList.add("active");
       }, idx * 70);
     });
-    document.getElementById("testPiLog").innerHTML = `<strong>Test-Pi (8 Modules):</strong><span>8대 분산 연동망 개별 팝업·엔드포인트 점검 완료.</span>`;
+    const prefix = getLocalizedString(currentLang, "testPiDonePrefix");
+    const msg = getLocalizedString(currentLang, "testPiDoneMsg");
+    document.getElementById("testPiLog").innerHTML = `<strong>${prefix}</strong><span>${msg}</span>`;
   }
 
   function chooseMethod(method, btnEl) {
@@ -861,8 +892,7 @@
     if (el) el.textContent = "₩ " + liveInterestVal.toLocaleString(undefined, { minimumFractionDigits: 4, maximumFractionDigits: 4 });
   }, 1000);
 
-  initLangSelect(); renderNodes(); renderWpAndFaq(); initPatternLock(); calcOnion(); setLanguage("ko");
+  initLangSelect(); renderNodes(); renderWpAndFaq(); initPatternLock(); calcOnion(); setLanguage(currentLang);
 </script>
 </body>
 </html>
-
