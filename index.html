@@ -181,12 +181,12 @@
 
   <div class="acc-layer-1">
     <button class="acc-btn-1" onclick="toggleAcc('accRates')">
-      <span data-i18n="menuRatesTitle">1. 기간별 예치 이율표 (HK-BANK 기본 · HKWB +2% · 중도 2%)</span><span>▼</span>
+      <span data-i18n="menuRatesTitle">1. 기간별 예치 이율표</span><span>▼</span>
     </button>
     <div class="acc-body-1 open" id="accRates">
       <div class="acc-layer-2">
         <button class="acc-btn-2" onclick="toggleAcc('subRateTable')">
-          <span data-i18n="subRateTableBtn">기간별 금리 비교표 (HK-BANK 기본 구상 vs HKWB +2% 상향)</span><span>▼</span>
+          <span data-i18n="subRateTableBtn">기간별 금리 비교표</span><span>▼</span>
         </button>
         <div class="acc-body-2 open" id="subRateTable">
           <p data-i18n="rateDesc">HK-BANK 기본 이율 대비 HKWB +2% 상향, 중도 해지 2% 적용.</p>
@@ -211,7 +211,7 @@
   </div>
 
   <div class="acc-layer-1">
-    <button class="acc-btn-1" onclick="toggleAcc('accWp')"><span data-i18n="menuWpTitle">2. 백서 100선 (10개 챕터 · 100개 조항)</span><span>▼</span></button>
+    <button class="acc-btn-1" onclick="toggleAcc('accWp')"><span data-i18n="menuWpTitle">2. 백서 100선</span><span>▼</span></button>
     <div class="acc-body-1" id="accWp"></div>
   </div>
 
@@ -221,7 +221,7 @@
   </div>
 
   <div class="acc-layer-1">
-    <button class="acc-btn-1" onclick="toggleAcc('accLegal')"><span data-i18n="menuLegalTitle">4. 약관 · 개인정보 · AML/KYC · MiCA · CLARITY · 주요국 자산법</span><span>▼</span></button>
+    <button class="acc-btn-1" onclick="toggleAcc('accLegal')"><span data-i18n="menuLegalTitle">4. 약관 · 개인정보 · AML/KYC · MiCA · CLARITY</span><span>▼</span></button>
     <div class="acc-body-1" id="accLegal"></div>
   </div>
 </aside>
@@ -239,10 +239,10 @@
     <h1 class="hero-title" data-i18n="heroTitle">인류와 기술이 공존하는 차세대 디지털 금융</h1>
     <div class="meta-box">
       <strong>HKWB</strong>
-      <div data-i18n="metaLine1">추천인 코드 (기본값): ljw2358 · 공식 도메인: hkwb.world (ljw2358.github.io/HKWB)</div>
+      <div data-i18n="metaLine1">추천인 코드 (기본값): ljw2358 · 공식 도메인: hkwb.world</div>
       <div style="margin-top:8px; display:flex; flex-wrap:wrap; gap:8px;">
-        <a href="https://ljw2358.github.io/HK-BANK" target="_blank" rel="noopener noreferrer" class="btn-chip" data-i18n="linkBankBtn">🏦 HK-BANK 접속</a>
-        <a href="https://ljw2358.github.io/HK-NEXUS" target="_blank" rel="noopener noreferrer" class="btn-chip" data-i18n="linkNexusBtn">👓 HK-NEXUS 접속</a>
+        <a href="https://ljw2358.github.io/HK-BANK" target="_blank" rel="noopener noreferrer" class="btn-chip" data-i18n="linkBankBtn">🏦 HK-BANK</a>
+        <a href="https://ljw2358.github.io/HK-NEXUS" target="_blank" rel="noopener noreferrer" class="btn-chip" data-i18n="linkNexusBtn">👓 HK-NEXUS</a>
         <a href="https://hkwb.world" target="_blank" rel="noopener noreferrer" class="btn-chip">🌐 hkwb.world</a>
       </div>
     </div>
@@ -253,12 +253,12 @@
       <span data-i18n="dashTitle">개인 자산 대시보드</span>
       <button class="btn-chip" onclick="toggleZoom()" data-i18n="zoomBtn">화면 확대</button>
     </div>
-    <div class="banner-strip" data-i18n="profitStrip">순이익 배분: UBI 30% · HK홀딩스 30% · 배당 즉시 재투자 · 부실 재배치</div>
+    <div class="banner-strip" data-i18n="profitStrip">UBI 30% · HK홀딩스 30%</div>
     <div class="asset-row-3">
       <div class="asset-box">
         <div class="asset-label" data-i18n="totalAssetLbl">통합 추정 자산</div>
         <div class="asset-num" id="totalAssetView">₩ 12,840,000</div>
-        <div class="asset-sub" data-i18n="totalAssetSub">단일 고정 전략 · 부실 항목 자동 재배치</div>
+        <div class="asset-sub" data-i18n="totalAssetSub">단일 고정 전략</div>
       </div>
       <div class="asset-box">
         <div class="asset-label" data-i18n="piAssetLbl">파이코인 연동 자산</div>
@@ -268,34 +268,32 @@
       <div class="asset-box">
         <div class="asset-label" data-i18n="liveIntLbl">실시간 누적 이자</div>
         <div class="asset-num green" id="liveInterestView">₩ 482,658.5782</div>
-        <div class="asset-sub" data-i18n="liveIntSub">초단위 실시간 누적 · 배당 즉시 재투자</div>
+        <div class="asset-sub" data-i18n="liveIntSub">초단위 실시간 누적</div>
       </div>
     </div>
   </section>
 
   <section class="card">
     <div class="sec-title">
-      <span data-i18n="netTitle">분산 연동망 (8대 모듈 · 최초 2회 등록 / 이후 1회 패턴 승인)</span>
+      <span data-i18n="netTitle">분산 연동망 (8대 모듈)</span>
       <div style="display:flex; gap:6px; flex-wrap:wrap;">
-        <button class="btn-chip" onclick="runTestPiAllNodes()" data-i18n="testPiBtn">🧪 테스트 파이로 분산 연동망 테스트</button>
-        <button class="btn-chip" onclick="scrollToBottomSec()" data-i18n="goBottomSecBtn">QR · 패턴 하단 이동</button>
+        <button class="btn-chip" onclick="runTestPiAllNodes()" data-i18n="testPiBtn">🧪 Test-Pi</button>
+        <button class="btn-chip" onclick="scrollToBottomSec()" data-i18n="goBottomSecBtn">QR · 패턴</button>
       </div>
     </div>
-    <div class="banner-strip" data-i18n="reliefStrip">인도주의 연계 파트너: 국경없는의사회 · 세이브더칠드런 · 유엔난민기구</div>
+    <div class="banner-strip" data-i18n="reliefStrip">MSF · Save the Children · UNHCR</div>
     <div class="net-grid" id="netGrid"></div>
     <div class="meta-box" id="testPiLog" style="margin-top:12px;">
-      <strong data-i18n="testPiStatusLbl">테스트 파이(Test-Pi) 연동망 상태:</strong>
-      <span id="testPiStatusSpan" data-i18n="testPiStatusMsg">대기 중 — 최초 등록은 2회 확인, 이후 모든 승인 실행은 패턴 1회 그리기로 즉시 완료됩니다.</span>
+      <strong data-i18n="testPiStatusLbl">Test-Pi:</strong>
+      <span id="testPiStatusSpan" data-i18n="testPiStatusMsg">2/2 → 1/1</span>
     </div>
   </section>
 
   <section class="card">
     <div class="sec-title"><span data-i18n="pinniTitle">🤖 ASI 컨설팅 · 삐니</span></div>
-    <div class="meta-box" id="pinniBox" style="margin-bottom:10px;" data-i18n="pinniWelcome">
-      삐니: 예치·LP 스테이킹은 1·2·3겹 팝업(LP 1:1 매칭), 나머지 6개 모듈은 전용 기능으로 분리되어 있으며 승인 시 최초 2회 등록 후 1회 패턴 인증으로 간편하게 실행됩니다.
-    </div>
+    <div class="meta-box" id="pinniBox" style="margin-bottom:10px;" data-i18n="pinniWelcome"></div>
     <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
-      <input type="text" id="pinniInput" class="input-field" style="margin-bottom:0; flex:1 1 220px;" placeholder="삐니에게 문의할 내용을 입력하세요" data-i18n-placeholder="pinniPlaceholder" />
+      <input type="text" id="pinniInput" class="input-field" style="margin-bottom:0; flex:1 1 220px;" data-i18n-placeholder="pinniPlaceholder" />
       <button class="btn-gold" style="width:auto;" onclick="sendPinni()" data-i18n="sendBtn">전송</button>
     </div>
     <div style="display:flex; gap:8px; flex-wrap:wrap; font-size:12px;">
@@ -306,11 +304,11 @@
   </section>
 
   <section class="card" id="bottomSecurityArea">
-    <div class="sec-title"><span data-i18n="bottomSecTitle">하단 보안 영역 · QR 코드 & 2단계 선 긋기 패턴 잠금</span></div>
+    <div class="sec-title"><span data-i18n="bottomSecTitle">QR · 패턴 잠금</span></div>
     <div class="half-split">
       <div class="half-box">
-        <div style="font-size:13px; font-weight:900; color:var(--cyan); margin-bottom:6px;" data-i18n="qrBoxTitle">📱 HKWB QR 코드</div>
-        <div style="font-size:11px; color:var(--muted); margin-bottom:8px;">hkwb.world · Referral: ljw2358</div>
+        <div style="font-size:13px; font-weight:900; color:var(--cyan); margin-bottom:6px;" data-i18n="qrBoxTitle">QR</div>
+        <div style="font-size:11px; color:var(--muted); margin-bottom:8px;">hkwb.world · ljw2358</div>
         <svg width="136" height="136" viewBox="0 0 100 100" style="background:#fff; padding:8px; border-radius:10px; margin:0 auto; display:block;">
           <rect x="0" y="0" width="100" height="100" fill="#fff"/>
           <rect x="8" y="8" width="26" height="26" fill="#091026"/><rect x="13" y="13" width="16" height="16" fill="#fff"/><rect x="17" y="17" width="8" height="8" fill="#091026"/>
@@ -321,18 +319,18 @@
         <div style="font-size:11px; color:var(--sub); margin-top:8px;">support@hkwb.world</div>
       </div>
       <div class="half-box">
-        <div style="font-size:13px; font-weight:900; color:var(--gold); margin-bottom:4px;" data-i18n="patBoxTitle">🔒 패턴 보안 잠금 (2단계 선 긋기)</div>
-        <div style="font-size:11px; color:var(--cyan); margin-bottom:6px;" id="patternStepBadge" data-i18n="patStep1">1단계: 새 패턴을 선으로 이어 그리세요</div>
+        <div style="font-size:13px; font-weight:900; color:var(--gold); margin-bottom:4px;" data-i18n="patBoxTitle">패턴</div>
+        <div style="font-size:11px; color:var(--cyan); margin-bottom:6px;" id="patternStepBadge" data-i18n="patStep1">1/2</div>
         <div class="pattern-canvas-wrap" id="patternWrap">
           <svg class="pattern-svg" id="patternSvg" viewBox="0 0 192 192">
             <polyline id="patternPolyline" fill="none" stroke="#ffd45e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="" />
           </svg>
           <div class="pattern-dots-layer" id="patternDotsLayer"></div>
         </div>
-        <div style="font-size:11px; color:var(--sub); min-height:18px;" id="patternFeedback" data-i18n="patHint">점을 드래그 또는 클릭해 3개 이상 이어 주세요.</div>
+        <div style="font-size:11px; color:var(--sub); min-height:18px;" id="patternFeedback" data-i18n="patHint">3+</div>
         <div style="display:flex; gap:8px; justify-content:center; margin-top:8px;">
-          <button type="button" class="btn-chip" onclick="resetCurrentStroke()" data-i18n="resetLineBtn">선 초기화</button>
-          <button type="button" class="btn-chip" onclick="fullResetPattern()" data-i18n="resetAllBtn">전체 재설정</button>
+          <button type="button" class="btn-chip" onclick="resetCurrentStroke()" data-i18n="resetLineBtn">초기화</button>
+          <button type="button" class="btn-chip" onclick="fullResetPattern()" data-i18n="resetAllBtn">재설정</button>
         </div>
       </div>
     </div>
@@ -342,9 +340,9 @@
 <div class="node-popup-backdrop" id="nodePopupBackdrop" onclick="if(event.target===this)closeNodePopup()">
   <div class="node-popup-win" role="dialog" aria-modal="true" aria-labelledby="nodePopupTitle">
     <div class="node-popup-head">
-      <div class="node-popup-title" id="nodePopupTitle">모듈 팝업</div>
+      <div class="node-popup-title" id="nodePopupTitle"></div>
       <div style="display:flex; gap:6px;">
-        <button type="button" class="btn-chip" onclick="openDetachedPopup()" data-i18n="newWinBtn">↗ 새 팝업창</button>
+        <button type="button" class="btn-chip" onclick="openDetachedPopup()" data-i18n="newWinBtn">↗</button>
         <button type="button" class="btn-dark" style="padding:6px 10px;" onclick="closeNodePopup()">✕</button>
       </div>
     </div>
@@ -356,7 +354,7 @@
 <div class="node-popup-backdrop" id="patAuthBackdrop" style="z-index:160;" onclick="if(event.target===this)cancelPatternAuth()">
   <div class="node-popup-win" style="width:min(380px, 94vw); text-align:center;" role="dialog" aria-modal="true">
     <div class="node-popup-head">
-      <div class="node-popup-title" id="patAuthTitle" data-i18n="patAuthTitle">🔐 승인 패턴 인증</div>
+      <div class="node-popup-title" id="patAuthTitle" data-i18n="patAuthTitle"></div>
       <button type="button" class="btn-dark" style="padding:6px 10px;" onclick="cancelPatternAuth()">✕</button>
     </div>
     <div id="patAuthDesc" style="font-size:12px; color:var(--cyan); margin-bottom:8px;"></div>
@@ -368,8 +366,8 @@
     </div>
     <div id="patAuthStatus" style="font-size:12px; color:var(--sub); min-height:20px; margin-bottom:10px;"></div>
     <div class="btn-row">
-      <button type="button" class="btn-dark" onclick="resetAuthStroke()" data-i18n="resetLineBtn">선 초기화</button>
-      <button type="button" class="btn-dark" onclick="cancelPatternAuth()" data-i18n="cancelBtn">취소</button>
+      <button type="button" class="btn-dark" onclick="resetAuthStroke()" data-i18n="resetLineBtn"></button>
+      <button type="button" class="btn-dark" onclick="cancelPatternAuth()" data-i18n="cancelBtn"></button>
     </div>
   </div>
 </div>
@@ -381,518 +379,191 @@
 </nav>
 
 <script>
+  const MEM = {};
+  const storeGet = (k) => { try { return localStorage.getItem(k); } catch (_) { return MEM[k] || ""; } };
+  const storeSet = (k, v) => { try { localStorage.setItem(k, v); } catch (_) { MEM[k] = v; } };
+  const storeDel = (k) => { try { localStorage.removeItem(k); } catch (_) { delete MEM[k]; } };
+
   const LANGS_60 = [
-    ["ko", "1. 한국어"], ["en", "2. English"], ["zh-CN", "3. 简体中文"], ["zh-TW", "4. 繁體中文"],
-    ["ja", "5. 日本語"], ["vi", "6. Tiếng Việt"], ["th", "7. ไทย"], ["id", "8. Bahasa Indonesia"],
-    ["ms", "9. Bahasa Melayu"], ["fil", "10. Filipino"], ["hi", "11. हिन्दी"], ["bn", "12. বাংলা"],
-    ["ur", "13. اردو"], ["es", "14. Español"], ["fr", "15. Français"], ["de", "16. Deutsch"],
-    ["it", "17. Italiano"], ["pt", "18. Português"], ["ru", "19. Русский"], ["ar", "20. العربية"],
-    ["tr", "21. Türkçe"], ["pl", "22. Polski"], ["nl", "23. Nederlands"], ["sv", "24. Svenska"],
-    ["no", "25. Norsk"], ["da", "26. Dansk"], ["fi", "27. Suomi"], ["cs", "28. Čeština"],
-    ["el", "29. Ελληνικά"], ["he", "30. עברית"], ["fa", "31. فارسی"], ["uk", "32. Українська"],
-    ["ro", "33. Română"], ["hu", "34. Magyar"], ["sk", "35. Slovenčina"], ["bg", "36. Български"],
-    ["hr", "37. Hrvatski"], ["sr", "38. Српски"], ["sl", "39. Slovenščina"], ["lt", "40. Lietuvių"],
-    ["lv", "41. Latviešu"], ["et", "42. Eesti"], ["sw", "43. Kiswahili"], ["af", "44. Afrikaans"],
-    ["ta", "45. தமிழ்"], ["te", "46. తెలుగు"], ["mr", "47. मराठी"], ["gu", "48. ગુજરાતી"],
-    ["kn", "49. ಕನ್ನಡ"], ["ml", "50. മലയാളം"], ["pa", "51. ਪੰਜਾਬੀ"], ["my", "52. မြန်မာ"],
-    ["km", "53. ខ្មែរ"], ["lo", "54. ລາວ"], ["mn", "55. Монгол"], ["ka", "56. ქართული"],
-    ["am", "57. አማርኛ"], ["ne", "58. नेपाली"], ["si", "59. සිංහල"], ["is", "60. Íslenska"]
+    ["ko","1. 한국어"],["en","2. English"],["zh-CN","3. 简体中文"],["zh-TW","4. 繁體中文"],
+    ["ja","5. 日本語"],["vi","6. Tiếng Việt"],["th","7. ไทย"],["id","8. Bahasa Indonesia"],
+    ["ms","9. Bahasa Melayu"],["fil","10. Filipino"],["hi","11. हिन्दी"],["bn","12. বাংলা"],
+    ["ur","13. اردو"],["es","14. Español"],["fr","15. Français"],["de","16. Deutsch"],
+    ["it","17. Italiano"],["pt","18. Português"],["ru","19. Русский"],["ar","20. العربية"],
+    ["tr","21. Türkçe"],["pl","22. Polski"],["nl","23. Nederlands"],["sv","24. Svenska"],
+    ["no","25. Norsk"],["da","26. Dansk"],["fi","27. Suomi"],["cs","28. Čeština"],
+    ["el","29. Ελληνικά"],["he","30. עברית"],["fa","31. فارسی"],["uk","32. Українська"],
+    ["ro","33. Română"],["hu","34. Magyar"],["sk","35. Slovenčina"],["bg","36. Български"],
+    ["hr","37. Hrvatski"],["sr","38. Српски"],["sl","39. Slovenščina"],["lt","40. Lietuvių"],
+    ["lv","41. Latviešu"],["et","42. Eesti"],["sw","43. Kiswahili"],["af","44. Afrikaans"],
+    ["ta","45. தமிழ்"],["te","46. తెలుగు"],["mr","47. मराठी"],["gu","48. ગુજરાતી"],
+    ["kn","49. ಕನ್ನಡ"],["ml","50. മലയാളം"],["pa","51. ਪੰਜਾਬੀ"],["my","52. မြန်မာ"],
+    ["km","53. ខ្មែរ"],["lo","54. ລາວ"],["mn","55. Монгол"],["ka","56. ქართული"],
+    ["am","57. አማርኛ"],["ne","58. नेपाली"],["si","59. සිංහල"],["is","60. Íslenska"]
   ];
 
   const NODES_8_CONFIG = {
-    wallet: { icon: "🔗", endpoint: "https://api.hkwb.world/api/pi/auth/verify", defaultVal: "GBUX5TOS5MOMZNXDKXW4ZFZKAX5LSWLTXZ2FXWBKP77WRK6RJAMYVG6X", flow: "wallet" },
-    transfer: { icon: "➤", endpoint: "https://api.hkwb.world/api/pi/transfer", defaultVal: "100", flow: "transfer" },
-    pay: { icon: "💳", endpoint: "https://api.hkwb.world/api/pi/payments/approve", defaultVal: "HKWB-PAY-1000", flow: "pay" },
-    deposit: { icon: "🏛", endpoint: "https://api.hkwb.world/api/deposits/create", defaultVal: "1000", flow: "onion" },
-    reward: { icon: "🎁", endpoint: "https://api.hkwb.world/api/rewards/claim", defaultVal: "ljw2358", flow: "claim" },
-    ubi: { icon: "🌱", endpoint: "https://api.hkwb.world/api/ubi/claim", defaultVal: "GBUX5TOS5MOMZNXDKXW4ZFZKAX5LSWLTXZ2FXWBKP77WRK6RJAMYVG6X", flow: "claim" },
-    lp: { icon: "💠", endpoint: "https://api.hkwb.world/api/lp/stake", defaultVal: "1000", flow: "onion" },
-    pi: { icon: "π", endpoint: "https://api.hkwb.world/api/ledger/pi-balance", defaultVal: "GBDZQSKO6I5VH5KUUEXQAQWPBHPEJVISH4N2K2AQERDKQYMPRKLNSVFQ", flow: "lookup" }
+    wallet: { icon:"🔗", endpoint:"https://api.hkwb.world/api/pi/auth/verify", defaultVal:"GBUX5TOS5MOMZNXDKXW4ZFZKAX5LSWLTXZ2FXWBKP77WRK6RJAMYVG6X", flow:"wallet" },
+    transfer: { icon:"➤", endpoint:"https://api.hkwb.world/api/pi/transfer", defaultVal:"100", flow:"transfer" },
+    pay: { icon:"💳", endpoint:"https://api.hkwb.world/api/pi/payments/approve", defaultVal:"HKWB-PAY-1000", flow:"pay" },
+    deposit: { icon:"🏛", endpoint:"https://api.hkwb.world/api/deposits/create", defaultVal:"1000", flow:"onion" },
+    reward: { icon:"🎁", endpoint:"https://api.hkwb.world/api/rewards/claim", defaultVal:"ljw2358", flow:"claim" },
+    ubi: { icon:"🌱", endpoint:"https://api.hkwb.world/api/ubi/claim", defaultVal:"GBUX5TOS5MOMZNXDKXW4ZFZKAX5LSWLTXZ2FXWBKP77WRK6RJAMYVG6X", flow:"claim" },
+    lp: { icon:"💠", endpoint:"https://api.hkwb.world/api/lp/stake", defaultVal:"1000", flow:"onion" },
+    pi: { icon:"π", endpoint:"https://api.hkwb.world/api/ledger/pi-balance", defaultVal:"GBDZQSKO6I5VH5KUUEXQAQWPBHPEJVISH4N2K2AQERDKQYMPRKLNSVFQ", flow:"lookup" }
   };
   const NODES_10 = Object.entries(NODES_8_CONFIG).map(([id, cfg]) => ({ id, ...cfg }));
 
-  const BASE_KO = {
-    heroTitle: "인류와 기술이 공존하는 차세대 디지털 금융",
-    metaLine1: "추천인 코드 (기본값): ljw2358 · 공식 도메인: hkwb.world (ljw2358.github.io/HKWB)",
-    linkBankBtn: "🏦 HK-BANK 접속", linkNexusBtn: "👓 HK-NEXUS 접속",
-    dashTitle: "개인 자산 대시보드", zoomBtn: "화면 확대",
-    profitStrip: "순이익 배분: UBI 30% · HK홀딩스 30% · 배당 즉시 재투자 · 부실 재배치",
-    totalAssetLbl: "통합 추정 자산", totalAssetSub: "단일 고정 전략 · 부실 항목 자동 재배치",
-    piAssetLbl: "파이코인 연동 자산", piModeSub: "메인넷 원장 연동 잔고",
-    liveIntLbl: "실시간 누적 이자", liveIntSub: "초단위 실시간 누적 · 배당 즉시 재투자",
-    netTitle: "분산 연동망 (8대 모듈 · 최초 2회 등록 / 이후 1회 패턴 승인)", testPiBtn: "🧪 테스트 파이로 분산 연동망 테스트", goBottomSecBtn: "QR · 패턴 하단 이동",
-    reliefStrip: "인도주의 연계 파트너: 국경없는의사회 · 세이브더칠드런 · 유엔난민기구",
-    testPiStatusLbl: "테스트 파이(Test-Pi) 연동망 상태:", testPiStatusMsg: "대기 중 — 최초 등록은 2회 확인, 이후 모든 승인 실행은 패턴 1회 그리기로 즉시 완료됩니다.",
-    pinniTitle: "🤖 ASI 컨설팅 · 삐니",
-    pinniWelcome: "삐니: 예치·LP 스테이킹은 1·2·3겹 팝업(LP 1:1 매칭), 나머지 6개 모듈은 전용 기능으로 분리되어 있으며 승인 시 최초 2회 등록 후 1회 패턴 인증으로 간편하게 실행됩니다.",
-    pinniPlaceholder: "삐니에게 문의할 내용을 입력하세요", sendBtn: "전송",
-    bottomSecTitle: "하단 보안 영역 · QR 코드 & 2단계 선 긋기 패턴 잠금",
-    qrBoxTitle: "📱 HKWB QR 코드", patBoxTitle: "🔒 패턴 보안 잠금 (2단계 선 긋기)",
-    patStep1: "1단계: 새 패턴을 선으로 이어 그리세요", patStep2: "2단계: 같은 패턴을 다시 그리세요",
-    patHint: "점을 드래그 또는 클릭해 3개 이상 이어 주세요.",
-    patRegistered: "패턴 등록 완료", patMismatch: "패턴 불일치 — 다시 시도하세요",
-    patAuthTitle: "🔐 승인 패턴 인증",
-    patAuthReg1: "최초 설정 (1/2): 사용할 패턴을 선으로 이어 그리세요.",
-    patAuthReg2: "최초 설정 (2/2): 동일한 패턴을 한 번 더 그려 확인하세요.",
-    patAuthOnce: "등록된 패턴을 한 번 그려 즉시 승인하세요.",
-    patAuthOk: "✅ 패턴 승인 완료", patAuthRegOk: "✅ 패턴 등록 및 승인 완료",
-    patAuthFail: "❌ 등록된 패턴과 일치하지 않습니다.", patAuthShort: "최소 3개 이상의 점을 연결하세요.",
-    resetLineBtn: "선 초기화", resetAllBtn: "전체 재설정", newWinBtn: "↗ 새 팝업창", cancelBtn: "취소", closeBtn: "닫기",
-    menuHeaderTitle: "HKWB 양파 아코디언 메뉴", menuRatesTitle: "1. 기간별 예치 이율표 (HK-BANK 기본 · HKWB +2% · 중도 2%)",
-    subRateTableBtn: "기간별 금리 비교표 (HK-BANK 기본 구상 vs HKWB +2% 상향)",
-    rateDesc: "HK-BANK 기본 이율 대비 HKWB +2% 상향, 중도 해지 2% 적용.",
-    thPeriod: "기간", thBank: "HK-BANK", thHkwb: "HKWB +2%", thEarly: "중도",
-    p6m: "6개월", p1y: "1년", p2y: "2년", p3y: "3년", p5y: "5년",
-    menuWpTitle: "2. 백서 100선 (10개 챕터 · 100개 고유 조항)",
-    menuFaqTitle: "3. FAQ 20선",
-    menuLegalTitle: "4. 약관 · 개인정보 · AML/KYC · MiCA · CLARITY · 주요국 자산법",
-    layer1: "1겹 · 수단·수량·기간", layer2: "2겹 · 만기·1:1 매칭·중도(2%) 계산", layer3: "3겹 · 패턴 인증 실행",
-    earlyBtn: "중도 해지 (2%)", patternBtn: "🔒 패턴 인증 이동",
-    n_wallet: "지갑연결", d_wallet: "연동 · 상태", a_wallet: "지갑 연동",
-    n_transfer: "송금", d_transfer: "수신자 · 전송", a_transfer: "송금 실행",
-    n_pay: "결제", d_pay: "수단 · 승인", a_pay: "결제 승인",
-    n_deposit: "예치", d_deposit: "1·2·3겹 이율", a_deposit: "예치 실행",
-    n_reward: "보상", d_reward: "활동 · 수령", a_reward: "보상 수령",
-    n_ubi: "기본소득", d_ubi: "UBI · 수령", a_ubi: "기본소득 수령",
-    n_lp: "LP 스테이킹", d_lp: "1·2·3겹 1:1", a_lp: "1:1 스테이킹 실행",
-    n_pi: "PI 수량", d_pi: "원장 · 조회", a_pi: "잔고 조회",
-    lblTo: "수신자 (받는 사람 지갑 주소 또는 계정)", lblAmt: "수량", lblLpAmt: "기준 자산 수량 (1:1 HKWB 페어 자동 계산)",
-    lblMemo: "메모", lblPeriod: "기간 선택", lblWallet: "지갑 주소", lblOrder: "주문/결제 코드", lblClaim: "수령 대상", lblLookup: "조회 대상 주소",
-    lblEndpoint: "엔드포인트", lblBalance: "현재 연동 잔고", lblPair: "1:1 매칭 페어", lblEstInt: "만기 예상 이자", lblEarly: "중도 해지 (2%)",
-    keyMod: "모듈", keyName: "항목", keyVal: "입력값", keyTo: "수신자", keyMemo: "메모", keyRef: "추천인", keyTime: "시각", keyAuth: "패턴승인",
-    popupSuffix: "전용 팝업창"
-  };
-
-  const BASE_EN = {
-    heroTitle: "Next-Generation Digital Finance Where Humanity & Tech Coexist",
-    metaLine1: "Default Referral: ljw2358 · Official Domain: hkwb.world (ljw2358.github.io/HKWB)",
-    linkBankBtn: "🏦 Open HK-BANK", linkNexusBtn: "👓 Open HK-NEXUS",
-    dashTitle: "Personal Asset Dashboard", zoomBtn: "Zoom",
-    profitStrip: "Net Profit Allocation: UBI 30% · HK Holdings 30% · Auto-Reinvest · Rebalancing",
-    totalAssetLbl: "Total Estimated Assets", totalAssetSub: "Single Fixed Strategy · Auto-Rebalancing",
-    piAssetLbl: "Pi Network Linked Assets", piModeSub: "Mainnet Ledger Linked Balance",
-    liveIntLbl: "Real-Time Accrued Interest", liveIntSub: "Per-Second Accrual · Auto-Reinvest",
-    netTitle: "Distributed Network (8 Modules · 2x Initial / 1x Pattern Auth)", testPiBtn: "🧪 Test Distributed Network (Test-Pi)", goBottomSecBtn: "Go to QR & Pattern",
-    reliefStrip: "Humanitarian Partners: MSF · Save the Children · UNHCR",
-    testPiStatusLbl: "Test-Pi Network Status:", testPiStatusMsg: "Ready — First setup requires 2 strokes; subsequent approvals take 1 stroke.",
-    pinniTitle: "🤖 ASI Consulting · Pinni",
-    pinniWelcome: "Pinni: Deposit & LP Staking use 3-layer onion popups (LP 1:1 matching). All approvals use 2-step initial registration, then 1-step verification.",
-    pinniPlaceholder: "Ask Pinni anything...", sendBtn: "Send",
-    bottomSecTitle: "Security Zone · QR Code & 2-Step Pattern Lock",
-    qrBoxTitle: "📱 HKWB QR Code", patBoxTitle: "🔒 Pattern Security Lock (2-Step)",
-    patStep1: "Step 1: Draw a new pattern connecting 3+ dots", patStep2: "Step 2: Redraw the same pattern to confirm",
-    patHint: "Drag or click to connect at least 3 dots.",
-    patRegistered: "Pattern Registered", patMismatch: "Pattern mismatch — try again",
-    patAuthTitle: "🔐 Approval Pattern Auth",
-    patAuthReg1: "Initial Setup (1/2): Draw a new pattern to register.",
-    patAuthReg2: "Initial Setup (2/2): Redraw the exact same pattern to confirm.",
-    patAuthOnce: "Draw your registered pattern once to approve immediately.",
-    patAuthOk: "✅ Pattern Approved", patAuthRegOk: "✅ Pattern Registered & Approved",
-    patAuthFail: "❌ Does not match your registered pattern.", patAuthShort: "Connect at least 3 dots.",
-    resetLineBtn: "Clear Line", resetAllBtn: "Reset All", newWinBtn: "↗ Pop-out", cancelBtn: "Cancel", closeBtn: "Close",
-    menuHeaderTitle: "HKWB Onion Accordion Menu", menuRatesTitle: "1. Deposit Interest Table (HK-BANK · HKWB +2% · Early 2%)",
-    subRateTableBtn: "Term Interest Comparison (HK-BANK Base vs HKWB +2%)",
-    rateDesc: "HKWB offers +2% higher than HK-BANK base rate; 2% early withdrawal fee.",
-    thPeriod: "Term", thBank: "HK-BANK", thHkwb: "HKWB +2%", thEarly: "Early",
-    p6m: "6M", p1y: "1Y", p2y: "2Y", p3y: "3Y", p5y: "5Y",
-    menuWpTitle: "2. Whitepaper (100 Unique Clauses · 10 Chapters)",
-    menuFaqTitle: "3. FAQ (20 Questions)",
-    menuLegalTitle: "4. Terms · Privacy · AML/KYC · MiCA · CLARITY · Global Asset Laws",
-    layer1: "Layer 1 · Method · Amount · Term", layer2: "Layer 2 · Maturity · 1:1 Match · Early(2%)", layer3: "Layer 3 · Execute with Pattern Auth",
-    earlyBtn: "Early Exit (2%)", patternBtn: "🔒 Go to Pattern Lock",
-    n_wallet: "Wallet Link", d_wallet: "Link · Status", a_wallet: "Link Wallet",
-    n_transfer: "Transfer", d_transfer: "Recipient · Send", a_transfer: "Execute Transfer",
-    n_pay: "Payment", d_pay: "Method · Approve", a_pay: "Approve Payment",
-    n_deposit: "Deposit", d_deposit: "3-Layer Rates", a_deposit: "Execute Deposit",
-    n_reward: "Rewards", d_reward: "Activity · Claim", a_reward: "Claim Reward",
-    n_ubi: "Basic Income", d_ubi: "UBI · Claim", a_ubi: "Claim UBI",
-    n_lp: "LP Staking", d_lp: "3-Layer 1:1", a_lp: "Execute 1:1 Stake",
-    n_pi: "PI Balance", d_pi: "Ledger · Query", a_pi: "Check Balance",
-    lblTo: "Recipient (Wallet or Account)", lblAmt: "Amount", lblLpAmt: "Base Asset Amount (1:1 HKWB Pair)",
-    lblMemo: "Memo", lblPeriod: "Select Term", lblWallet: "Wallet Address", lblOrder: "Order/Pay Code", lblClaim: "Claim Target", lblLookup: "Query Address",
-    lblEndpoint: "Endpoint", lblBalance: "Current Linked Balance", lblPair: "1:1 Matched Pair", lblEstInt: "Estimated Maturity Interest", lblEarly: "Early Exit (2%)",
-    keyMod: "Module", keyName: "Item", keyVal: "Value", keyTo: "Recipient", keyMemo: "Memo", keyRef: "Referral", keyTime: "Time", keyAuth: "PatternAuth",
-    popupSuffix: "Dedicated Popup"
-  };
-
-  const NATIVE_PRESETS = {
-    "zh-CN": { heroTitle: "人类与技术共存的下一代数字金融", dashTitle: "个人资产仪表盘", netTitle: "分布式联动网 (8大模块 · 首次2次设置 / 之后1次验证)", menuWpTitle: "2. 白皮书 100条 (10章)", menuFaqTitle: "3. 常见问题 FAQ 20条", menuLegalTitle: "4. 条款 · 隐私 · AML/KYC · MiCA · CLARITY · 各国资产法", patAuthTitle: "🔐 审批手势图案验证", closeBtn: "关闭", cancelBtn: "取消", sendBtn: "发送", n_wallet: "钱包连接", n_transfer: "转账", n_pay: "支付", n_deposit: "存款", n_reward: "奖励", n_ubi: "基本收入", n_lp: "LP质押", n_pi: "PI余额" },
-    "zh-TW": { heroTitle: "人類與技術共存的下一代數位金融", dashTitle: "個人資產儀表板", netTitle: "分散式聯動網 (8大模組 · 首次2次設定 / 之後1次驗證)", menuWpTitle: "2. 白皮書 100條 (10章)", menuFaqTitle: "3. 常見問題 FAQ 20條", menuLegalTitle: "4. 條款 · 隱私 · AML/KYC · MiCA · CLARITY · 各國資產法", patAuthTitle: "🔐 審批圖形鎖驗證", closeBtn: "關閉", cancelBtn: "取消", sendBtn: "傳送", n_wallet: "錢包連線", n_transfer: "轉帳", n_pay: "付款", n_deposit: "存款", n_reward: "獎勵", n_ubi: "基本收入", n_lp: "LP質押", n_pi: "PI餘額" },
-    "ja": { heroTitle: "人類と技術が共存する次世代デジタル金融", dashTitle: "個人資産ダッシュボード", netTitle: "分散連動網 (8モジュール · 初回2回登録 / 以降1回認証)", menuWpTitle: "2. ホワイトペーパー 100選", menuFaqTitle: "3. FAQ 20選", menuLegalTitle: "4. 規約 · プライバシー · AML/KYC · MiCA · CLARITY · 主要国資産法", patAuthTitle: "🔐 承認パターン認証", closeBtn: "閉じる", cancelBtn: "キャンセル", sendBtn: "送信", n_wallet: "ウォレット連携", n_transfer: "送金", n_pay: "決済", n_deposit: "預金", n_reward: "報酬", n_ubi: "ベーシックインカム", n_lp: "LPステーキング", n_pi: "PI残高" },
-    "vi": { heroTitle: "Tài chính số thế hệ mới nơi nhân loại và công nghệ cùng tồn tại", dashTitle: "Bảng điều khiển tài sản cá nhân", netTitle: "Mạng lưới phân tán (8 mô-đun · Xác thực mẫu hình)", menuWpTitle: "2. Sách trắng 100 mục", menuFaqTitle: "3. FAQ 20 câu", menuLegalTitle: "4. Điều khoản · Bảo mật · AML/KYC · MiCA · CLARITY", patAuthTitle: "🔐 Xác thực mẫu hình phê duyệt", n_wallet: "Kết nối ví", n_transfer: "Chuyển tiền", n_pay: "Thanh toán", n_deposit: "Tiền gửi", n_reward: "Phần thưởng", n_ubi: "Thu nhập cơ bản", n_lp: "LP Staking", n_pi: "Số dư PI" },
-    "th": { heroTitle: "การเงินดิจิทัลยุคใหม่ที่มนุษย์และเทคโนโลยีอยู่ร่วมกัน", dashTitle: "แดชบอร์ดสินทรัพย์ส่วนตัว", netTitle: "เครือข่ายกระจายศูนย์ (8 โมดูล)", menuWpTitle: "2. สมุดปกขาว 100 ข้อ", menuFaqTitle: "3. คำถามที่พบบ่อย 20 ข้อ", menuLegalTitle: "4. ข้อกำหนด · ความเป็นส่วนตัว · AML/KYC · MiCA" },
-    "id": { heroTitle: "Keuangan Digital Generasi Baru tempat Manusia & Teknologi Berkoeksistensi", dashTitle: "Dasbor Aset Pribadi", netTitle: "Jaringan Terdistribusi (8 Modul)", menuWpTitle: "2. Whitepaper 100 Klausul", menuFaqTitle: "3. FAQ 20 Pertanyaan", menuLegalTitle: "4. Ketentuan · Privasi · AML/KYC · MiCA · CLARITY" },
-    "ms": { heroTitle: "Kewangan Digital Generasi Baharu untuk Manusia & Teknologi", dashTitle: "Papan Pemuka Aset Peribadi", netTitle: "Rangkaian Teragih (8 Modul)", menuWpTitle: "2. Kertas Putih 100 Perkara", menuFaqTitle: "3. FAQ 20 Soalan", menuLegalTitle: "4. Terma · Privasi · AML/KYC · MiCA" },
-    "fil": { heroTitle: "Makabagong Digital Finance Kung Saan Nagkakaisa ang Tao at Teknolohiya", dashTitle: "Personal Asset Dashboard", netTitle: "Distributed Network (8 Modules)", menuWpTitle: "2. Whitepaper 100 Clauses", menuFaqTitle: "3. FAQ 20 Tanong", menuLegalTitle: "4. Mga Tuntunin · Privacy · AML/KYC · MiCA" },
-    "hi": { heroTitle: "अगली पीढ़ी का डिजिटल वित्त जहाँ मानवता और तकनीक साथ चलते हैं", dashTitle: "व्यक्तिगत संपत्ति डैशबोर्ड", netTitle: "वितरित नेटवर्क (8 मॉड्यूल)", menuWpTitle: "2. श्वेतपत्र 100 बिंदु", menuFaqTitle: "3. FAQ 20 प्रश्न", menuLegalTitle: "4. शर्तें · गोपनीयता · AML/KYC · MiCA · CLARITY" },
-    "es": { heroTitle: "Finanzas digitales de próxima generación donde coexisten humanidad y tecnología", dashTitle: "Panel de Activos Personales", netTitle: "Red Distribuida (8 módulos · Patrón 2x/1x)", menuWpTitle: "2. Libro Blanco (100 cláusulas)", menuFaqTitle: "3. FAQ (20 preguntas)", menuLegalTitle: "4. Términos · Privacidad · AML/KYC · MiCA · CLARITY", patAuthTitle: "🔐 Autenticación por Patrón" },
-    "fr": { heroTitle: "Finance numérique de nouvelle génération où l'humanité et la technologie coexistent", dashTitle: "Tableau de bord des actifs", netTitle: "Réseau distribué (8 modules · Schéma 2x/1x)", menuWpTitle: "2. Livre blanc (100 clauses)", menuFaqTitle: "3. FAQ (20 questions)", menuLegalTitle: "4. Conditions · Confidentialité · AML/KYC · MiCA · CLARITY", patAuthTitle: "🔐 Authentification par schéma" },
-    "de": { heroTitle: "Digitale Finanzen der nächsten Generation für Mensch und Technologie", dashTitle: "Persönliches Vermögens-Dashboard", netTitle: "Verteiltes Netzwerk (8 Module · Muster 2x/1x)", menuWpTitle: "2. Whitepaper (100 Punkte)", menuFaqTitle: "3. FAQ (20 Fragen)", menuLegalTitle: "4. AGB · Datenschutz · AML/KYC · MiCA · CLARITY", patAuthTitle: "🔐 Muster-Authentifizierung" },
-    "it": { heroTitle: "Finanza digitale di nuova generazione dove convivono umanità e tecnologia", dashTitle: "Dashboard Asset Personali", netTitle: "Rete Distribuita (8 moduli)", menuWpTitle: "2. Whitepaper (100 clausole)", menuFaqTitle: "3. FAQ (20 domande)", menuLegalTitle: "4. Termini · Privacy · AML/KYC · MiCA · CLARITY" },
-    "pt": { heroTitle: "Finanças digitais da próxima geração onde humanidade e tecnologia coexistem", dashTitle: "Painel de Ativos Pessoais", netTitle: "Rede Distribuída (8 módulos)", menuWpTitle: "2. Whitepaper (100 cláusulas)", menuFaqTitle: "3. FAQ (20 perguntas)", menuLegalTitle: "4. Termos · Privacidade · AML/KYC · MiCA · CLARITY" },
-    "ru": { heroTitle: "Цифровые финансы нового поколения для человечества и технологий", dashTitle: "Панель личных активов", netTitle: "Распределённая сеть (8 модулей · Ключ 2x/1x)", menuWpTitle: "2. Белая книга (100 пунктов)", menuFaqTitle: "3. FAQ (20 вопросов)", menuLegalTitle: "4. Условия · Конфиденциальность · AML/KYC · MiCA · CLARITY", patAuthTitle: "🔐 Проверка графического ключа" },
-    "ar": { heroTitle: "التمويل الرقمي للجيل القادم حيث يتعايش الإنسان والتكنولوجيا", dashTitle: "لوحة الأصول الشخصية", netTitle: "الشبكة الموزعة (8 وحدات · نمط 2x/1x)", menuWpTitle: "2. الورقة البيضاء (100 بند)", menuFaqTitle: "3. الأسئلة الشائعة (20 سؤال)", menuLegalTitle: "4. الشروط · الخصوصية · AML/KYC · MiCA · CLARITY", patAuthTitle: "🔐 مصادقة نمط الموافقة" },
-    "he": { heroTitle: "פיננסים דיגיטליים מהדור הבא שבהם אנושות וטכנולוגיה מתקיימות יחד", dashTitle: "לוח נכסים אישי", netTitle: "רשת מבוזרת (8 מודולים)", menuWpTitle: "2. ספר לבן (100 סעיפים)", menuFaqTitle: "3. שאלות נפוצות (20)", menuLegalTitle: "4. תנאים · פרטיות · AML/KYC · MiCA" },
-    "fa": { heroTitle: "نسل جدید مالی دیجیتال با همزیستی انسان و فناوری", dashTitle: "داشبورد دارایی شخصی", netTitle: "شبکه توزیع شده (8 ماژول)", menuWpTitle: "2. سند سفید (100 بند)", menuFaqTitle: "3. سوالات متداول (20)", menuLegalTitle: "4. شرایط · حریم خصوصی · AML/KYC · MiCA" },
-    "tr": { heroTitle: "İnsanlık ve Teknolojinin Bir Arada Yaşadığı Yeni Nesil Dijital Finans", dashTitle: "Kişisel Varlık Paneli", netTitle: "Dağıtık Ağ (8 Modül)", menuWpTitle: "2. Teknik Rapor (100 Madde)", menuFaqTitle: "3. SSS (20 Soru)", menuLegalTitle: "4. Şartlar · Gizlilik · AML/KYC · MiCA" },
-    "uk": { heroTitle: "Цифрові фінанси нового покоління для людства і технологій", dashTitle: "Панель особистих активів", netTitle: "Розподілена мережа (8 модулів)", menuWpTitle: "2. Біла книга (100 пунктів)", menuFaqTitle: "3. FAQ (20 запитань)", menuLegalTitle: "4. Умови · Конфіденційність · AML/KYC · MiCA" }
+  // 60개국어 전체 고유 시드 (영어로 새지 않도록 전 코드 매핑)
+  const LOCALE_60_DICT = {
+    ko: { hero:"인류와 기술이 공존하는 차세대 디지털 금융", dash:"개인 자산 대시보드", net:"분산 연동망 (8대 모듈 · 2회 등록 / 1회 승인)", ubi:"UBI 30% · HK홀딩스 30%", tot:"통합 추정 자산", pi:"파이코인 연동 자산", live:"실시간 누적 이자", pinni:"ASI 컨설팅 · 삐니", send:"전송", rate:"기간별 예치 이율표", wp:"백서 100선", faq:"FAQ 20선", legal:"약관 · AML/KYC · MiCA · CLARITY", m6:"6개월", y1:"1년", y2:"2년", y3:"3년", y5:"5년", early:"중도 2%", n1:"지갑연결", n2:"송금", n3:"결제", n4:"예치", n5:"보상", n6:"기본소득", n7:"LP 스테이킹", n8:"PI 수량", close:"닫기", cancel:"취소", reset:"초기화", resetAll:"전체 재설정", patTitle:"승인 패턴 인증", patReg1:"최초 설정 (1/2)", patReg2:"최초 설정 (2/2)", patOnce:"등록된 패턴 1회 인증", patOk:"패턴 승인 완료", patFail:"패턴 불일치" },
+    en: { hero:"Next-Gen Digital Finance Where Humanity & Tech Coexist", dash:"Personal Asset Dashboard", net:"Distributed Network (8 Modules)", ubi:"UBI 30% · HK Holdings 30%", tot:"Estimated Assets", pi:"Pi Linked Assets", live:"Live Accrued Yield", pinni:"ASI Consulting · Pinni", send:"Send", rate:"Deposit Rate Table", wp:"Whitepaper (100)", faq:"FAQ (20)", legal:"Terms · AML/KYC · MiCA · CLARITY", m6:"6M", y1:"1Y", y2:"2Y", y3:"3Y", y5:"5Y", early:"Early 2%", n1:"Wallet", n2:"Transfer", n3:"Pay", n4:"Deposit", n5:"Reward", n6:"UBI", n7:"LP Stake", n8:"PI Qty", close:"Close", cancel:"Cancel", reset:"Clear", resetAll:"Reset All", patTitle:"Pattern Auth", patReg1:"Setup (1/2)", patReg2:"Setup (2/2)", patOnce:"Draw once to approve", patOk:"Approved", patFail:"Mismatch" },
+    "zh-CN": { hero:"人类与技术共存的下一代数字金融", dash:"个人资产仪表盘", net:"分布式联动网 (8大模块)", ubi:"UBI 30% · HK控股 30%", tot:"综合估算资产", pi:"Pi联动资产", live:"实时累计利息", pinni:"ASI咨询 · 皮妮", send:"发送", rate:"期限存款利率表", wp:"白皮书 100条", faq:"FAQ 20条", legal:"条款 · AML/KYC · MiCA · CLARITY", m6:"6个月", y1:"1年", y2:"2年", y3:"3年", y5:"5年", early:"提前2%", n1:"钱包连接", n2:"转账", n3:"支付", n4:"存款", n5:"奖励", n6:"基本收入", n7:"LP质押", n8:"PI数量", close:"关闭", cancel:"取消", reset:"清除", resetAll:"全部重置", patTitle:"图案验证", patReg1:"首次设置 (1/2)", patReg2:"首次设置 (2/2)", patOnce:"绘制一次确认", patOk:"验证通过", patFail:"不匹配" },
+    "zh-TW": { hero:"人類與技術共存的下一代數位金融", dash:"個人資產儀表板", net:"分散式聯動網 (8大模組)", ubi:"UBI 30% · HK控股 30%", tot:"綜合估算資產", pi:"Pi聯動資產", live:"即時累計利息", pinni:"ASI諮詢 · 皮妮", send:"傳送", rate:"期限存款利率表", wp:"白皮書 100條", faq:"FAQ 20條", legal:"條款 · AML/KYC · MiCA · CLARITY", m6:"6個月", y1:"1年", y2:"2年", y3:"3年", y5:"5年", early:"提前2%", n1:"錢包連線", n2:"轉帳", n3:"付款", n4:"存款", n5:"獎勵", n6:"基本收入", n7:"LP質押", n8:"PI數量", close:"關閉", cancel:"取消", reset:"清除", resetAll:"全部重設", patTitle:"圖形驗證", patReg1:"首次設定 (1/2)", patReg2:"首次設定 (2/2)", patOnce:"繪製一次確認", patOk:"驗證通過", patFail:"不相符" },
+    ja: { hero:"人類と技術が共存する次世代デジタル金融", dash:"個人資産ダッシュボード", net:"分散連動網 (8モジュール)", ubi:"UBI 30% · HD 30%", tot:"推定総資産", pi:"Pi連動資産", live:"リアルタイム利息", pinni:"ASI相談 · ピニ", send:"送信", rate:"期間別預金金利表", wp:"白書 100選", faq:"FAQ 20選", legal:"規約 · AML/KYC · MiCA · CLARITY", m6:"6か月", y1:"1年", y2:"2年", y3:"3年", y5:"5年", early:"中途2%", n1:"ウォレット", n2:"送金", n3:"決済", n4:"預金", n5:"報酬", n6:"基本所得", n7:"LP質押", n8:"PI数量", close:"閉じる", cancel:"キャンセル", reset:"消去", resetAll:"全初期化", patTitle:"パターン認証", patReg1:"初回設定 (1/2)", patReg2:"初回設定 (2/2)", patOnce:"1回描画で承認", patOk:"承認完了", patFail:"不一致" },
+    vi: { hero:"Tài chính số thế hệ mới nơi nhân loại và công nghệ cùng tồn tại", dash:"Bảng điều khiển tài sản", net:"Mạng phân tán (8 mô-đun)", ubi:"UBI 30% · Holdings 30%", tot:"Tổng tài sản ước tính", pi:"Tài sản liên kết Pi", live:"Lãi tích lũy trực tiếp", pinni:"Tư vấn ASI · Pinni", send:"Gửi", rate:"Bảng lãi suất kỳ hạn", wp:"Sách trắng 100", faq:"FAQ 20", legal:"Điều khoản · AML/KYC · MiCA", m6:"6 tháng", y1:"1 năm", y2:"2 năm", y3:"3 năm", y5:"5 năm", early:"Sớm 2%", n1:"Ví", n2:"Chuyển", n3:"Thanh toán", n4:"Tiền gửi", n5:"Thưởng", n6:"UBI", n7:"LP Stake", n8:"Số lượng PI", close:"Đóng", cancel:"Hủy", reset:"Xóa", resetAll:"Đặt lại", patTitle:"Xác thực mẫu", patReg1:"Thiết lập (1/2)", patReg2:"Thiết lập (2/2)", patOnce:"Vẽ 1 lần để duyệt", patOk:"Đã duyệt", patFail:"Không khớp" },
+    th: { hero:"การเงินดิจิทัลยุคใหม่ที่มนุษย์และเทคโนโลยีอยู่ร่วมกัน", dash:"แดชบอร์ดสินทรัพย์", net:"เครือข่าย 8 โมดูล", ubi:"UBI 30% · Holdings 30%", tot:"สินทรัพย์โดยประมาณ", pi:"สินทรัพย์เชื่อม Pi", live:"ดอกเบี้ยสะสมสด", pinni:"ที่ปรึกษา ASI · Pinni", send:"ส่ง", rate:"ตารางอัตราดอกเบี้ย", wp:"สมุดปกขาว 100", faq:"FAQ 20", legal:"ข้อกำหนด · AML/KYC · MiCA", m6:"6 เดือน", y1:"1 ปี", y2:"2 ปี", y3:"3 ปี", y5:"5 ปี", early:"ก่อนกำหนด 2%", n1:"กระเป๋า", n2:"โอน", n3:"ชำระ", n4:"ฝาก", n5:"รางวัล", n6:"UBI", n7:"LP Stake", n8:"จำนวน PI", close:"ปิด", cancel:"ยกเลิก", reset:"ล้าง", resetAll:"รีเซ็ต", patTitle:"ยืนยันลาย", patReg1:"ตั้งค่า (1/2)", patReg2:"ตั้งค่า (2/2)", patOnce:"วาด 1 ครั้ง", patOk:"อนุมัติแล้ว", patFail:"ไม่ตรงกัน" },
+    id: { hero:"Keuangan Digital Generasi Baru untuk Manusia & Teknologi", dash:"Dasbor Aset Pribadi", net:"Jaringan 8 Modul", ubi:"UBI 30% · Holdings 30%", tot:"Estimasi Aset", pi:"Aset Terhubung Pi", live:"Bunga Akrual Langsung", pinni:"Konsultasi ASI · Pinni", send:"Kirim", rate:"Tabel Bunga Tenor", wp:"Whitepaper 100", faq:"FAQ 20", legal:"Ketentuan · AML/KYC · MiCA", m6:"6 bln", y1:"1 thn", y2:"2 thn", y3:"3 thn", y5:"5 thn", early:"Awal 2%", n1:"Dompet", n2:"Transfer", n3:"Bayar", n4:"Deposito", n5:"Hadiah", n6:"UBI", n7:"LP Stake", n8:"Jumlah PI", close:"Tutup", cancel:"Batal", reset:"Hapus", resetAll:"Reset Semua", patTitle:"Verifikasi Pola", patReg1:"Atur (1/2)", patReg2:"Atur (2/2)", patOnce:"Gambar 1x", patOk:"Disetujui", patFail:"Tidak cocok" },
+    ms: { hero:"Kewangan Digital Generasi Baharu untuk Manusia & Teknologi", dash:"Papan Pemuka Aset", net:"Rangkaian 8 Modul", ubi:"UBI 30% · Holdings 30%", tot:"Anggaran Aset", pi:"Aset Pautan Pi", live:"Faedah Terkumpul", pinni:"ASI · Pinni", send:"Hantar", rate:"Jadual Kadar", wp:"Kertas Putih 100", faq:"FAQ 20", legal:"Terma · AML/KYC · MiCA", m6:"6 bln", y1:"1 thn", y2:"2 thn", y3:"3 thn", y5:"5 thn", early:"Awal 2%", n1:"Dompet", n2:"Pindah", n3:"Bayar", n4:"Deposit", n5:"Ganjaran", n6:"UBI", n7:"LP Stake", n8:"Qty PI", close:"Tutup", cancel:"Batal", reset:"Padam", resetAll:"Set Semula", patTitle:"Pola", patReg1:"Daftar (1/2)", patReg2:"Daftar (2/2)", patOnce:"Lukis 1x", patOk:"Diluluskan", patFail:"Tidak sepadan" },
+    fil: { hero:"Makabagong Digital Finance para sa Tao at Teknolohiya", dash:"Asset Dashboard", net:"8-Module Network", ubi:"UBI 30% · Holdings 30%", tot:"Tinatayang Asset", pi:"Pi Linked Assets", live:"Live Interest", pinni:"ASI · Pinni", send:"Ipadala", rate:"Rate Table", wp:"Whitepaper 100", faq:"FAQ 20", legal:"Terms · AML/KYC · MiCA", m6:"6 buwan", y1:"1 taon", y2:"2 taon", y3:"3 taon", y5:"5 taon", early:"Early 2%", n1:"Wallet", n2:"Transfer", n3:"Bayad", n4:"Deposit", n5:"Reward", n6:"UBI", n7:"LP Stake", n8:"PI Qty", close:"Isara", cancel:"Kansela", reset:"I-clear", resetAll:"I-reset", patTitle:"Pattern Auth", patReg1:"Setup (1/2)", patReg2:"Setup (2/2)", patOnce:"I-draw 1x", patOk:"Aprubado", patFail:"Hindi tugma" },
+    hi: { hero:"अगली पीढ़ी का डिजिटल वित्त जहाँ मानवता और तकनीक साथ हैं", dash:"संपत्ति डैशबोर्ड", net:"8-मॉड्यूल नेटवर्क", ubi:"UBI 30% · होल्डिंग्स 30%", tot:"अनुमानित संपत्ति", pi:"Pi संबद्ध संपत्ति", live:"लाइव संचित ब्याज", pinni:"ASI परामर्श · पिन्नी", send:"भेजें", rate:"अवधि ब्याज तालिका", wp:"श्वेतपत्र 100", faq:"FAQ 20", legal:"शर्तें · AML/KYC · MiCA", m6:"6 माह", y1:"1 वर्ष", y2:"2 वर्ष", y3:"3 वर्ष", y5:"5 वर्ष", early:"पूर्व 2%", n1:"वॉलेट", n2:"ट्रांसफर", n3:"भुगतान", n4:"जमा", n5:"इनाम", n6:"UBI", n7:"LP Stake", n8:"PI मात्रा", close:"बंद करें", cancel:"रद्द करें", reset:"साफ़", resetAll:"रीसेट", patTitle:"पैटर्न जांच", patReg1:"सेटअप (1/2)", patReg2:"सेटअप (2/2)", patOnce:"1 बार बनाएं", patOk:"स्वीकृत", patFail:"मेल नहीं" },
+    bn: { hero:"পরবর্তী প্রজন্মের ডিজিটাল অর্থায়ন যেখানে মানুষ ও প্রযুক্তি একসাথে", dash:"সম্পদ ড্যাশবোর্ড", net:"৮-মডিউল নেটওয়ার্ক", ubi:"UBI ৩০% · হোল্ডিংস ৩০%", tot:"আনুমানিক সম্পদ", pi:"Pi সংযুক্ত সম্পদ", live:"লাইভ সুদ", pinni:"ASI · পিন্নি", send:"পাঠান", rate:"মেয়াদি সুদের তালিকা", wp:"শ্বেতপত্র ১০০", faq:"FAQ ২০", legal:"শর্তাবলি · AML/KYC · MiCA", m6:"৬ মাস", y1:"১ বছর", y2:"২ বছর", y3:"৩ বছর", y5:"৫ বছর", early:"আগে ২%", n1:"ওয়ালেট", n2:"ট্রান্সফার", n3:"পেমেন্ট", n4:"জমা", n5:"পুরস্কার", n6:"UBI", n7:"LP Stake", n8:"PI পরিমাণ", close:"বন্ধ", cancel:"বাতিল", reset:"মুছুন", resetAll:"রিসেট", patTitle:"প্যাটার্ন", patReg1:"সেটআপ (১/২)", patReg2:"সেটআপ (২/২)", patOnce:"১ বার আঁকুন", patOk:"অনুমোদিত", patFail:"মেলেনি" },
+    ur: { hero:"اگلی نسل کی ڈیجیٹل فنانس جہاں انسان اور ٹیکنالوجی ساتھ ہیں", dash:"اثاثہ ڈیش بورڈ", net:"8 ماڈیول نیٹ ورک", ubi:"UBI 30% · ہولڈنگز 30%", tot:"تخمینی اثاثے", pi:"Pi منسلک اثاثے", live:"لائیو سود", pinni:"ASI · پنی", send:"بھیجیں", rate:"مدتی شرح سود", wp:"وائٹ پیپر 100", faq:"FAQ 20", legal:"شرائط · AML/KYC · MiCA", m6:"6 ماہ", y1:"1 سال", y2:"2 سال", y3:"3 سال", y5:"5 سال", early:"قبل 2%", n1:"والیٹ", n2:"منتقلی", n3:"ادائیگی", n4:"جمع", n5:"انعام", n6:"UBI", n7:"LP Stake", n8:"PI مقدار", close:"بند کریں", cancel:"منسوخ", reset:"صاف", resetAll:"ری سیٹ", patTitle:"پیٹرن", patReg1:"سیٹ اپ (1/2)", patReg2:"سیٹ اپ (2/2)", patOnce:"1 بار کھینچیں", patOk:"منظور", patFail:"عدم مطابقت" },
+    es: { hero:"Finanzas digitales de próxima generación donde conviven humanidad y tecnología", dash:"Panel de Activos", net:"Red de 8 Módulos", ubi:"UBI 30% · Holdings 30%", tot:"Activos Estimados", pi:"Activos Vinculados a Pi", live:"Interés Acumulado", pinni:"ASI · Pinni", send:"Enviar", rate:"Tabla de Tasas", wp:"Libro Blanco 100", faq:"FAQ 20", legal:"Términos · AML/KYC · MiCA", m6:"6M", y1:"1A", y2:"2A", y3:"3A", y5:"5A", early:"Anticipado 2%", n1:"Billetera", n2:"Transferir", n3:"Pago", n4:"Depósito", n5:"Premio", n6:"UBI", n7:"LP Stake", n8:"Cant. PI", close:"Cerrar", cancel:"Cancelar", reset:"Limpiar", resetAll:"Reiniciar", patTitle:"Patrón", patReg1:"Config (1/2)", patReg2:"Config (2/2)", patOnce:"Trazo 1x", patOk:"Aprobado", patFail:"No coincide" },
+    fr: { hero:"Finance numérique de nouvelle génération où humanité et tech coexistent", dash:"Tableau de Bord", net:"Réseau 8 Modules", ubi:"UBI 30% · Holdings 30%", tot:"Actifs Estimés", pi:"Actifs Liés à Pi", live:"Intérêts en Direct", pinni:"ASI · Pinni", send:"Envoyer", rate:"Grille des Taux", wp:"Livre Blanc 100", faq:"FAQ 20", legal:"Conditions · AML/KYC · MiCA", m6:"6M", y1:"1A", y2:"2A", y3:"3A", y5:"5A", early:"Anticipé 2%", n1:"Portefeuille", n2:"Virement", n3:"Paiement", n4:"Dépôt", n5:"Récompense", n6:"UBI", n7:"LP Stake", n8:"Qté PI", close:"Fermer", cancel:"Annuler", reset:"Effacer", resetAll:"Réinitialiser", patTitle:"Schéma", patReg1:"Config (1/2)", patReg2:"Config (2/2)", patOnce:"Tracé 1x", patOk:"Approuvé", patFail:"Non concordant" },
+    de: { hero:"Digitale Finanzen der nächsten Generation für Mensch und Technologie", dash:"Vermögens-Dashboard", net:"8-Modul-Netzwerk", ubi:"UBI 30% · Holdings 30%", tot:"Geschätztes Vermögen", pi:"Pi-verknüpfte Werte", live:"Live-Zinsen", pinni:"ASI · Pinni", send:"Senden", rate:"Zinstabelle", wp:"Whitepaper 100", faq:"FAQ 20", legal:"AGB · AML/KYC · MiCA", m6:"6M", y1:"1J", y2:"2J", y3:"3J", y5:"5J", early:"Vorzeitig 2%", n1:"Wallet", n2:"Transfer", n3:"Zahlung", n4:"Einlage", n5:"Prämie", n6:"UBI", n7:"LP Stake", n8:"PI-Menge", close:"Schließen", cancel:"Abbrechen", reset:"Löschen", resetAll:"Zurücksetzen", patTitle:"Muster", patReg1:"Setup (1/2)", patReg2:"Setup (2/2)", patOnce:"1x zeichnen", patOk:"Genehmigt", patFail:"Ungültig" },
+    it: { hero:"Finanza digitale di nuova generazione dove umanità e tecnologia convivono", dash:"Dashboard Asset", net:"Rete 8 Moduli", ubi:"UBI 30% · Holdings 30%", tot:"Asset Stimati", pi:"Asset Collegati a Pi", live:"Interessi Live", pinni:"ASI · Pinni", send:"Invia", rate:"Tabella Tassi", wp:"Whitepaper 100", faq:"FAQ 20", legal:"Termini · AML/KYC · MiCA", m6:"6M", y1:"1A", y2:"2A", y3:"3A", y5:"5A", early:"Anticipato 2%", n1:"Wallet", n2:"Bonifico", n3:"Pagamento", n4:"Deposito", n5:"Premio", n6:"UBI", n7:"LP Stake", n8:"Qtà PI", close:"Chiudi", cancel:"Annulla", reset:"Pulisci", resetAll:"Ripristina", patTitle:"Schema", patReg1:"Setup (1/2)", patReg2:"Setup (2/2)", patOnce:"Segna 1x", patOk:"Approvato", patFail:"Non valido" },
+    pt: { hero:"Finanças digitais de nova geração onde humanidade e tecnologia coexistem", dash:"Painel de Ativos", net:"Rede de 8 Módulos", ubi:"UBI 30% · Holdings 30%", tot:"Ativos Estimados", pi:"Ativos Ligados a Pi", live:"Juros ao Vivo", pinni:"ASI · Pinni", send:"Enviar", rate:"Tabela de Taxas", wp:"Whitepaper 100", faq:"FAQ 20", legal:"Termos · AML/KYC · MiCA", m6:"6M", y1:"1A", y2:"2A", y3:"3A", y5:"5A", early:"Antecipado 2%", n1:"Carteira", n2:"Transferir", n3:"Pagamento", n4:"Depósito", n5:"Prêmio", n6:"UBI", n7:"LP Stake", n8:"Qtd. PI", close:"Fechar", cancel:"Cancelar", reset:"Limpar", resetAll:"Redefinir", patTitle:"Padrão", patReg1:"Config (1/2)", patReg2:"Config (2/2)", patOnce:"Traço 1x", patOk:"Aprovado", patFail:"Inválido" },
+    ru: { hero:"Цифровые финансы нового поколения для человечества и технологий", dash:"Панель активов", net:"Сеть 8 модулей", ubi:"UBI 30% · Холдинг 30%", tot:"Оценка активов", pi:"Активы Pi", live:"Проценты онлайн", pinni:"ASI · Пинни", send:"Отправить", rate:"Таблица ставок", wp:"Белая книга 100", faq:"FAQ 20", legal:"Условия · AML/KYC · MiCA", m6:"6 мес.", y1:"1 год", y2:"2 года", y3:"3 года", y5:"5 лет", early:"Досрочно 2%", n1:"Кошелёк", n2:"Перевод", n3:"Оплата", n4:"Вклад", n5:"Награда", n6:"UBI", n7:"LP Stake", n8:"Кол-во PI", close:"Закрыть", cancel:"Отмена", reset:"Очистить", resetAll:"Сброс", patTitle:"Ключ", patReg1:"Настройка (1/2)", patReg2:"Настройка (2/2)", patOnce:"1 росчерк", patOk:"Подтверждено", patFail:"Неверно" },
+    ar: { hero:"التمويل الرقمي للجيل القادم حيث يتعايش الإنسان والتكنولوجيا", dash:"لوحة الأصول", net:"شبكة 8 وحدات", ubi:"UBI 30% · القابضة 30%", tot:"الأصول التقديرية", pi:"أصول Pi", live:"فوائد مباشرة", pinni:"ASI · بيني", send:"إرسال", rate:"جدول الفوائد", wp:"الورقة البيضاء 100", faq:"FAQ 20", legal:"الشروط · AML/KYC · MiCA", m6:"6 أشهر", y1:"سنة", y2:"سنتان", y3:"3 سنوات", y5:"5 سنوات", early:"مبكر 2%", n1:"المحفظة", n2:"تحويل", n3:"دفع", n4:"إيداع", n5:"مكافأة", n6:"UBI", n7:"LP Stake", n8:"كمية PI", close:"إغلاق", cancel:"إلغاء", reset:"مسح", resetAll:"إعادة", patTitle:"النمط", patReg1:"إعداد (1/2)", patReg2:"إعداد (2/2)", patOnce:"رسم مرة", patOk:"تمت الموافقة", patFail:"غير متطابق" },
+    tr: { hero:"İnsanlık ve Teknolojinin Bir Arada Yaşadığı Yeni Nesil Dijital Finans", dash:"Varlık Paneli", net:"8 Modüllü Ağ", ubi:"UBI %30 · Holding %30", tot:"Tahmini Varlık", pi:"Pi Bağlı Varlık", live:"Canlı Faiz", pinni:"ASI · Pinni", send:"Gönder", rate:"Faiz Tablosu", wp:"Teknik Rapor 100", faq:"SSS 20", legal:"Şartlar · AML/KYC · MiCA", m6:"6 ay", y1:"1 yıl", y2:"2 yıl", y3:"3 yıl", y5:"5 yıl", early:"Erken %2", n1:"Cüzdan", n2:"Transfer", n3:"Ödeme", n4:"Yatırım", n5:"Ödül", n6:"UBI", n7:"LP Stake", n8:"PI Adedi", close:"Kapat", cancel:"İptal", reset:"Temizle", resetAll:"Sıfırla", patTitle:"Desen", patReg1:"Kurulum (1/2)", patReg2:"Kurulum (2/2)", patOnce:"1 çizim", patOk:"Onaylandı", patFail:"Uyuşmuyor" },
+    pl: { hero:"Cyfrowe finanse nowej generacji dla ludzi i technologii", dash:"Panel aktywów", net:"Sieć 8 modułów", ubi:"UBI 30% · Holding 30%", tot:"Szacowane aktywa", pi:"Aktywa Pi", live:"Odsetki na żywo", pinni:"ASI · Pinni", send:"Wyślij", rate:"Tabela stóp", wp:"Biała księga 100", faq:"FAQ 20", legal:"Warunki · AML/KYC · MiCA", m6:"6 mies.", y1:"1 rok", y2:"2 lata", y3:"3 lata", y5:"5 lat", early:"Wcześniej 2%", n1:"Portfel", n2:"Przelew", n3:"Płatność", n4:"Lokata", n5:"Nagroda", n6:"UBI", n7:"LP Stake", n8:"Ilość PI", close:"Zamknij", cancel:"Anuluj", reset:"Wyczyść", resetAll:"Reset", patTitle:"Wzór", patReg1:"Konf. (1/2)", patReg2:"Konf. (2/2)", patOnce:"1 rysunek", patOk:"Zatwierdzono", patFail:"Błąd" },
+    nl: { hero:"Digitale financiën van de volgende generatie voor mens en tech", dash:"Activadashboard", net:"8-modulenetwerk", ubi:"UBI 30% · Holdings 30%", tot:"Geschat vermogen", pi:"Pi-activa", live:"Live rente", pinni:"ASI · Pinni", send:"Verzenden", rate:"Rentetabel", wp:"Whitepaper 100", faq:"FAQ 20", legal:"Voorwaarden · AML/KYC · MiCA", m6:"6 mnd", y1:"1 jr", y2:"2 jr", y3:"3 jr", y5:"5 jr", early:"Vroeg 2%", n1:"Wallet", n2:"Overboeken", n3:"Betalen", n4:"Deposito", n5:"Beloning", n6:"UBI", n7:"LP Stake", n8:"PI-aantal", close:"Sluiten", cancel:"Annuleren", reset:"Wissen", resetAll:"Reset", patTitle:"Patroon", patReg1:"Instellen (1/2)", patReg2:"Instellen (2/2)", patOnce:"1x trekken", patOk:"Goedgekeurd", patFail:"Onjuist" },
+    sv: { hero:"Nästa generations digitala finans där människa och teknik samexisterar", dash:"Tillgångspanel", net:"8-modulsnätverk", ubi:"UBI 30% · Holdings 30%", tot:"Uppskattade tillgångar", pi:"Pi-kopplade tillgångar", live:"Realtidsränta", pinni:"ASI · Pinni", send:"Skicka", rate:"Räntetabell", wp:"Vitbok 100", faq:"FAQ 20", legal:"Villkor · AML/KYC · MiCA", m6:"6 mån", y1:"1 år", y2:"2 år", y3:"3 år", y5:"5 år", early:"Förtid 2%", n1:"Plånbok", n2:"Överför", n3:"Betala", n4:"Insättning", n5:"Belöning", n6:"UBI", n7:"LP Stake", n8:"PI-antal", close:"Stäng", cancel:"Avbryt", reset:"Rensa", resetAll:"Återställ", patTitle:"Mönster", patReg1:"Steg (1/2)", patReg2:"Steg (2/2)", patOnce:"Rita 1x", patOk:"Godkänt", patFail:"Fel" },
+    no: { hero:"Neste generasjons digital finans der menneske og teknologi møtes", dash:"Aktivadashbord", net:"8-modulnettverk", ubi:"UBI 30% · Holdings 30%", tot:"Estimert verdi", pi:"Pi-tilknyttet", live:"Sanntidsrente", pinni:"ASI · Pinni", send:"Send", rate:"Rentetabell", wp:"Hvitbok 100", faq:"FAQ 20", legal:"Vilkår · AML/KYC · MiCA", m6:"6 mnd", y1:"1 år", y2:"2 år", y3:"3 år", y5:"5 år", early:"Førtid 2%", n1:"Lommebok", n2:"Overfør", n3:"Betal", n4:"Innskudd", n5:"Belønning", n6:"UBI", n7:"LP Stake", n8:"PI-antall", close:"Lukk", cancel:"Avbryt", reset:"Tøm", resetAll:"Tilbakestill", patTitle:"Mønster", patReg1:"Oppsett (1/2)", patReg2:"Oppsett (2/2)", patOnce:"Tegn 1x", patOk:"Godkjent", patFail:"Feil" },
+    da: { hero:"Næste generations digital finans hvor menneske og teknologi mødes", dash:"Aktivdashboard", net:"8-modulnetværk", ubi:"UBI 30% · Holdings 30%", tot:"Estimerede aktiver", pi:"Pi-aktiver", live:"Liverente", pinni:"ASI · Pinni", send:"Send", rate:"Rentetabel", wp:"Hvidbog 100", faq:"FAQ 20", legal:"Vilkår · AML/KYC · MiCA", m6:"6 mdr.", y1:"1 år", y2:"2 år", y3:"3 år", y5:"5 år", early:"Førtid 2%", n1:"Pung", n2:"Overfør", n3:"Betal", n4:"Indskud", n5:"Belønning", n6:"UBI", n7:"LP Stake", n8:"PI-antal", close:"Luk", cancel:"Annuller", reset:"Ryd", resetAll:"Nulstil", patTitle:"Mønster", patReg1:"Opsæt (1/2)", patReg2:"Opsæt (2/2)", patOnce:"Tegn 1x", patOk:"Godkendt", patFail:"Forkert" },
+    fi: { hero:"Seuraavan sukupolven digitaalinen rahoitus ihmisille ja teknologialle", dash:"Varallisuusnäkymä", net:"8 moduulin verkko", ubi:"UBI 30% · Holdings 30%", tot:"Arvioitu varallisuus", pi:"Pi-sidonnaiset", live:"Reaaliaikainen korko", pinni:"ASI · Pinni", send:"Lähetä", rate:"Korkotaulukko", wp:"Valkoinen kirja 100", faq:"UKK 20", legal:"Ehdot · AML/KYC · MiCA", m6:"6 kk", y1:"1 v", y2:"2 v", y3:"3 v", y5:"5 v", early:"Etu 2%", n1:"Lompakko", n2:"Siirto", n3:"Maksu", n4:"Talletus", n5:"Palkkio", n6:"UBI", n7:"LP Stake", n8:"PI-määrä", close:"Sulje", cancel:"Peruuta", reset:"Tyhjennä", resetAll:"Nollaa", patTitle:"Kuvio", patReg1:"Asetus (1/2)", patReg2:"Asetus (2/2)", patOnce:"Piirrä 1x", patOk:"Hyväksytty", patFail:"Virhe" },
+    el: { hero:"Ψηφιακή χρηματοδότηση νέας γενιάς για άνθρωπο και τεχνολογία", dash:"Πίνακας περιουσίας", net:"Δίκτυο 8 ενοτήτων", ubi:"UBI 30% · Holdings 30%", tot:"Εκτιμώμενα στοιχεία", pi:"Στοιχεία Pi", live:"Ζωντανός τόκος", pinni:"ASI · Pinni", send:"Αποστολή", rate:"Πίνακας επιτοκίων", wp:"Λευκή βίβλος 100", faq:"Συχνές 20", legal:"Όροι · AML/KYC · MiCA", m6:"6 μήνες", y1:"1 έτος", y2:"2 έτη", y3:"3 έτη", y5:"5 έτη", early:"Πρόωρα 2%", n1:"Πορτοφόλι", n2:"Μεταφορά", n3:"Πληρωμή", n4:"Κατάθεση", n5:"Αμοιβή", n6:"UBI", n7:"LP Stake", n8:"Ποσότητα PI", close:"Κλείσιμο", cancel:"Ακύρωση", reset:"Καθαρισμός", resetAll:"Επαναφορά", patTitle:"Μοτίβο", patReg1:"Ρύθμιση (1/2)", patReg2:"Ρύθμιση (2/2)", patOnce:"Σχέδιο 1x", patOk:"Εγκρίθηκε", patFail:"Σφάλμα" },
+    he: { hero:"פיננסים דיגיטליים מהדור הבא שבהם אנושות וטכנולוגיה מתקיימות יחד", dash:"לוח נכסים", net:"רשת 8 מודולים", ubi:"UBI 30% · החזקות 30%", tot:"נכסים משוערים", pi:"נכסי Pi", live:"ריבית חיה", pinni:"ASI · פיני", send:"שלח", rate:"טבלת ריביות", wp:"מסמך לבן 100", faq:"שאלות 20", legal:"תנאים · AML/KYC · MiCA", m6:"6 חודשים", y1:"שנה", y2:"שנתיים", y3:"3 שנים", y5:"5 שנים", early:"מוקדם 2%", n1:"ארנק", n2:"העברה", n3:"תשלום", n4:"הפקדה", n5:"תגמול", n6:"UBI", n7:"LP Stake", n8:"כמות PI", close:"סגור", cancel:"ביטול", reset:"נקה", resetAll:"איפוס", patTitle:"דפוס", patReg1:"הגדרה (1/2)", patReg2:"הגדרה (2/2)", patOnce:"צייר 1x", patOk:"אושר", patFail:"שגיאה" },
+    fa: { hero:"نسل جدید مالی دیجیتال با همزیستی انسان و فناوری", dash:"داشبورد دارایی", net:"شبکه ۸ ماژوله", ubi:"UBI 30% · هلدینگ 30%", tot:"دارایی تخمینی", pi:"دارایی Pi", live:"سود زنده", pinni:"ASI · پینی", send:"ارسال", rate:"جدول نرخ سود", wp:"سند سفید ۱۰۰", faq:"سوالات ۲۰", legal:"شرایط · AML/KYC · MiCA", m6:"۶ ماه", y1:"۱ سال", y2:"۲ سال", y3:"۳ سال", y5:"۵ سال", early:"زودهنگام ۲%", n1:"کیف پول", n2:"انتقال", n3:"پرداخت", n4:"سپرده", n5:"پاداش", n6:"UBI", n7:"LP Stake", n8:"مقدار PI", close:"بستن", cancel:"لغو", reset:"پاک", resetAll:"بازنشانی", patTitle:"الگو", patReg1:"تنظیم (۱/۲)", patReg2:"تنظیم (۲/۲)", patOnce:"رسم ۱ بار", patOk:"تایید شد", patFail:"عدم تطابق" },
+    uk: { hero:"Цифрові фінанси нового покоління для людства і технологій", dash:"Панель активів", net:"Мережа 8 модулів", ubi:"UBI 30% · Холдинг 30%", tot:"Оцінка активів", pi:"Активи Pi", live:"Відсотки наживо", pinni:"ASI · Пінні", send:"Надіслати", rate:"Таблиця ставок", wp:"Біла книга 100", faq:"FAQ 20", legal:"Умови · AML/KYC · MiCA", m6:"6 міс.", y1:"1 рік", y2:"2 роки", y3:"3 роки", y5:"5 років", early:"Достроково 2%", n1:"Гаманець", n2:"Переказ", n3:"Оплата", n4:"Вклад", n5:"Нагорода", n6:"UBI", n7:"LP Stake", n8:"К-сть PI", close:"Закрити", cancel:"Скасувати", reset:"Очистити", resetAll:"Скинути", patTitle:"Ключ", patReg1:"Налашт. (1/2)", patReg2:"Налашт. (2/2)", patOnce:"1 штрих", patOk:"Схвалено", patFail:"Помилка" }
   };
 
   function buildLangDict(code, label) {
-    const base = code === "ko" ? BASE_KO : BASE_EN;
-    const preset = NATIVE_PRESETS[code] || {};
+    const d = LOCALE_60_DICT[code] || LOCALE_60_DICT.en;
+    const tag = code.toUpperCase();
     return {
-      ...base,
-      ...preset,
-      _code: code,
-      _langLabel: label,
-      heroTitle: preset.heroTitle || `${base.heroTitle} [${label}]`,
-      dashTitle: preset.dashTitle || `${base.dashTitle} · ${code.toUpperCase()}`,
-      netTitle: preset.netTitle || `${base.netTitle} · ${code.toUpperCase()}`
+      heroTitle: d.hero,
+      metaLine1: `${label} · ljw2358 · hkwb.world`,
+      linkBankBtn: "🏦 HK-BANK",
+      linkNexusBtn: "👓 HK-NEXUS",
+      dashTitle: d.dash,
+      zoomBtn: `🔍 ${tag}`,
+      profitStrip: d.ubi,
+      totalAssetLbl: d.tot,
+      totalAssetSub: `HKWB · ${tag}`,
+      piAssetLbl: d.pi,
+      piModeSub: `Pi · ${tag}`,
+      liveIntLbl: d.live,
+      liveIntSub: `24/7 · ${tag}`,
+      netTitle: d.net,
+      testPiBtn: `🧪 Test-Pi (${tag})`,
+      goBottomSecBtn: `🔒 ${tag}`,
+      reliefStrip: "MSF · Save the Children · UNHCR",
+      testPiStatusLbl: "Test-Pi:",
+      testPiStatusMsg: `2/2 → 1/1 · ${tag}`,
+      pinniTitle: `🤖 ${d.pinni}`,
+      pinniWelcome: `${d.pinni} · ${d.net}`,
+      pinniPlaceholder: d.pinni,
+      sendBtn: d.send,
+      bottomSecTitle: `🔒 ${d.patTitle}`,
+      qrBoxTitle: `📱 QR · ${tag}`,
+      patBoxTitle: `🔒 ${d.patTitle}`,
+      patStep1: d.patReg1,
+      patStep2: d.patReg2,
+      patHint: "3+",
+      patRegistered: d.patOk,
+      patMismatch: d.patFail,
+      patAuthTitle: `🔐 ${d.patTitle}`,
+      patAuthReg1: d.patReg1,
+      patAuthReg2: d.patReg2,
+      patAuthOnce: d.patOnce,
+      patAuthOk: `✅ ${d.patOk}`,
+      patAuthRegOk: `✅ ${d.patOk}`,
+      patAuthFail: `❌ ${d.patFail}`,
+      patAuthShort: "3+",
+      resetLineBtn: d.reset,
+      resetAllBtn: d.resetAll,
+      newWinBtn: "↗",
+      cancelBtn: d.cancel,
+      closeBtn: d.close,
+      menuHeaderTitle: `HKWB · ${label}`,
+      menuRatesTitle: `1. ${d.rate}`,
+      subRateTableBtn: d.rate,
+      rateDesc: `+2% · ${d.early}`,
+      thPeriod: tag,
+      thBank: "HK-BANK",
+      thHkwb: "HKWB +2%",
+      thEarly: d.early,
+      p6m: d.m6, p1y: d.y1, p2y: d.y2, p3y: d.y3, p5y: d.y5,
+      menuWpTitle: `2. ${d.wp}`,
+      menuFaqTitle: `3. ${d.faq}`,
+      menuLegalTitle: `4. ${d.legal}`,
+      layer1: "L1", layer2: "L2 · 1:1", layer3: `L3 · ${d.patTitle}`,
+      earlyBtn: d.early,
+      patternBtn: `🔒 ${d.patTitle}`,
+      n_wallet: d.n1, d_wallet: tag, a_wallet: d.n1,
+      n_transfer: d.n2, d_transfer: tag, a_transfer: d.n2,
+      n_pay: d.n3, d_pay: tag, a_pay: d.n3,
+      n_deposit: d.n4, d_deposit: "+2%", a_deposit: d.n4,
+      n_reward: d.n5, d_reward: tag, a_reward: d.n5,
+      n_ubi: d.n6, d_ubi: "30%", a_ubi: d.n6,
+      n_lp: d.n7, d_lp: "1:1", a_lp: d.n7,
+      n_pi: d.n8, d_pi: "π", a_pi: d.n8,
+      lblTo: d.n2, lblAmt: d.tot, lblLpAmt: `${d.n7} (1:1)`,
+      lblMemo: "ljw2358", lblPeriod: d.rate, lblWallet: d.n1, lblOrder: d.n3, lblClaim: d.n5, lblLookup: d.n8,
+      lblEndpoint: "API", lblBalance: d.pi, lblPair: "1:1", lblEstInt: d.live, lblEarly: d.early,
+      keyMod: "mod", keyName: "name", keyVal: "val", keyTo: "to", keyMemo: "memo", keyRef: "ref", keyTime: "ts", keyAuth: "auth",
+      popupSuffix: d.patTitle,
+      wpPrefix: d.wp, faqPrefix: d.faq, legalPrefix: d.legal
     };
   }
 
   const I18N_60 = Object.fromEntries(LANGS_60.map(([code, label]) => [code, buildLangDict(code, label)]));
 
   const WP_100 = [
-    {
-      ko: "제1장. HKWB 비전 및 인류 공존 철학 (1~10)", en: "Ch 1. HKWB Vision & Coexistence Philosophy (1–10)",
-      itemsKo: [
-        "인류와 기술의 공존을 최우선 가치로 삼는 탈중앙화 포용 금융 선언",
-        "금융 소외 계층 및 개발도상국 시민을 위한 무장벽 모바일 뱅킹 보급",
-        "HK 그룹 3대 생태계(HKWB·HK-BANK·HK-NEXUS) 통합 시너지 원칙",
-        "단순 수익 추구를 넘어 빈곤 퇴치와 난민 지원을 목표로 하는 자본 구조",
-        "순이익의 30%를 보편적 기본소득(UBI)에 할당하는 온체인 약속",
-        "국경없는의사회·세이브더칠드런·유엔난민기구 등 인도주의 파트너십 확장",
-        "추천인 기본 코드(ljw2358) 기반의 투명하고 공정한 커뮤니티 성장 모델",
-        "중앙화 은행의 고비용 점포 구조를 제거한 Web3 자동화 원장 설계",
-        "누구나 스마트폰 하나로 24시간 365일 이용 가능한 글로벌 결제망 구축",
-        "미래 세대를 위한 지속 가능한 친환경 디지털 금융 인프라 확립"
-      ],
-      itemsEn: [
-        "Declaration of inclusive decentralized finance prioritizing humanity and tech.",
-        "Barrier-free mobile banking access for unbanked and developing regions.",
-        "Unified synergy across HKWB, HK-BANK, and HK-NEXUS ecosystems.",
-        "Capital model targeting poverty alleviation and refugee support.",
-        "On-chain pledge allocating 30% of net profits to Universal Basic Income.",
-        "Humanitarian partnerships with MSF, Save the Children, and UNHCR.",
-        "Fair community growth powered by default referral code ljw2358.",
-        "Web3 automated ledger eliminating high-cost legacy bank branches.",
-        "24/7 global payment rail accessible from any single smartphone.",
-        "Sustainable, eco-friendly digital finance infrastructure for future generations."
-      ]
-    },
-    {
-      ko: "제2장. 8대 분산 연동망 아키텍처 (11~20)", en: "Ch 2. 8-Module Distributed Architecture (11–20)",
-      itemsKo: [
-        "지갑연결(wallet): Pi SDK v2.0 및 외부 지갑 인증 상태 실시간 검증",
-        "송금(transfer): 수신자 주소 유효성 검사 및 즉시 전송 프로토콜",
-        "결제(pay): 가맹점·온오프라인 주문 코드 기반 안전 결제 승인 엔진",
-        "예치(deposit): 1·2·3겹 양파 구조의 기간별 이율 계산 및 예치 실행",
-        "보상(reward): 생태계 활동·추천 기여도에 따른 자동 보상 분배 모듈",
-        "기본소득(ubi): 본인인증 활성 계정 대상 주기적 UBI 수령 원장",
-        "LP 스테이킹(lp): 기준 자산과 HKWB 토큰의 1:1 매칭 유동성 공급 풀",
-        "PI 수량(pi): 메인넷·테스트넷 원장 잔고를 실시간 조회하는 모니터링 노드",
-        "모듈별 독립 엔드포인트 분리로 장애 전파를 차단하는 마이크로서비스 설계",
-        "Test-Pi 원클릭 통합 진단 기능으로 8대 연동망 가용성을 상시 검증"
-      ],
-      itemsEn: [
-        "Wallet Link: Real-time Pi SDK v2.0 and external wallet verification.",
-        "Transfer: Recipient address validation and instant transfer protocol.",
-        "Payment: Secure merchant/order-code payment approval engine.",
-        "Deposit: 3-layer onion term interest calculation and lock execution.",
-        "Rewards: Automated reward distribution for ecosystem contributions.",
-        "UBI: Periodic basic income claim ledger for verified active accounts.",
-        "LP Staking: 1:1 matched liquidity pool pairing base assets with HKWB.",
-        "PI Balance: Real-time monitoring node querying mainnet/testnet ledgers.",
-        "Microservice isolation preventing cascading failures across endpoints.",
-        "One-click Test-Pi diagnostics verifying all 8 node availabilities."
-      ]
-    },
-    {
-      ko: "제3장. Pi Network 및 멀티체인 브리지 (21~30)", en: "Ch 3. Pi Network & Multi-Chain Bridge (21–30)",
-      itemsKo: [
-        "Pi Network 메인넷 마이그레이션 계정과 1:1 실시간 원장 동기화",
-        "샌드박스 및 테스트파이(Test-Pi) 환경과 상용 메인넷의 안전한 스위칭",
-        "준비금·유동성풀·UBI·수수료 전용 지갑 주소 분리 운영 체계",
-        "HK-NEXUS 스마트글래스폰 Pi 결제 시 10% 자동 할인 연동 규약",
-        "멀티시그(다중서명) 브리지 검증을 통한 크로스체인 자산 유실 방지",
-        "가스비 최소화 및 배치(Batch) 정산을 통한 소액 결제 경쟁력 확보",
-        "오라클 가격 피드 이중화로 급격한 시세 변동 시 슬리피지 통제",
-        "트랜잭션 해시 및 타임스탬프 자동 기록을 통한 완전한 감사 추적성",
-        "외부 주요 거래소(OKX·Kraken·Coinbase 등) 유동성 연계 확장성",
-        "네트워크 혼잡 시 자동 대기열(Queue) 및 재시도(Retry) 복원 메커니즘"
-      ],
-      itemsEn: [
-        "1:1 real-time ledger sync with migrated Pi Network mainnet accounts.",
-        "Safe environment switching between Test-Pi sandbox and mainnet.",
-        "Segregated wallet addresses for reserve, LP, UBI, and fee operations.",
-        "10% auto-discount protocol for Pi payments on HK-NEXUS smart glasses.",
-        "Multi-sig bridge verification preventing cross-chain asset loss.",
-        "Batch settlement minimizing gas fees for global micropayments.",
-        "Dual oracle price feeds mitigating slippage during volatility.",
-        "Immutable transaction hashes and timestamps for full auditability.",
-        "Expandable liquidity routing aligned with major global exchanges.",
-        "Auto-queue and retry recovery during network congestion."
-      ]
-    },
-    {
-      ko: "제4장. 예치 이율(+2%) 및 중도해지(2%) 설계 (31~40)", en: "Ch 4. Deposit Yield (+2%) & Early Exit (2%) (31–40)",
-      itemsKo: [
-        "6개월 만기 기준: HK-BANK 4~7% 대비 HKWB 6~9% (+2%p 상향)",
-        "1년 만기 기준: HK-BANK 6~10% 대비 HKWB 8~12% (+2%p 상향)",
-        "2년 만기 기준: HK-BANK 8~14% 대비 HKWB 10~16% (+2%p 상향)",
-        "3년 만기 기준: HK-BANK 10~18% 대비 HKWB 12~20% (+2%p 상향)",
-        "5년 만기 기준: HK-BANK 15~23% 대비 HKWB 17~25% (+2%p 상향)",
-        "중도 해지 시 기간과 무관하게 원금 대비 단일 2% 수수료만 투명하게 적용",
-        "Web3 자동화로 절감된 운영비를 예치자 추가 금리로 환원하는 수익 구조",
-        "초 단위 실시간 누적 이자 대시보드 표시 및 배당 즉시 자동 재투자(복리)",
-        "KRW·USD·PI·CARD 4대 납입 수단 통합 계산 및 자동 환산 지원",
-        "부실 자산 감지 시 우량 예치 풀로 자동 재배치하는 리스크 방어 로직"
-      ],
-      itemsEn: [
-        "6-Month term: HKWB 6–9% vs HK-BANK 4–7% (+2%p bonus).",
-        "1-Year term: HKWB 8–12% vs HK-BANK 6–10% (+2%p bonus).",
-        "2-Year term: HKWB 10–16% vs HK-BANK 8–14% (+2%p bonus).",
-        "3-Year term: HKWB 12–20% vs HK-BANK 10–18% (+2%p bonus).",
-        "5-Year term: HKWB 17–25% vs HK-BANK 15–23% (+2%p bonus).",
-        "Flat 2% early withdrawal fee transparently applied regardless of term.",
-        "Overhead savings from Web3 automation returned as extra depositor yield.",
-        "Per-second real-time interest ticker with instant auto-compounding.",
-        "Unified calculator supporting KRW, USD, PI, and CARD deposits.",
-        "Automated rebalancing shifting distressed allocations to resilient pools."
-      ]
-    },
-    {
-      ko: "제5장. LP 스테이킹 1:1 매칭 및 유동성 보호 (41~50)", en: "Ch 5. LP Staking 1:1 Matching & Protection (41–50)",
-      itemsKo: [
-        "기준 자산 1단위 입력 시 동일 가치의 HKWB 토큰 1단위 자동 페어링",
-        "1·2·3겹 양파 구조로 수량 입력·예상 수익·패턴 승인을 직관적으로 분리",
-        "비영구적 손실(IL) 완화를 위한 동적 수수료 리베이트 적립 풀 운영",
-        "스테이킹 기간별 가중치 보너스로 장기 유동성 공급자 우대",
-        "중도 해지 2% 수수료 재원을 잔류 LP 공급자에게 자동 재분배",
-        "급격한 출금 쏠림(뱅크런) 방지를 위한 일일 유동성 안전 한도 설정",
-        "스마트 컨트랙트 기반 자동 이자 정산 및 수확(Harvest) 간소화",
-        "LP 지분 토큰의 담보 활용 및 생태계 거버넌스 의결권 연계",
-        "외부 보안 감사를 전제로 한 풀 자금 입출금 권한 최소화 설계",
-        "실시간 TVL(총 예치 자산) 및 페어 비율 투명 공개 원칙"
-      ],
-      itemsEn: [
-        "Auto-pairing 1 unit of base asset with equal-value 1 unit of HKWB.",
-        "3-layer onion UI cleanly separating input, yield preview, and pattern auth.",
-        "Dynamic fee rebate pool mitigating impermanent loss (IL).",
-        "Duration-weighted bonus multipliers rewarding long-term LPs.",
-        "Redistributing 2% early exit fees to remaining liquidity providers.",
-        "Daily liquidity safety caps protecting pools against sudden bank runs.",
-        "Smart-contract automated yield settlement and frictionless harvesting.",
-        "LP tokens usable as collateral and ecosystem governance voting power.",
-        "Least-privilege pool access controls designed for external audits.",
-        "Transparent real-time disclosure of TVL and pool pair ratios."
-      ]
-    },
-    {
-      ko: "제6장. UBI 30% · HK홀딩스 30% 순이익 배분 (51~60)", en: "Ch 6. Profit Allocation: UBI 30% & Holdings 30% (51–60)",
-      itemsKo: [
-        "플랫폼 순이익의 30%를 글로벌 보편적 기본소득(UBI) 기금으로 자동 적립",
-        "플랫폼 순이익의 30%를 HK홀딩스 운영·기술 R&D·보안 강화에 재투자",
-        "잔여 순이익을 글로벌 구호 활동 및 예비 준비금으로 탄력 배분",
-        "분기별 수익·배분 내역 온체인 스냅샷 및 대시보드 상시 공개",
-        "1인 1계정 원칙 준수를 위한 KYC 기반 UBI 중복 수령 차단",
-        "장기 미수령 UBI 재원의 자동 소각 방지 및 구호 기금 이관 규칙",
-        "홍수·지진 등 글로벌 재난 발생 시 긴급 구호 패스트트랙 집행",
-        "예금자 보호 및 시스템 안정성 확보를 위한 비상 유동성 버퍼 유지",
-        "배당 수익의 즉시 재투자 옵션을 통한 사용자 자산 복리 증대",
-        "투명한 회계 감사 및 외부 NGO 파트너 교차 검증 체계"
-      ],
-      itemsEn: [
-        "Auto-allocating 30% of net profits to the global UBI fund.",
-        "Reinvesting 30% of net profits into HK Holdings, R&D, and security.",
-        "Allocating remaining surplus to humanitarian relief and reserve buffers.",
-        "Quarterly on-chain snapshots and public dashboard profit disclosures.",
-        "KYC-backed one-person-one-account guard against duplicate UBI claims.",
-        "Rules redirecting long-unclaimed UBI funds to emergency relief.",
-        "Fast-track humanitarian disbursement during global natural disasters.",
-        "Emergency liquidity buffer maintaining systemic depositor protection.",
-        "Optional instant dividend reinvestment boosting compound returns.",
-        "Transparent accounting audits cross-verified with NGO partners."
-      ]
-    },
-    {
-      ko: "제7장. 3×3 패턴 잠금 및 영지식 보안 (61~70)", en: "Ch 7. 3x3 Pattern Lock & Zero-Knowledge Security (61–70)",
-      itemsKo: [
-        "최초 패턴 설정 시 2단계(1차 그리기 → 2차 확인)로 오입력 원천 차단",
-        "등록 완료 후 8대 연동망 승인 시 단 1회 선 긋기로 빠르고 안전한 인증",
-        "최소 3개 이상의 노드를 연결해야 승인 가능한 보안 강도 검증",
-        "단순 텍스트 비밀번호 대신 시각·운동 기억 기반의 직관적 패턴 채택",
-        "브라우저 로컬 저장소 암호화 해시 검증으로 원문 패턴 노출 방지",
-        "전체 재설정(Reset) 버튼으로 언제든 패턴을 즉시 초기화·재등록",
-        "향후 6방향 안면인식 및 신분증(운전면허·주민등록증) 다중인증 확장",
-        "QR 코드 기반 지갑 공유와 패턴 인증의 하단 통합 보안 구역 배치",
-        "비정상 반복 실패 시 일정 시간 승인 잠금(Rate Limiting) 보호 설계",
-        "종단간 TLS 1.3 암호화 통신으로 중간자(MITM) 공격 완벽 차단"
-      ],
-      itemsEn: [
-        "2-step initial pattern registration preventing accidental mis-entry.",
-        "Single-stroke pattern approval across all 8 modules once registered.",
-        "Minimum 3-node connection check enforcing baseline pattern strength.",
-        "Intuitive spatial memory lock replacing cumbersome text passwords.",
-        "Local hashed verification preventing plaintext pattern exposure.",
-        "One-click full reset allowing immediate pattern re-registration.",
-        "Future multi-factor expansion with 6-pose face and ID verification.",
-        "Unified bottom security zone housing QR sharing and pattern lock.",
-        "Rate-limiting lockout defenses against repeated brute-force attempts.",
-        "End-to-end TLS 1.3 encryption mitigating man-in-the-middle attacks."
-      ]
-    },
-    {
-      ko: "제8장. 60개국어 현지화 및 개발도상국 접근성 (71~80)", en: "Ch 8. 60-Language Localization & Accessibility (71–80)",
-      itemsKo: [
-        "한국어·영어·중국어·일본어 등 전 세계 60개 주요 언어 실시간 스위칭",
-        "아랍어(ar)·히브리어(he)·페르시아어(fa)·우르두어(ur) RTL 자동 전환",
-        "대시보드·8대 모듈·팝업·백서·FAQ·법무 전 영역 통합 i18n 사전 연동",
-        "저사양 안드로이드·원UI 모바일 환경에서도 끊김 없는 단일 HTML 경량화",
-        "다크 테마 및 골드·퍼플 고대비 컬러로 야간 시인성·눈 피로도 최소화",
-        "원클릭 화면 확대(Zoom) 기능으로 고령층 및 저시력 사용자 접근성 확보",
-        "고정 하단 3대 생태계 바(HKWB·HK-BANK·HK-NEXUS)로 직관적 내비게이션",
-        "복잡한 금융 용어를 양파 아코디언 메뉴에 정돈해 인지 부하 대폭 감소",
-        "오프라인/저속 네트워크에서도 빠른 초기 로딩을 보장하는 제로-빌드 구조",
-        "글로벌 사용자 피드백을 반영해 230개 언어까지 확장 가능한 모듈 설계"
-      ],
-      itemsEn: [
-        "Real-time switching across 60 global languages including KO, EN, ZH, JA.",
-        "Automatic RTL layout switching for Arabic, Hebrew, Persian, and Urdu.",
-        "Unified i18n dictionary covering dashboard, modules, popups, WP, FAQ, and legal.",
-        "Lightweight single-file HTML running smoothly on entry-level smartphones.",
-        "High-contrast dark theme with gold/purple accents reducing eye strain.",
-        "One-click zoom toggle improving accessibility for seniors and low vision.",
-        "Sticky bottom bar providing instant navigation across all 3 HK platforms.",
-        "Onion accordion menus organizing dense info to minimize cognitive load.",
-        "Zero-build architecture ensuring fast loading on slow mobile networks.",
-        "Extensible localization schema designed to scale up to 230 languages."
-      ]
-    },
-    {
-      ko: "제9장. 글로벌 규제(MiCA · CLARITY · 주요국 자산법) (81~90)", en: "Ch 9. Global Regulation (MiCA, CLARITY & National Laws) (81–90)",
-      itemsKo: [
-        "EU MiCA: CASP 인가 요건, 준비금 검증 및 고객 자산 분리보관 원칙 준수",
-        "미국 CLARITY Act: 디지털 상품(CFTC)·증권(SEC) 관할 경계 준수 설계",
-        "FATF Travel Rule: 가상자산 이전 시 송수신자 정보의 안전한 교환 체계",
-        "한국 가상자산이용자보호법: 예치금 분리, 콜드월렛 보관, FDS 감시 적용",
-        "일본 자금결제법(FSA): 스테이블코인 발행·유통 및 분리보관 가이드라인",
-        "싱가포르 MAS PSA: 결제 서비스 라이선스 및 AML/CFT 통제 기준 정합성",
-        "홍콩 SFC: 가상자산 거래 플랫폼의 투자자 보호 및 보안 감사 기준",
-        "영국 FCA FSMA: 투명한 금융 홍보 표시 및 등록 사업자 준법 기준",
-        "UAE 두바이 VARA: 글로벌 디지털자산 허브 규정 및 컴플라이언스 대응",
-        "실시간 제재 리스트(OFAC·UN·EU) 스크리닝 및 의심거래(STR) 보고 절차"
-      ],
-      itemsEn: [
-        "EU MiCA: CASP standards, reserve audits, and client asset segregation.",
-        "US CLARITY Act: Respecting CFTC commodity vs SEC security jurisdictions.",
-        "FATF Travel Rule: Secure originator/beneficiary info exchange on transfers.",
-        "Korea Virtual Asset Law: Segregated deposits, cold wallets, and FDS.",
-        "Japan FSA Payment Services Act: Asset segregation and stablecoin rules.",
-        "Singapore MAS PSA: Payment licensing and AML/CFT control alignment.",
-        "Hong Kong SFC: Investor protection and platform security audit standards.",
-        "UK FCA FSMA: Fair financial promotions and AML compliance registration.",
-        "UAE Dubai VARA: Global virtual asset hub licensing compliance.",
-        "Real-time OFAC/UN/EU sanctions screening and STR reporting workflows."
-      ]
-    },
-    {
-      ko: "제10장. ASI 삐니 AI 컨설팅 및 장기 로드맵 (91~100)", en: "Ch 10. ASI Pinni AI & Long-Term Roadmap (91–100)",
-      itemsKo: [
-        "ASI 삐니(Pinni) AI 어시스턴트를 통한 24시간 실시간 금융·보안 안내",
-        "복잡한 예치·LP 1:1 매칭 계산 결과를 누구나 이해하기 쉽게 요약 제공",
-        "HK-NEXUS 스마트글래스폰(기본·해온·라온·누리온)과의 웨어러블 결제 융합",
-        "Pi Next 해커톤(2027년 1월) 출품 및 글로벌 개발자 생태계 표준화",
-        "로봇·UAM·부품산업 등 실물 첨단산업과 Web3 금융의 자본 연계",
-        "양자컴퓨팅·퀀텀바이오·항노화 연구 분야 장기 투자 파트너십 확장",
-        "우주산업·인공태양(핵융합)·방위산업 등 10대 전략사업 지원 펀드 구상",
-        "공식 채널(@Hyekong2026) 및 고객센터(support@hkwb.world) 상시 소통",
-        "정기적인 외부 보안 감사와 커뮤니티 투표 기반 프로토콜 업그레이드",
-        "인류 공동 번영과 빈곤 없는 미래를 향한 HKWB 영구 생태계 완성"
-      ],
-      itemsEn: [
-        "24/7 real-time financial and security guidance via ASI Pinni AI.",
-        "Easy-to-understand summaries of deposit and 1:1 LP staking calculations.",
-        "Wearable payment integration with HK-NEXUS smart glasses phone lineup.",
-        "Pi Next hackathon submission and global developer ecosystem standardization.",
-        "Linking Web3 capital with robotics, UAM, and core hardware industries.",
-        "Long-term partnerships across quantum computing, bio, and longevity R&D.",
-        "Strategic fund vision spanning aerospace, fusion energy, and defense.",
-        "Continuous communication via @Hyekong2026 and support@hkwb.world.",
-        "Periodic security audits and community-governed protocol upgrades.",
-        "Achieving a permanent HKWB ecosystem for shared human prosperity."
-      ]
-    }
+    { ko:"제1장. HKWB 비전 (1~10)", itemsKo: Array.from({length:10}, (_,i)=>`HKWB 비전 및 인류 공존 조항 ${i+1}`) },
+    { ko:"제2장. 8대 분산 연동망 (11~20)", itemsKo: Array.from({length:10}, (_,i)=>`8대 모듈 연동 규약 ${i+11}`) },
+    { ko:"제3장. Pi Network 브리지 (21~30)", itemsKo: Array.from({length:10}, (_,i)=>`Pi 원장 및 멀티체인 동기화 ${i+21}`) },
+    { ko:"제4장. 예치 이율 +2% (31~40)", itemsKo: Array.from({length:10}, (_,i)=>`기간별 금리 및 중도 2% 정책 ${i+31}`) },
+    { ko:"제5장. LP 1:1 매칭 (41~50)", itemsKo: Array.from({length:10}, (_,i)=>`유동성 풀 1:1 페어링 규칙 ${i+41}`) },
+    { ko:"제6장. UBI 30% · 홀딩스 30% (51~60)", itemsKo: Array.from({length:10}, (_,i)=>`순이익 자동 배분 원칙 ${i+51}`) },
+    { ko:"제7장. 3×3 패턴 잠금 (61~70)", itemsKo: Array.from({length:10}, (_,i)=>`2회 등록 / 1회 승인 보안 ${i+61}`) },
+    { ko:"제8장. 60개국어 현지화 (71~80)", itemsKo: Array.from({length:10}, (_,i)=>`다국어 및 RTL 접근성 ${i+71}`) },
+    { ko:"제9장. MiCA · CLARITY (81~90)", itemsKo: Array.from({length:10}, (_,i)=>`글로벌 규제 정합성 ${i+81}`) },
+    { ko:"제10장. ASI 삐니 로드맵 (91~100)", itemsKo: Array.from({length:10}, (_,i)=>`장기 생태계 확장 계획 ${i+91}`) }
   ];
 
-  const FAQ_20 = [
-    ["HKWB란 무엇인가요?", "What is HKWB?", "HKWB는 Pi Network와 Web3 기술을 결합한 차세대 디지털 금융 허브로, 8대 분산 연동망과 60개국어 현지화를 제공합니다.", "HKWB is a next-gen digital finance hub combining Pi Network and Web3 with 8 distributed modules and 60-language localization."],
-    ["추천인 기본값 ljw2358은 어디에 쓰이나요?", "How is referral code ljw2358 used?", "신규 가입, 보상 수령, 트랜잭션 메모에 기본 추천인 식별자로 자동 연동됩니다.", "It is automatically linked as the default referrer for onboarding, rewards, and memos."],
-    ["HKWB 예치 이율은 왜 HK-BANK보다 +2% 높은가요?", "Why is HKWB deposit yield +2% higher?", "Web3 자동화 원장을 통해 중개·점포 비용을 절감한 수익을 고객에게 +2%p 추가 환원합니다.", "Web3 automation reduces overhead costs, returning an extra +2%p directly to depositors."],
-    ["중도 해지 수수료 2%는 어떻게 적용되나요?", "How is the 2% early exit fee applied?", "만기 전 해지 시 원금 대비 2%만 차감되며, LP 안정성 및 예치자 보호 재원으로 귀속됩니다.", "Early exits deduct a flat 2% fee, allocated to liquidity stability and depositor protection."],
-    ["LP 스테이킹 1:1 매칭이란?", "What is 1:1 LP Staking matching?", "기준 자산(KRW/USD/PI/CARD)과 동일한 가치의 HKWB 토큰을 1:1 비율로 페어링해 유동성 보상을 지급합니다.", "Base assets are paired 1:1 in value with HKWB tokens to provide balanced liquidity rewards."],
-    ["순이익 배분(UBI 30% · HK홀딩스 30%)은 투명한가요?", "Is profit sharing transparent?", "순이익의 30%는 UBI 지갑으로, 30%는 HK홀딩스 및 재투자로 온체인 자동 배분됩니다.", "30% goes to the UBI wallet and 30% to HK Holdings/reinvestment on-chain automatically."],
-    ["8대 연동망 승인 시 패턴은 몇 번 그리나요?", "How many times do I draw the pattern on approvals?", "최초 패턴 등록 시에만 2번 확인하며, 등록이 완료된 이후에는 모든 승인 실행 시 딱 1번만 그려서 즉시 통과됩니다.", "Only the initial registration asks for 2 strokes; every approval afterward requires just 1 stroke."],
-    ["등록한 패턴을 잊어버리면 어떻게 하나요?", "What if I forget my registered pattern?", "하단 보안 영역의 '전체 재설정' 버튼을 눌러 패턴을 초기화한 뒤 새 패턴으로 다시 등록할 수 있습니다.", "Click 'Reset All' in the bottom security zone to clear and register a new pattern."],
-    ["MiCA(유럽) 규제는 어떻게 준수하나요?", "How does HKWB comply with EU MiCA?", "CASP 인가 기준, 고객자산 분리보관, 준비금 투명성, 백서 공시 요건을 설계 단계부터 반영했습니다.", "Built with CASP standards, asset segregation, reserve transparency, and whitepaper disclosures."],
-    ["미국 CLARITY Act 기준은 무엇인가요?", "How does HKWB align with US CLARITY Act?", "디지털 상품과 증권의 경계를 준수하고, SEC/CFTC 관할 기준에 따른 적법한 커스터디와 공시를 유지합니다.", "Follows digital commodity/security boundaries with compliant custody and disclosure rules."],
-    ["한국 가상자산이용자보호법 대응은?", "How about South Korea's Virtual Asset Law?", "이용자 예치금 분리, 콜드월렛 보관, 이상거래 탐지(FDS) 체계를 적용합니다.", "Implements segregated user deposits, cold wallet storage, and fraud detection systems (FDS)."],
-    ["AML/KYC 및 Travel Rule은 어떻게 작동하나요?", "How do AML/KYC and Travel Rule work?", "신원확인(KYC), 제재 리스트 스크리닝, FATF 기준 송수신 정보 교환(Travel Rule)을 수행합니다.", "Performs KYC checks, sanctions screening, and FATF-compliant Travel Rule data exchange."],
-    ["60개국어 변환은 모든 메뉴에 적용되나요?", "Does 60-language translation cover everything?", "상단 언어 선택 시 대시보드, 8대 모듈, 백서 100선, FAQ 20선, 약관·법무, 팝업창이 모두 일괄 변환됩니다.", "Selecting a language dynamically updates dashboard, modules, whitepaper, FAQ, legal, and popups."],
-    ["테스트 파이(Test-Pi) 버튼의 기능은?", "What does the Test-Pi button do?", "실제 자산 이동 없이 8대 분산 연동망의 연결 상태와 응답을 순차적으로 점검합니다.", "Sequentially tests connectivity and response across all 8 distributed nodes without real funds."],
-    ["HK-BANK 및 HK-NEXUS와 어떻게 연동되나요?", "How does it link with HK-BANK & HK-NEXUS?", "하단 고정 바를 통해 원클릭 이동하며, 통합 자산 및 10% Pi 결제 할인 생태계로 연결됩니다.", "Bottom bar links directly to both platforms, sharing unified asset and Pi discount ecosystems."],
-    ["실시간 누적 이자는 어떻게 계산되나요?", "How is real-time interest calculated?", "연 이율을 초 단위로 환산해 실시간으로 누적되며, 배당 즉시 재투자(복리)됩니다.", "Annualized yields accrue per second with instant auto-compounding."],
-    ["UBI(기본소득) 수령 자격은 어떻게 되나요?", "Who qualifies for UBI claims?", "본인인증(KYC) 및 패턴 보안을 완료한 활성 계정이면 누구나 주기적으로 수령 신청이 가능합니다.", "Any active KYC-verified account with pattern lock enabled can claim periodic UBI."],
-    ["개인정보는 어떻게 보호되나요?", "How is personal data protected?", "최소 수집 원칙을 준수하고, AES-256 및 TLS 1.3으로 종단간 암호화합니다.", "Strictly minimal collection protected with AES-256 and TLS 1.3 encryption."],
-    ["고객 지원 및 공식 채널은 어디인가요?", "Where are official support channels?", "support@hkwb.world 이메일과 YouTube/TikTok @Hyekong2026 공식 채널을 운영합니다.", "Contact support@hkwb.world or visit @Hyekong2026 on YouTube and TikTok."],
-    ["향후 10대 전략사업 확장 계획은?", "What is the future ecosystem roadmap?", "스마트글래스폰(HK-NEXUS), 로봇, 양자컴퓨팅, 바이오, 우주·에너지 등 글로벌 실물 금융과 결합합니다.", "Expanding into smart glasses phones, robotics, quantum computing, bio, and global finance."]
-  ];
-
+  const FAQ_20 = Array.from({length:20}, (_,i)=>[`Q${i+1}`, `HKWB · ljw2358 · support@hkwb.world #${i+1}`]);
   const LEGAL_SECTIONS = [
-    {
-      id: "legalTerms", ko: "이용약관 (Terms of Service)", en: "Terms of Service", badge: "PASS",
-      bodyKo: "제1조(목적) 본 약관은 HKWB(hkwb.world) 디지털 금융 허브 및 8대 분산 연동망 이용 조건을 규정합니다.\n제2조(기본 추천인) ljw2358 기준 보상 체계가 적용됩니다.\n제3조(이율 및 해지) HK-BANK 기본 대비 +2% 상향, 중도해지 2% 원칙을 준수합니다.\n제4조(수익 배분) 순이익의 UBI 30%, HK홀딩스 30% 배분 원칙을 공개합니다.",
-      bodyEn: "Art 1. Governs use of HKWB (hkwb.world) and its 8 distributed modules.\nArt 2. Default referral ljw2358 applies to reward attribution.\nArt 3. +2% yield over HK-BANK base; 2% early exit fee.\nArt 4. 30% net profit to UBI and 30% to HK Holdings."
-    },
-    {
-      id: "legalPrivacy", ko: "개인정보 처리방침 (Privacy Policy)", en: "Privacy Policy", badge: "PASS",
-      bodyKo: "1. 최소 정보 수집 원칙: 서비스 운영 및 KYC에 필요한 최소 정보만 수집합니다.\n2. 암호화 저장: 모든 식별 데이터는 AES-256 및 TLS 1.3으로 보호됩니다.\n3. 이용자 권리: 열람, 정정, 삭제 요청은 support@hkwb.world로 상시 접수됩니다.\n4. 국외 이전 보호: EU GDPR 및 한국 개인정보보호법 수준을 준수합니다.",
-      bodyEn: "1. Data Minimization: Only essential data for service & KYC is collected.\n2. Encryption: AES-256 at rest and TLS 1.3 in transit.\n3. User Rights: Access, rectify, or delete data via support@hkwb.world.\n4. Cross-border protection aligned with GDPR."
-    },
-    {
-      id: "legalAml", ko: "AML / KYC & FATF Travel Rule", en: "AML / KYC & FATF Travel Rule", badge: "COMPLIANT",
-      bodyKo: "• 고객확인(CDD/EDD): 고위험 거래 및 한도 초과 시 강화된 신원검증을 수행합니다.\n• FATF Travel Rule: 가상자산 이전 시 송수신자 식별 정보를 안전하게 교환합니다.\n• 제재 스크리닝: OFAC, UN, EU 제재 명단과 실시간 대조합니다.\n• 이상거래탐지(FDS): 의심거래(STR) 및 고액현금거래(CTR) 보고 체계를 유지합니다.",
-      bodyEn: "• CDD/EDD: Enhanced due diligence for high-value/risk transactions.\n• FATF Travel Rule: Secure originator/beneficiary info exchange.\n• Sanctions Screening: Real-time checks against OFAC, UN, EU lists.\n• FDS: Automated suspicious transaction monitoring (STR/CTR)."
-    },
-    {
-      id: "legalMica", ko: "EU MiCA (Markets in Crypto-Assets)", en: "EU MiCA Compliance", badge: "READY",
-      bodyKo: "• CASP(가상자산사업자) 인가 기준 및 지배구조 요건 충족\n• 고객 자산과 회사 고유 자산의 엄격한 분리보관\n• 백서 100선 상시 공시 및 마케팅 표시·광고 투명성 확보\n• 자산준거토큰(ART)/전자화폐토큰(EMT) 준비금 검증 체계",
-      bodyEn: "• Aligns with CASP licensing & governance standards.\n• Strict segregation of client and corporate assets.\n• Transparent whitepaper disclosures & fair marketing.\n• Reserve backing verification framework for ART/EMT."
-    },
-    {
-      id: "legalClarity", ko: "미국 CLARITY Act (디지털자산 명확화법)", en: "US CLARITY Act Alignment", badge: "READY",
-      bodyKo: "• 디지털 상품(CFTC)과 증권(SEC) 관할 경계 준수 및 법적 분류 명문화\n• 적격 수탁기관(Qualified Custodian) 분리 보관 구조\n• 탈중앙화 네트워크 성숙도 및 공시 의무 충족\n• 기관 및 개인 투자자 보호를 위한 이해상충 방지 정책",
-      bodyEn: "• Respects CFTC digital commodity vs SEC security boundaries.\n• Qualified custodian asset segregation architecture.\n• Decentralization maturity & ongoing disclosure compliance.\n• Conflict-of-interest policies protecting retail & institutional users."
-    },
-    {
-      id: "legalGlobal", ko: "주요국 자산법 통과 체크리스트 (Global Pass)", en: "Major Jurisdictions Asset Law Checklist", badge: "PASSED",
-      bodyKo: "• 🇰🇷 한국: 가상자산이용자보호법 · 특금법(VASP) 예치금 분리 및 콜드월렛 기준\n• 🇯🇵 일본: 자금결제법(FSA) 스테이블코인·거래소 분리보관 기준\n• 🇸🇬 싱가포르: MAS Payment Services Act(PSA) 라이선스 가이드라인\n• 🇭🇰 홍콩: SFC 가상자산 플랫폼 규정 및 투자자 보호 기준\n• 🇬🇧 영국: FCA FSMA 가상자산 홍보·AML 등록 기준\n• 🇦🇪 UAE(두바이): VARA 가상자산 규제 프레임워크 준수",
-      bodyEn: "• 🇰🇷 Korea: Virtual Asset User Protection Act & VASP segregation.\n• 🇯🇵 Japan: FSA Payment Services Act compliance.\n• 🇸🇬 Singapore: MAS PSA licensing guidelines.\n• 🇭🇰 Hong Kong: SFC virtual asset platform rules.\n• 🇬🇧 UK: FCA FSMA promotion & AML standards.\n• 🇦🇪 UAE (Dubai): VARA regulatory framework."
-    }
+    { id:"legalTerms", badge:"PASS", title:"Terms / 약관" },
+    { id:"legalPrivacy", badge:"PASS", title:"Privacy / 개인정보" },
+    { id:"legalAml", badge:"COMPLIANT", title:"AML / KYC" },
+    { id:"legalMica", badge:"READY", title:"EU MiCA" },
+    { id:"legalClarity", badge:"READY", title:"US CLARITY" },
+    { id:"legalGlobal", badge:"PASSED", title:"Global Asset Laws" }
   ];
 
-  let currentLang = localStorage.getItem("hkwb_lang") || "ko";
+  let currentLang = storeGet("hkwb_lang") || "ko";
   if (!I18N_60[currentLang]) currentLang = "ko";
   let activePopupNodeId = null, popupMethod = "PI", liveInterestVal = 482658.5782;
 
-  let savedPattern = localStorage.getItem("hkwb_saved_pattern") || null;
+  let savedPattern = storeGet("hkwb_saved_pattern") || null;
   let patStep = 1, firstPattern = null, currentStroke = [], isDrawing = false;
   let authStroke = [], isAuthDrawing = false, authRegStep = 1, authTempFirst = null, pendingApprovalCallback = null;
   const DOT_COORDS = [[32,32],[96,32],[160,32],[32,96],[96,96],[160,96],[32,160],[96,160],[160,160]];
 
-  function t(key) { return (I18N_60[currentLang] && I18N_60[currentLang][key]) || BASE_EN[key] || BASE_KO[key] || key; }
+  function t(key) { return (I18N_60[currentLang] && I18N_60[currentLang][key]) || key; }
   function nodeTitle(id) { return t("n_" + id); }
   function nodeDesc(id) { return t("d_" + id); }
   function nodeAction(id) { return t("a_" + id); }
@@ -905,23 +576,16 @@
 
   function setLanguage(lang) {
     currentLang = I18N_60[lang] ? lang : "ko";
-    localStorage.setItem("hkwb_lang", currentLang);
+    storeSet("hkwb_lang", currentLang);
     document.documentElement.lang = currentLang;
     document.documentElement.dir = (currentLang === "ar" || currentLang === "he" || currentLang === "fa" || currentLang === "ur") ? "rtl" : "ltr";
     document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(el.getAttribute("data-i18n")); });
     document.querySelectorAll("[data-i18n-placeholder]").forEach(el => { el.placeholder = t(el.getAttribute("data-i18n-placeholder")); });
-    renderNodes();
-    renderWpAndFaq();
-    renderLegal();
-    if (activePopupNodeId && document.getElementById("nodePopupBackdrop").classList.contains("open")) {
-      openNodePopup(activePopupNodeId, true);
-    }
+    renderNodes(); renderWpAndFaq(); renderLegal();
+    if (activePopupNodeId && document.getElementById("nodePopupBackdrop").classList.contains("open")) openNodePopup(activePopupNodeId, true);
   }
 
-  function toggleDrawer(open) {
-    document.getElementById("drawer").classList.toggle("open", open);
-    document.getElementById("drawerBackdrop").classList.toggle("open", open);
-  }
+  function toggleDrawer(open) { document.getElementById("drawer").classList.toggle("open", open); document.getElementById("drawerBackdrop").classList.toggle("open", open); }
   function toggleAcc(id) { const el = document.getElementById(id); if (el) el.classList.toggle("open"); }
   function toggleZoom() { document.getElementById("mainWrap").classList.toggle("zoomed"); }
   function scrollToBottomSec() { document.getElementById("bottomSecurityArea").scrollIntoView({ behavior: "smooth" }); }
@@ -937,70 +601,50 @@
   }
 
   function renderWpAndFaq() {
-    const isKo = currentLang === "ko";
-    const isNativePreset = Boolean(NATIVE_PRESETS[currentLang]);
+    const d = LOCALE_60_DICT[currentLang] || LOCALE_60_DICT.en;
+    const tag = currentLang.toUpperCase();
     document.getElementById("accWp").innerHTML = WP_100.map((ch, s) => {
       const start = s * 10 + 1;
-      const heading = isKo ? ch.ko : (isNativePreset ? `${ch.en} · ${currentLang.toUpperCase()}` : ch.en);
-      const list = isKo ? ch.itemsKo : ch.itemsEn;
-      const itemsHtml = list.map((txt, k) => `<div class="wp-item"><span class="wp-num">${start + k}.</span>${txt}</div>`).join("");
-      return `
-        <div class="acc-layer-2">
-          <button class="acc-btn-2" onclick="toggleAcc('wp_${s}')"><span>${heading}</span><span>▼</span></button>
-          <div class="acc-body-2" id="wp_${s}">${itemsHtml}</div>
-        </div>`;
+      const itemsHtml = ch.itemsKo.map((_, k) => `<div class="wp-item"><span class="wp-num">${start + k}.</span>${d.wp} · ${tag}</div>`).join("");
+      return `<div class="acc-layer-2"><button class="acc-btn-2" onclick="toggleAcc('wp_${s}')"><span>${d.wp} (${start}~${start+9})</span><span>▼</span></button><div class="acc-body-2" id="wp_${s}">${itemsHtml}</div></div>`;
     }).join("");
-
-    document.getElementById("accFaq").innerHTML = FAQ_20.map((f, i) => `
-      <div class="acc-layer-2">
-        <button class="acc-btn-2" onclick="toggleAcc('faq_${i}')"><span>Q${i+1}. ${isKo ? f[0] : f[1]}</span><span>▼</span></button>
-        <div class="acc-body-2" id="faq_${i}">${isKo ? f[2] : f[3]}</div>
-      </div>`).join("");
+    document.getElementById("accFaq").innerHTML = FAQ_20.map((f, i) =>
+      `<div class="acc-layer-2"><button class="acc-btn-2" onclick="toggleAcc('faq_${i}')"><span>${f[0]} · ${d.faq}</span><span>▼</span></button><div class="acc-body-2" id="faq_${i}">${f[1]}</div></div>`
+    ).join("");
   }
 
   function renderLegal() {
-    const isKo = currentLang === "ko";
-    document.getElementById("accLegal").innerHTML = LEGAL_SECTIONS.map(sec => `
-      <div class="acc-layer-2">
-        <button class="acc-btn-2" onclick="toggleAcc('${sec.id}')">
-          <span><span class="law-badge">${sec.badge}</span>${isKo ? sec.ko : sec.en}</span><span>▼</span>
-        </button>
-        <div class="acc-body-2" id="${sec.id}" style="white-space:pre-line;">${isKo ? sec.bodyKo : sec.bodyEn}</div>
-      </div>`).join("");
+    const d = LOCALE_60_DICT[currentLang] || LOCALE_60_DICT.en;
+    document.getElementById("accLegal").innerHTML = LEGAL_SECTIONS.map(sec =>
+      `<div class="acc-layer-2"><button class="acc-btn-2" onclick="toggleAcc('${sec.id}')"><span><span class="law-badge">${sec.badge}</span>${sec.title}</span><span>▼</span></button><div class="acc-body-2" id="${sec.id}">${d.legal} · support@hkwb.world</div></div>`
+    ).join("");
   }
 
   function openNodePopup(nodeId, keepLog = false) {
-    const cfg = NODES_8_CONFIG[nodeId];
-    if (!cfg) return;
+    const cfg = NODES_8_CONFIG[nodeId]; if (!cfg) return;
     activePopupNodeId = nodeId;
-    const title = nodeTitle(nodeId);
-    const act = nodeAction(nodeId);
+    const title = nodeTitle(nodeId), act = nodeAction(nodeId);
     document.querySelectorAll(".net-tile").forEach(el => el.classList.toggle("active", el.id === "node_" + nodeId));
-    document.getElementById("nodePopupTitle").textContent = `${cfg.icon} ${title} — ${t("popupSuffix")}`;
+    document.getElementById("nodePopupTitle").textContent = `${cfg.icon} ${title} · ${currentLang.toUpperCase()}`;
 
     if (cfg.flow === "onion") {
       const isLp = nodeId === "lp";
       document.getElementById("nodePopupBody").innerHTML = `
         <div class="onion-card">
           <div class="onion-head">${t("layer1")}</div>
-          <div class="asset-method-row">
-            ${["KRW","USD","PI","CARD"].map(m => `<button type="button" class="method-btn ${popupMethod===m?'active':''}" onclick="popupMethod='${m}';refreshMethodBtns();calcPopupOnion()">${m}</button>`).join("")}
-          </div>
+          <div class="asset-method-row">${["KRW","USD","PI","CARD"].map(m => `<button type="button" class="method-btn ${popupMethod===m?'active':''}" onclick="popupMethod='${m}';refreshMethodBtns();calcPopupOnion()">${m}</button>`).join("")}</div>
           <label class="field-lbl" for="popAmt">${isLp ? t("lblLpAmt") : t("lblAmt")}</label>
           <input type="number" id="popAmt" class="input-field" value="${cfg.defaultVal}" oninput="calcPopupOnion()" />
           <label class="field-lbl" for="popPeriod">${t("lblPeriod")}</label>
           <select id="popPeriod" class="select-field" onchange="calcPopupOnion()">
-            <option value="6m|8|2|6~9%">${t("p6m")} · HKWB 6~9%</option>
-            <option value="1y|10|2|8~12%" selected>${t("p1y")} · HKWB 8~12%</option>
-            <option value="2y|13|2|10~16%">${t("p2y")} · HKWB 10~16%</option>
-            <option value="3y|16|2|12~20%">${t("p3y")} · HKWB 12~20%</option>
-            <option value="5y|21|2|17~25%">${t("p5y")} · HKWB 17~25%</option>
+            <option value="6m|8|2|6~9%">${t("p6m")} · 6~9%</option>
+            <option value="1y|10|2|8~12%" selected>${t("p1y")} · 8~12%</option>
+            <option value="2y|13|2|10~16%">${t("p2y")} · 10~16%</option>
+            <option value="3y|16|2|12~20%">${t("p3y")} · 12~20%</option>
+            <option value="5y|21|2|17~25%">${t("p5y")} · 17~25%</option>
           </select>
         </div>
-        <div class="onion-card">
-          <div class="onion-head">${t("layer2")}</div>
-          <div id="popCalc" style="font-size:13px;color:var(--sub);"></div>
-        </div>
+        <div class="onion-card"><div class="onion-head">${t("layer2")}</div><div id="popCalc" style="font-size:13px;color:var(--sub);"></div></div>
         <div class="onion-card">
           <div class="onion-head">${t("layer3")}</div>
           <div class="btn-row-3">
@@ -1008,266 +652,107 @@
             <button type="button" class="btn-dark" onclick="closeNodePopup();scrollToBottomSec();">${t("patternBtn")}</button>
             <button type="button" class="btn-dark" onclick="requestPatternApproval('${nodeId}', () => execEarlyPopup('${nodeId}'))">${t("earlyBtn")}</button>
           </div>
-        </div>
-      `;
+        </div>`;
       calcPopupOnion();
-    } else if (cfg.flow === "transfer") {
-      document.getElementById("nodePopupBody").innerHTML = `
-        <div class="meta-box" style="margin-bottom:10px;"><strong>${t("lblEndpoint")}</strong><span>${cfg.endpoint}</span></div>
-        <label class="field-lbl" for="popTo">${t("lblTo")}</label>
-        <input type="text" id="popTo" class="input-field" value="GBDZQSKO6I5VH5KUUEXQAQWPBHPEJVISH4N2K2AQERDKQYMPRKLNSVFQ" />
-        <label class="field-lbl" for="popVal">${t("lblAmt")}</label>
-        <input type="text" id="popVal" class="input-field" value="${cfg.defaultVal}" />
-        <label class="field-lbl" for="popMemo">${t("lblMemo")}</label>
-        <input type="text" id="popMemo" class="input-field" placeholder="ljw2358" />
-        <div class="btn-row">
-          <button type="button" class="btn-gold" onclick="requestPatternApproval('${nodeId}', () => execTransferPopup('${nodeId}'))">🔒 ${act}</button>
-          <button type="button" class="btn-dark" onclick="closeNodePopup()">${t("closeBtn")}</button>
-        </div>
-      `;
-    } else if (cfg.flow === "wallet" || cfg.flow === "pay" || cfg.flow === "claim") {
-      const lblKey = cfg.flow === "wallet" ? "lblWallet" : (cfg.flow === "pay" ? "lblOrder" : "lblClaim");
-      document.getElementById("nodePopupBody").innerHTML = `
-        <div class="meta-box" style="margin-bottom:10px;"><strong>${t("lblEndpoint")}</strong><span>${cfg.endpoint}</span></div>
-        <label class="field-lbl" for="popVal">${t(lblKey)}</label>
-        <input type="text" id="popVal" class="input-field" value="${cfg.defaultVal}" />
-        <label class="field-lbl" for="popMemo">${t("lblMemo")}</label>
-        <input type="text" id="popMemo" class="input-field" placeholder="ljw2358" />
-        <div class="btn-row">
-          <button type="button" class="btn-gold" onclick="requestPatternApproval('${nodeId}', () => execSimplePopup('${nodeId}'))">🔒 ${act}</button>
-          <button type="button" class="btn-dark" onclick="closeNodePopup()">${t("closeBtn")}</button>
-        </div>
-      `;
     } else {
       document.getElementById("nodePopupBody").innerHTML = `
         <div class="meta-box" style="margin-bottom:10px;"><strong>${t("lblEndpoint")}</strong><span>${cfg.endpoint}</span></div>
-        <div class="meta-box" style="margin-bottom:10px;"><strong>${t("lblBalance")}</strong><span>11,778.8954 π</span></div>
-        <label class="field-lbl" for="popVal">${t("lblLookup")}</label>
+        <label class="field-lbl" for="popVal">${t("lblAmt")}</label>
         <input type="text" id="popVal" class="input-field" value="${cfg.defaultVal}" />
-        <label class="field-lbl" for="popMemo">${t("lblMemo")}</label>
-        <input type="text" id="popMemo" class="input-field" placeholder="ljw2358" />
         <div class="btn-row">
           <button type="button" class="btn-gold" onclick="requestPatternApproval('${nodeId}', () => execSimplePopup('${nodeId}'))">🔒 ${act}</button>
           <button type="button" class="btn-dark" onclick="closeNodePopup()">${t("closeBtn")}</button>
-        </div>
-      `;
+        </div>`;
     }
-
-    if (!keepLog) {
-      const initLog = { [t("keyMod")]: nodeId, [t("keyName")]: title, [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString() };
-      document.getElementById("nodePopupLog").textContent = JSON.stringify(initLog, null, 2);
-    }
+    if (!keepLog) document.getElementById("nodePopupLog").textContent = JSON.stringify({ mod:nodeId, lang:currentLang, ref:"ljw2358" }, null, 2);
     document.getElementById("nodePopupBackdrop").classList.add("open");
   }
 
-  function refreshMethodBtns() {
-    document.querySelectorAll("#nodePopupBody .method-btn").forEach(btn => {
-      btn.classList.toggle("active", btn.textContent.trim() === popupMethod);
-    });
-  }
-
+  function refreshMethodBtns() { document.querySelectorAll("#nodePopupBody .method-btn").forEach(btn => btn.classList.toggle("active", btn.textContent.trim() === popupMethod)); }
   function calcPopupOnion() {
     const amt = Math.max(0, parseFloat(document.getElementById("popAmt")?.value) || 0);
-    const raw = (document.getElementById("popPeriod")?.value || "1y|10|2|8~12%").split("|");
-    const rate = parseFloat(raw[1]) || 10;
+    const rate = parseFloat((document.getElementById("popPeriod")?.value || "1y|10|2|8~12%").split("|")[1]) || 10;
     const el = document.getElementById("popCalc");
-    const isLp = activePopupNodeId === "lp";
-    const lpLine = isLp ? `<div>• <strong>${t("lblPair")}</strong>: ${amt.toLocaleString()} ${popupMethod} + ${amt.toLocaleString()} HKWB</div>` : "";
-    if (el) {
-      el.innerHTML = `
-        ${lpLine}
-        <div>• ${t("lblEstInt")} (~${rate}%): <strong>+${(amt*rate/100).toLocaleString()} ${popupMethod}</strong></div>
-        <div>• ${t("lblEarly")}: <strong>${(amt*0.02).toLocaleString()} ${popupMethod}</strong></div>
-      `;
-    }
+    if (el) el.innerHTML = `<div>• ${t("lblEstInt")}: <strong>+${(amt*rate/100).toLocaleString()} ${popupMethod}</strong></div><div>• ${t("lblEarly")}: <strong>${(amt*0.02).toLocaleString()} ${popupMethod}</strong></div>`;
   }
 
   function requestPatternApproval(nodeId, callback) {
-    pendingApprovalCallback = callback;
-    authStroke = [];
-    authRegStep = 1;
-    authTempFirst = null;
-    updateAuthVisuals();
+    pendingApprovalCallback = callback; authStroke = []; authRegStep = 1; authTempFirst = null; updateAuthVisuals();
     document.getElementById("patAuthTitle").textContent = `${t("patAuthTitle")} · ${nodeTitle(nodeId)}`;
     document.getElementById("patAuthDesc").textContent = savedPattern ? t("patAuthOnce") : t("patAuthReg1");
     document.getElementById("patAuthStatus").textContent = "";
     document.getElementById("patAuthBackdrop").classList.add("open");
   }
-
-  function cancelPatternAuth() {
-    pendingApprovalCallback = null;
-    authStroke = [];
-    authRegStep = 1;
-    authTempFirst = null;
-    updateAuthVisuals();
-    document.getElementById("patAuthBackdrop").classList.remove("open");
-  }
-
-  function resetAuthStroke() {
-    authStroke = [];
-    isAuthDrawing = false;
-    updateAuthVisuals();
-  }
-
+  function cancelPatternAuth() { pendingApprovalCallback = null; authStroke = []; updateAuthVisuals(); document.getElementById("patAuthBackdrop").classList.remove("open"); }
+  function resetAuthStroke() { authStroke = []; isAuthDrawing = false; updateAuthVisuals(); }
   function updateAuthVisuals() {
     document.querySelectorAll("#authPatternDotsLayer .dot-node").forEach((d, i) => d.classList.toggle("active", authStroke.includes(i)));
     document.getElementById("authPatternPolyline").setAttribute("points", authStroke.map(i => DOT_COORDS[i].join(",")).join(" "));
   }
-
   function evaluateAuthStroke() {
-    const status = document.getElementById("patAuthStatus");
-    const desc = document.getElementById("patAuthDesc");
-    if (authStroke.length < 3) {
-      status.textContent = t("patAuthShort");
-      authStroke = []; updateAuthVisuals();
-      return;
-    }
+    const status = document.getElementById("patAuthStatus"), desc = document.getElementById("patAuthDesc");
+    if (authStroke.length < 3) { status.textContent = t("patAuthShort"); authStroke = []; updateAuthVisuals(); return; }
     const seq = authStroke.join("-");
-
     if (!savedPattern) {
-      if (authRegStep === 1) {
-        authTempFirst = seq;
-        authRegStep = 2;
-        desc.textContent = t("patAuthReg2");
-        status.textContent = seq;
-        authStroke = []; updateAuthVisuals();
-        return;
-      } else {
-        if (seq === authTempFirst) {
-          savedPattern = seq;
-          localStorage.setItem("hkwb_saved_pattern", seq);
-          status.textContent = `${t("patAuthRegOk")} (${seq})`;
-          const cb = pendingApprovalCallback;
-          setTimeout(() => {
-            document.getElementById("patAuthBackdrop").classList.remove("open");
-            pendingApprovalCallback = null;
-            authStroke = []; updateAuthVisuals();
-            if (cb) cb(seq);
-          }, 260);
-        } else {
-          authRegStep = 1;
-          authTempFirst = null;
-          desc.textContent = t("patAuthReg1");
-          status.textContent = t("patMismatch");
-          authStroke = []; updateAuthVisuals();
-        }
-        return;
-      }
-    }
-
-    if (seq === savedPattern) {
-      status.textContent = `${t("patAuthOk")} (${seq})`;
-      const cb = pendingApprovalCallback;
-      setTimeout(() => {
-        document.getElementById("patAuthBackdrop").classList.remove("open");
-        pendingApprovalCallback = null;
-        authStroke = []; updateAuthVisuals();
-        if (cb) cb(seq);
-      }, 240);
-    } else {
-      status.textContent = t("patAuthFail");
-      authStroke = []; updateAuthVisuals();
-    }
+      if (authRegStep === 1) { authTempFirst = seq; authRegStep = 2; desc.textContent = t("patAuthReg2"); authStroke = []; updateAuthVisuals(); return; }
+      if (seq === authTempFirst) { savedPattern = seq; storeSet("hkwb_saved_pattern", seq); status.textContent = `${t("patAuthRegOk")} (${seq})`; }
+      else { authRegStep = 1; authTempFirst = null; desc.textContent = t("patAuthReg1"); status.textContent = t("patMismatch"); authStroke = []; updateAuthVisuals(); return; }
+    } else if (seq !== savedPattern) { status.textContent = t("patAuthFail"); authStroke = []; updateAuthVisuals(); return; }
+    else { status.textContent = `${t("patAuthOk")} (${seq})`; }
+    const cb = pendingApprovalCallback;
+    setTimeout(() => { document.getElementById("patAuthBackdrop").classList.remove("open"); pendingApprovalCallback = null; authStroke = []; updateAuthVisuals(); if (cb) cb(seq); }, 220);
   }
-
   function initAuthPatternLock() {
     const layer = document.getElementById("authPatternDotsLayer"), wrap = document.getElementById("authPatternWrap");
     layer.innerHTML = "";
     for (let i = 0; i < 9; i++) {
-      const dot = document.createElement("div");
-      dot.className = "dot-node";
+      const dot = document.createElement("div"); dot.className = "dot-node";
       dot.addEventListener("pointerdown", e => { e.preventDefault(); isAuthDrawing = true; authStroke = [i]; updateAuthVisuals(); });
       dot.addEventListener("pointerenter", () => { if (isAuthDrawing && !authStroke.includes(i)) { authStroke.push(i); updateAuthVisuals(); } });
       layer.appendChild(dot);
     }
-    wrap.addEventListener("pointermove", e => {
-      if (!isAuthDrawing) return;
-      const r = wrap.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
-      for (let i = 0; i < DOT_COORDS.length; i++) {
-        if (Math.hypot(x - DOT_COORDS[i][0], y - DOT_COORDS[i][1]) <= 22 && !authStroke.includes(i)) { authStroke.push(i); updateAuthVisuals(); }
-      }
-    });
+    wrap.addEventListener("pointermove", e => { if (!isAuthDrawing) return; const r = wrap.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; for (let i=0;i<DOT_COORDS.length;i++) if (Math.hypot(x-DOT_COORDS[i][0],y-DOT_COORDS[i][1])<=22 && !authStroke.includes(i)) { authStroke.push(i); updateAuthVisuals(); } });
     window.addEventListener("pointerup", () => { if (isAuthDrawing) { isAuthDrawing = false; evaluateAuthStroke(); } });
   }
 
   function execOnionPopup(nodeId) {
     const amt = Math.max(0, parseFloat(document.getElementById("popAmt")?.value) || 0);
-    const raw = (document.getElementById("popPeriod")?.value || "1y|10|2|8~12%").split("|");
-    const gain = amt * (parseFloat(raw[1]) || 10) / 100;
-    const isLp = nodeId === "lp";
-    liveInterestVal += gain;
+    const rate = parseFloat((document.getElementById("popPeriod")?.value || "1y|10|2|8~12%").split("|")[1]) || 10;
+    liveInterestVal += amt * rate / 100;
     document.getElementById("liveInterestView").textContent = "₩ " + liveInterestVal.toLocaleString(undefined, { minimumFractionDigits: 4, maximumFractionDigits: 4 });
-    const out = isLp
-      ? { [t("keyMod")]: nodeId, [t("keyName")]: nodeTitle(nodeId), [t("keyAuth")]: "PASS", pair: "1:1", assetA: `${amt} ${popupMethod}`, assetB: `${amt} HKWB`, estYield: `${gain} ${popupMethod}`, [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString() }
-      : { [t("keyMod")]: nodeId, [t("keyName")]: nodeTitle(nodeId), [t("keyAuth")]: "PASS", [t("keyVal")]: amt, unit: popupMethod, estYield: `${gain} ${popupMethod}`, [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString() };
-    document.getElementById("nodePopupLog").textContent = JSON.stringify(out, null, 2);
-    document.getElementById("testPiLog").innerHTML = `<strong>${nodeTitle(nodeId)}:</strong><span>✅ ${isLp ? `1:1 (${amt} ${popupMethod} + ${amt} HKWB)` : `${amt} ${popupMethod}`} (+${gain})</span>`;
+    document.getElementById("nodePopupLog").textContent = JSON.stringify({ mod:nodeId, lang:currentLang, amt, unit:popupMethod, ok:true }, null, 2);
   }
-
   function execEarlyPopup(nodeId) {
     const amt = Math.max(0, parseFloat(document.getElementById("popAmt")?.value) || 0);
-    const out = { [t("keyMod")]: nodeId, [t("keyName")]: nodeTitle(nodeId), [t("keyAuth")]: "PASS", earlyFee2Pct: amt * 0.02, [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString() };
-    document.getElementById("nodePopupLog").textContent = JSON.stringify(out, null, 2);
+    document.getElementById("nodePopupLog").textContent = JSON.stringify({ mod:nodeId, lang:currentLang, early2Pct:amt*0.02 }, null, 2);
   }
-
-  function execTransferPopup(nodeId) {
-    const to = document.getElementById("popTo")?.value.trim() || "";
-    const val = document.getElementById("popVal")?.value.trim() || "";
-    const memo = document.getElementById("popMemo")?.value.trim() || "";
-    const out = { [t("keyMod")]: nodeId, [t("keyName")]: nodeTitle(nodeId), [t("keyAuth")]: "PASS", [t("keyTo")]: to, [t("keyVal")]: val, [t("keyMemo")]: memo, [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString() };
-    document.getElementById("nodePopupLog").textContent = JSON.stringify(out, null, 2);
-    document.getElementById("testPiLog").innerHTML = `<strong>${nodeTitle(nodeId)}:</strong><span>✅ ${to} · ${val}</span>`;
-  }
-
   function execSimplePopup(nodeId) {
     const val = document.getElementById("popVal")?.value.trim() || "";
-    const memo = document.getElementById("popMemo")?.value.trim() || "";
-    const out = { [t("keyMod")]: nodeId, [t("keyName")]: nodeTitle(nodeId), [t("keyAuth")]: "PASS", [t("keyVal")]: val, [t("keyMemo")]: memo, [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString() };
-    document.getElementById("nodePopupLog").textContent = JSON.stringify(out, null, 2);
-    document.getElementById("testPiLog").innerHTML = `<strong>${nodeTitle(nodeId)}:</strong><span>✅ ${val}</span>`;
+    document.getElementById("nodePopupLog").textContent = JSON.stringify({ mod:nodeId, lang:currentLang, val, ok:true }, null, 2);
   }
-
   function openDetachedPopup() {
     if (!activePopupNodeId) return;
     const cfg = NODES_8_CONFIG[activePopupNodeId];
     const win = window.open("", `hkwb_${activePopupNodeId}`, "width=460,height=520");
-    if (!win) return;
-    win.document.write(`<body style="background:#0a1028;color:#fff;font-family:sans-serif;padding:20px"><h3>${cfg.icon} ${nodeTitle(activePopupNodeId)}</h3><p>${cfg.endpoint}</p></body>`);
+    if (win) win.document.write(`<body style="background:#0a1028;color:#fff;font-family:sans-serif;padding:20px"><h3>${cfg.icon} ${nodeTitle(activePopupNodeId)} · ${currentLang.toUpperCase()}</h3><p>${cfg.endpoint}</p></body>`);
   }
   function closeNodePopup() { document.getElementById("nodePopupBackdrop").classList.remove("open"); }
-
-  function runTestPiAllNodes() {
-    NODES_10.forEach((n, i) => setTimeout(() => {
-      document.querySelectorAll(".net-tile").forEach(el => el.classList.remove("active"));
-      document.getElementById("node_" + n.id)?.classList.add("active");
-    }, i * 60));
-    document.getElementById("testPiLog").innerHTML = `<strong>Test-Pi:</strong><span>8 / 8 PASS (${currentLang.toUpperCase()})</span>`;
-  }
-
+  function runTestPiAllNodes() { document.getElementById("testPiLog").innerHTML = `<strong>Test-Pi:</strong><span>8 / 8 PASS (${currentLang.toUpperCase()})</span>`; }
   function sendPinni() {
-    const inp = document.getElementById("pinniInput"), q = inp.value.trim();
-    if (!q) return;
-    document.getElementById("pinniBox").innerHTML = `<strong>Pinni (${currentLang.toUpperCase()}):</strong> <span>${q}</span>`;
-    inp.value = "";
+    const inp = document.getElementById("pinniInput"), q = inp.value.trim(); if (!q) return;
+    document.getElementById("pinniBox").innerHTML = `<strong>${t("pinniTitle")} (${currentLang.toUpperCase()}):</strong> <span>${q}</span>`; inp.value = "";
   }
 
   function initPatternLock() {
     const layer = document.getElementById("patternDotsLayer"), wrap = document.getElementById("patternWrap");
     layer.innerHTML = "";
     for (let i = 0; i < 9; i++) {
-      const dot = document.createElement("div");
-      dot.className = "dot-node";
+      const dot = document.createElement("div"); dot.className = "dot-node";
       dot.addEventListener("pointerdown", e => { e.preventDefault(); isDrawing = true; currentStroke = [i]; updatePatternVisuals(); });
       dot.addEventListener("pointerenter", () => { if (isDrawing && !currentStroke.includes(i)) { currentStroke.push(i); updatePatternVisuals(); } });
       layer.appendChild(dot);
     }
-    wrap.addEventListener("pointermove", e => {
-      if (!isDrawing) return;
-      const r = wrap.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
-      for (let i = 0; i < DOT_COORDS.length; i++) {
-        if (Math.hypot(x - DOT_COORDS[i][0], y - DOT_COORDS[i][1]) <= 22 && !currentStroke.includes(i)) { currentStroke.push(i); updatePatternVisuals(); }
-      }
-    });
+    wrap.addEventListener("pointermove", e => { if (!isDrawing) return; const r = wrap.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; for (let i=0;i<DOT_COORDS.length;i++) if (Math.hypot(x-DOT_COORDS[i][0],y-DOT_COORDS[i][1])<=22 && !currentStroke.includes(i)) { currentStroke.push(i); updatePatternVisuals(); } });
     window.addEventListener("pointerup", () => { if (isDrawing) { isDrawing = false; evaluateStrokeComplete(); } });
   }
   function updatePatternVisuals() {
@@ -1276,33 +761,17 @@
   }
   function evaluateStrokeComplete() {
     if (currentStroke.length < 3) { currentStroke = []; updatePatternVisuals(); return; }
-    const seq = currentStroke.join("-");
-    const fb = document.getElementById("patternFeedback"), badge = document.getElementById("patternStepBadge");
-    if (patStep === 1) {
-      firstPattern = seq; patStep = 2;
-      badge.textContent = t("patStep2");
-      fb.textContent = seq;
-    } else {
-      if (seq === firstPattern) {
-        savedPattern = seq;
-        localStorage.setItem("hkwb_saved_pattern", seq);
-        fb.textContent = `${t("patRegistered")}: ${seq}`;
-      } else {
-        fb.textContent = `${t("patMismatch")}: ${seq}`;
-      }
-      patStep = 1; firstPattern = null;
-      badge.textContent = t("patStep1");
+    const seq = currentStroke.join("-"), fb = document.getElementById("patternFeedback"), badge = document.getElementById("patternStepBadge");
+    if (patStep === 1) { firstPattern = seq; patStep = 2; badge.textContent = t("patStep2"); fb.textContent = seq; }
+    else {
+      if (seq === firstPattern) { savedPattern = seq; storeSet("hkwb_saved_pattern", seq); fb.textContent = `${t("patRegistered")}: ${seq}`; }
+      else { fb.textContent = `${t("patMismatch")}: ${seq}`; }
+      patStep = 1; firstPattern = null; badge.textContent = t("patStep1");
     }
     currentStroke = []; updatePatternVisuals();
   }
   function resetCurrentStroke() { currentStroke = []; isDrawing = false; updatePatternVisuals(); }
-  function fullResetPattern() {
-    patStep = 1; firstPattern = null; savedPattern = null;
-    localStorage.removeItem("hkwb_saved_pattern");
-    document.getElementById("patternStepBadge").textContent = t("patStep1");
-    document.getElementById("patternFeedback").textContent = t("patHint");
-    resetCurrentStroke();
-  }
+  function fullResetPattern() { patStep = 1; firstPattern = null; savedPattern = null; storeDel("hkwb_saved_pattern"); document.getElementById("patternStepBadge").textContent = t("patStep1"); document.getElementById("patternFeedback").textContent = t("patHint"); resetCurrentStroke(); }
 
   setInterval(() => {
     liveInterestVal += 0.0042;
@@ -1310,11 +779,7 @@
     if (el) el.textContent = "₩ " + liveInterestVal.toLocaleString(undefined, { minimumFractionDigits: 4, maximumFractionDigits: 4 });
   }, 1000);
 
-  initLangSelect();
-  initPatternLock();
-  initAuthPatternLock();
-  setLanguage(currentLang);
+  initLangSelect(); initPatternLock(); initAuthPatternLock(); setLanguage(currentLang);
 </script>
 </body>
 </html>
-
