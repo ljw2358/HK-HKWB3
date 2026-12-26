@@ -159,16 +159,13 @@
 
   .eco-bar {
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 950;
-    display: flex; align-items: center; justify-content: center;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 14px;
     padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
     background: rgba(6, 10, 24, 0.98); backdrop-filter: blur(12px);
-    border-top: 1px solid var(--line-gold);
+    border-top: 1px solid var(--line-gold); color: var(--sub); font-size: 12px; text-align: center;
   }
-  .eco-bar-btn {
-    min-width: 240px; padding: 11px 22px; border-radius: 999px;
-    border: 1.5px solid var(--gold); background: linear-gradient(135deg, var(--gold), var(--gold-deep));
-    color: #090d1a; font-size: 13px; font-weight: 900; cursor: pointer;
-  }
+  .eco-bar a { color: var(--cyan); text-decoration: none; font-weight: 700; }
+  .eco-bar a:hover { text-decoration: underline; }
 
   .node-popup-backdrop {
     position: fixed; inset: 0; z-index: 120; background: rgba(2, 6, 18, 0.78); backdrop-filter: blur(5px);
@@ -431,11 +428,13 @@
   </div>
 </div>
 
-<nav class="eco-bar" aria-label="하단 고정 바">
-  <button type="button" class="eco-bar-btn" id="allNightReserveBtn" onclick="openReservePopup()">
-    🌙 올나이트 리저브
-  </button>
-</nav>
+<footer class="eco-bar" aria-label="하단 푸터">
+  <span>© 2026 HKWB. All rights reserved.</span>
+  <span>·</span>
+  <a href="https://hkwb.world" target="_blank" rel="noopener noreferrer">hkwb.world</a>
+  <span>·</span>
+  <a href="mailto:support@hkwb.world">support@hkwb.world</a>
+</footer>
 
 <script>
   const LANGS_60 = [
@@ -988,19 +987,6 @@
     const memo = document.getElementById("popMemo")?.value.trim() || "";
     const backend = await submitBackendApproval(nodeId, patternSeq, { val, memo });
     document.getElementById("nodePopupLog").textContent = JSON.stringify({ [t("keyMod")]: nodeId, [t("keyAuth")]: "PASS", [t("keyBackend")]: backend, [t("keyVal")]: val }, null, 2);
-  }
-
-  function openReservePopup() {
-    activePopupNodeId = "wallet";
-    document.getElementById("nodePopupTitle").textContent = "🌙 올나이트 리저브";
-    document.getElementById("nodePopupBody").innerHTML = `
-      <div class="meta-box" style="margin-bottom:10px;"><strong>예약 안내</strong><span>24시간 올나이트 리저브 대기열 등록 (추천인: ljw2358)</span></div>
-      <label class="field-lbl" for="resNote">예약 메모</label>
-      <input type="text" id="resNote" class="input-field" value="HKWB-RESERVE-24H" />
-      <button type="button" class="btn-gold" style="width:100%;" onclick="requestPatternApproval('wallet', async (seq) => { const b = await submitBackendApproval('wallet', seq, { reserve: document.getElementById('resNote').value }); document.getElementById('nodePopupLog').textContent = JSON.stringify({ reserve: 'CONFIRMED', backend: b }, null, 2); })">🔒 패턴 인증 후 예약 확정</button>
-    `;
-    document.getElementById("nodePopupLog").textContent = "{}";
-    document.getElementById("nodePopupBackdrop").classList.add("open");
   }
 
   function openDetachedPopup() {
