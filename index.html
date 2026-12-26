@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover" />
-<title>HKWB · HK 그룹 디지털 금융 허브</title>
+<title>HKWB · 디지털 금융 허브</title>
 <script src="https://sdk.minepi.com/pi-sdk.js"></script>
 <script>if (window.Pi && Pi.init) Pi.init({ version: "2.0", sandbox: true });</script>
 <style>
@@ -188,7 +188,7 @@
 
 <div class="backdrop" id="drawerBackdrop" onclick="toggleDrawer(false)"></div>
 
-<aside class="drawer" id="drawer" aria-label="Menu">
+<aside class="drawer" id="drawer" aria-label="메뉴">
   <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:12px; margin-bottom:12px; border-bottom:1px solid var(--line-soft);">
     <div>
       <div style="font-size:16px; font-weight:900; color:var(--gold);" data-i18n="menuHeaderTitle">HKWB 양파 아코디언 메뉴</div>
@@ -248,7 +248,7 @@
   </div>
 
   <div class="acc-layer-1">
-    <button class="acc-btn-1" onclick="toggleAcc('accWp')"><span data-i18n="menuWpTitle">3. 백서 100선 (10개 챕터 · 100개 조항)</span><span>▼</span></button>
+    <button class="acc-btn-1" onclick="toggleAcc('accWp')"><span data-i18n="menuWpTitle">3. 백서 100선 (10개 챕터 · 100개 고유 조항)</span><span>▼</span></button>
     <div class="acc-body-1" id="accWp"></div>
   </div>
 
@@ -277,12 +277,12 @@
 <div class="wrap" id="mainWrap">
   <header class="topbar">
     <div class="topbar-left">
-      <button class="hamburger-btn" onclick="toggleDrawer(true)" aria-label="Menu">☰</button>
+      <button class="hamburger-btn" onclick="toggleDrawer(true)" aria-label="메뉴 열기">☰</button>
       <div class="brand-hk">HKWB</div>
     </div>
     <div class="lang-wrap">
       <span class="lang-badge" id="langCountBadge">60개국어</span>
-      <select class="lang-select" id="langSelect" aria-label="60 Languages" onchange="setLanguage(this.value)"></select>
+      <select class="lang-select" id="langSelect" aria-label="60개국어 선택" onchange="setLanguage(this.value)"></select>
     </div>
   </header>
 
@@ -292,8 +292,6 @@
       <strong>HKWB</strong>
       <div data-i18n="metaLine1">추천인 코드 (기본값): ljw2358 · 공식 도메인: hkwb.world (ljw2358.github.io/HKWB)</div>
       <div style="margin-top:8px; display:flex; flex-wrap:wrap; gap:8px;">
-        <a href="https://ljw2358.github.io/HK-BANK" target="_blank" rel="noopener noreferrer" class="btn-chip" data-i18n="linkBankBtn">🏦 HK-BANK 접속</a>
-        <a href="https://ljw2358.github.io/HK-NEXUS" target="_blank" rel="noopener noreferrer" class="btn-chip" data-i18n="linkNexusBtn">👓 HK-NEXUS 접속</a>
         <a href="https://hkwb.world" target="_blank" rel="noopener noreferrer" class="btn-chip">🌐 hkwb.world</a>
       </div>
     </div>
@@ -326,7 +324,7 @@
 
   <section class="card">
     <div class="sec-title">
-      <span data-i18n="netTitle">분산 연동망 (8대 모듈 · 최초 2회 등록 / 이후 1회 패턴 승인)</span>
+      <span data-i18n="netTitle">분산 연동망 (8대 모듈 · 패턴 인증 + 2차 승인 확인)</span>
       <div style="display:flex; gap:6px; flex-wrap:wrap;">
         <button class="btn-chip" onclick="runTestPiAllNodes()" data-i18n="testPiBtn">🧪 테스트 파이로 분산 연동망 테스트</button>
         <button class="btn-chip" onclick="scrollToBottomSec()" data-i18n="goBottomSecBtn">QR · 패턴 하단 이동</button>
@@ -336,14 +334,14 @@
     <div class="net-grid" id="netGrid"></div>
     <div class="meta-box" id="testPiLog" style="margin-top:12px;">
       <strong data-i18n="testPiStatusLbl">테스트 파이(Test-Pi) 연동망 상태:</strong>
-      <span id="testPiStatusSpan" data-i18n="testPiStatusMsg">대기 중 — 최초 등록은 2회 확인, 이후 모든 승인 실행은 패턴 1회 그리기로 즉시 완료됩니다.</span>
+      <span id="testPiStatusSpan" data-i18n="testPiStatusMsg">대기 중 — 패턴 인증 후 별도 승인 확인창을 거쳐 백엔드 승인이 완료됩니다.</span>
     </div>
   </section>
 
   <section class="card">
     <div class="sec-title"><span data-i18n="pinniTitle">🤖 ASI 컨설팅 · 삐니</span></div>
     <div class="meta-box" id="pinniBox" style="margin-bottom:10px;" data-i18n="pinniWelcome">
-      삐니: 예치·LP 스테이킹은 1·2·3겹 팝업(LP 1:1 매칭), 나머지 6개 모듈은 전용 기능으로 분리되어 있으며 승인 시 최초 2회 등록 후 1회 패턴 인증으로 간편하게 실행됩니다.
+      삐니: 송금·결제·예치·LP 1:1 스테이킹은 패턴 인증 후 별도 승인 확인창을 거쳐 백엔드 승인 로그로 처리됩니다.
     </div>
     <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
       <input type="text" id="pinniInput" class="input-field" style="margin-bottom:0; flex:1 1 220px;" placeholder="삐니에게 문의할 내용을 입력하세요" data-i18n-placeholder="pinniPlaceholder" />
@@ -364,7 +362,7 @@
           <span data-i18n="qrBoxTitle">📱 HKWB QR 코드</span><span>+</span>
         </button>
         <div class="sec-acc-body" id="secQrBody">
-          <div style="font-size:11px; color:var(--muted); margin-bottom:8px;">hkwb.world · Referral: ljw2358</div>
+          <div style="font-size:11px; color:var(--muted); margin-bottom:8px;">hkwb.world · 추천인: ljw2358</div>
           <svg id="qrSvgSource" width="136" height="136" viewBox="0 0 100 100" style="background:#fff; padding:8px; border-radius:10px; margin:0 auto; display:block;">
             <rect x="0" y="0" width="100" height="100" fill="#fff"/>
             <rect x="8" y="8" width="26" height="26" fill="#091026"/><rect x="13" y="13" width="16" height="16" fill="#fff"/><rect x="17" y="17" width="8" height="8" fill="#091026"/>
@@ -398,10 +396,11 @@
   </section>
 </div>
 
+<!-- 8대 모듈 전용 팝업 -->
 <div class="node-popup-backdrop" id="nodePopupBackdrop" onclick="if(event.target===this)closeNodePopup()">
   <div class="node-popup-win" role="dialog" aria-modal="true" aria-labelledby="nodePopupTitle">
     <div class="node-popup-head">
-      <div class="node-popup-title" id="nodePopupTitle">Module Popup</div>
+      <div class="node-popup-title" id="nodePopupTitle">모듈 팝업</div>
       <div style="display:flex; gap:6px;">
         <button type="button" class="btn-chip" onclick="openDetachedPopup()" data-i18n="newWinBtn">↗ 새 팝업창</button>
         <button type="button" class="btn-dark" style="padding:6px 10px;" onclick="closeNodePopup()">✕</button>
@@ -412,10 +411,11 @@
   </div>
 </div>
 
+<!-- 1단계: 패턴 인증 모달 -->
 <div class="node-popup-backdrop" id="patAuthBackdrop" style="z-index:160;" onclick="if(event.target===this)cancelPatternAuth()">
   <div class="node-popup-win" style="width:min(380px, 94vw); text-align:center;" role="dialog" aria-modal="true">
     <div class="node-popup-head">
-      <div class="node-popup-title" id="patAuthTitle" data-i18n="patAuthTitle">🔐 승인 패턴 인증</div>
+      <div class="node-popup-title" id="patAuthTitle" data-i18n="patAuthTitle">🔐 1단계 · 승인 패턴 인증</div>
       <button type="button" class="btn-dark" style="padding:6px 10px;" onclick="cancelPatternAuth()">✕</button>
     </div>
     <div id="patAuthDesc" style="font-size:12px; color:var(--cyan); margin-bottom:8px;"></div>
@@ -433,7 +433,24 @@
   </div>
 </div>
 
-<nav class="eco-bar" aria-label="Ecosystem">
+<!-- 2단계: 패턴 외 별도 승인 확인창 (백엔드 승인 연동) -->
+<div class="node-popup-backdrop" id="confirmBackdrop" style="z-index:180;" onclick="if(event.target===this)cancelSecondConfirm()">
+  <div class="node-popup-win" style="width:min(420px, 94vw);" role="dialog" aria-modal="true">
+    <div class="node-popup-head">
+      <div class="node-popup-title">✅ 2단계 · 최종 승인 확인</div>
+      <button type="button" class="btn-dark" style="padding:6px 10px;" onclick="cancelSecondConfirm()">✕</button>
+    </div>
+    <div class="meta-box" id="confirmSummaryBox" style="margin-bottom:12px; white-space:pre-line;"></div>
+    <label class="field-lbl" for="confirmMemoInput">승인 메모 / 백엔드 참조 코드</label>
+    <input type="text" id="confirmMemoInput" class="input-field" value="HKWB-BACKEND-APPROVE" />
+    <div class="btn-row">
+      <button type="button" class="btn-gold" onclick="executeSecondConfirm()">최종 승인 및 백엔드 전송</button>
+      <button type="button" class="btn-dark" onclick="cancelSecondConfirm()">취소</button>
+    </div>
+  </div>
+</div>
+
+<nav class="eco-bar" aria-label="생태계 바로가기">
   <a href="https://hkwb.world" target="_blank" rel="noopener noreferrer" class="eco-btn hkwb">HKWB</a>
   <a href="https://ljw2358.github.io/HK-BANK" target="_blank" rel="noopener noreferrer" class="eco-btn bank">HK-BANK</a>
   <a href="https://ljw2358.github.io/HK-NEXUS" target="_blank" rel="noopener noreferrer" class="eco-btn nexus">HK-NEXUS</a>
@@ -471,31 +488,31 @@
   const NODES_10 = Object.entries(NODES_8_CONFIG).map(([id, cfg]) => ({ id, ...cfg }));
 
   const BASE_KO = {
-    pageTitle: "HKWB · HK 그룹 디지털 금융 허브",
+    pageTitle: "HKWB · 디지털 금융 허브",
     heroTitle: "인류와 기술이 공존하는 차세대 디지털 금융",
     metaLine1: "추천인 코드 (기본값): ljw2358 · 공식 도메인: hkwb.world (ljw2358.github.io/HKWB)",
-    linkBankBtn: "🏦 HK-BANK 접속", linkNexusBtn: "👓 HK-NEXUS 접속",
     dashTitle: "개인 자산 대시보드", zoomBtn: "화면 확대",
     profitStrip: "순이익 배분: UBI 30% · HK홀딩스 30% · 배당 즉시 재투자 · 부실 재배치",
     totalAssetLbl: "통합 추정 자산", totalAssetSub: "단일 고정 전략 · 부실 항목 자동 재배치",
     piAssetLbl: "파이코인 연동 자산", piModeSub: "메인넷 원장 연동 잔고",
     liveIntLbl: "실시간 누적 이자", liveIntSub: "초단위 실시간 누적 · 배당 즉시 재투자",
-    netTitle: "분산 연동망 (8대 모듈 · 최초 2회 등록 / 이후 1회 패턴 승인)", testPiBtn: "🧪 테스트 파이로 분산 연동망 테스트", goBottomSecBtn: "QR · 패턴 하단 이동",
+    netTitle: "분산 연동망 (8대 모듈 · 패턴 인증 + 2차 승인 확인)", testPiBtn: "🧪 테스트 파이로 분산 연동망 테스트", goBottomSecBtn: "QR · 패턴 하단 이동",
     reliefStrip: "인도주의 연계 파트너: 국경없는의사회 · 세이브더칠드런 · 유엔난민기구",
-    testPiStatusLbl: "테스트 파이(Test-Pi) 연동망 상태:", testPiStatusMsg: "대기 중 — 최초 등록은 2회 확인, 이후 모든 승인 실행은 패턴 1회 그리기로 즉시 완료됩니다.",
+    testPiStatusLbl: "테스트 파이(Test-Pi) 연동망 상태:", testPiStatusMsg: "대기 중 — 패턴 인증 후 별도 승인 확인창을 거쳐 백엔드 승인이 완료됩니다.",
     pinniTitle: "🤖 ASI 컨설팅 · 삐니",
-    pinniWelcome: "삐니: 예치·LP 스테이킹은 1·2·3겹 팝업(LP 1:1 매칭), 나머지 6개 모듈은 전용 기능으로 분리되어 있으며 승인 시 최초 2회 등록 후 1회 패턴 인증으로 간편하게 실행됩니다.",
+    pinniWelcome: "삐니: 송금·결제·예치·LP 1:1 스테이킹은 패턴 인증 후 별도 승인 확인창을 거쳐 백엔드 승인 로그로 처리됩니다.",
     pinniPlaceholder: "삐니에게 문의할 내용을 입력하세요", sendBtn: "전송", pinniReplyPrefix: "삐니 응답",
     bottomSecTitle: "하단 보안 영역 · QR 코드 & 2단계 선 긋기 패턴 잠금",
     qrBoxTitle: "📱 HKWB QR 코드", patBoxTitle: "🔒 패턴 보안 잠금 (2단계 선 긋기)",
     patStep1: "1단계: 새 패턴을 선으로 이어 그리세요", patStep2: "2단계: 같은 패턴을 다시 그리세요",
     patHint: "점을 드래그 또는 클릭해 3개 이상 이어 주세요.",
     patRegistered: "패턴 등록 완료", patMismatch: "패턴 불일치 — 다시 시도하세요",
-    patAuthTitle: "🔐 승인 패턴 인증",
+    patAuthTitle: "🔐 1단계 · 승인 패턴 인증",
     patAuthReg1: "최초 설정 (1/2): 사용할 패턴을 선으로 이어 그리세요.",
     patAuthReg2: "최초 설정 (2/2): 동일한 패턴을 한 번 더 그려 확인하세요.",
-    patAuthOnce: "등록된 패턴을 한 번 그려 즉시 승인하세요.",
-    patAuthOk: "✅ 패턴 승인 완료", patAuthRegOk: "✅ 패턴 등록 및 승인 완료",
+    patAuthOnce: "등록된 패턴을 한 번 그려 1단계 인증을 완료하세요.",
+    patAuthOk: "✅ 1단계 패턴 인증 완료 → 2단계 승인 확인창 이동",
+    patAuthRegOk: "✅ 패턴 등록 및 1단계 인증 완료",
     patAuthFail: "❌ 등록된 패턴과 일치하지 않습니다.", patAuthShort: "최소 3개 이상의 점을 연결하세요.",
     resetLineBtn: "선 초기화", resetAllBtn: "전체 재설정", newWinBtn: "↗ 새 팝업창", cancelBtn: "취소", closeBtn: "닫기",
     menuHeaderTitle: "HKWB 양파 아코디언 메뉴", menuRatesTitle: "1. 기간별 예치 이율표 (HK-BANK 기본 · HKWB +2% · 중도 2%)",
@@ -508,7 +525,7 @@
     menuWpTitle: "3. 백서 100선 (10개 챕터 · 100개 고유 조항)",
     menuFaqTitle: "4. FAQ 20선",
     menuLegalTitle: "5. 약관 · 개인정보 · AML/KYC · MiCA · CLARITY · 주요국 자산법",
-    layer1: "1겹 · 수단·수량·기간", layer2: "2겹 · 만기·1:1 매칭·중도(2%) 계산", layer3: "3겹 · 패턴 인증 실행",
+    layer1: "1겹 · 수단·수량·기간", layer2: "2겹 · 만기·1:1 매칭·중도(2%) 계산", layer3: "3겹 · 패턴 + 2차 승인 실행",
     earlyBtn: "중도 해지 (2%)", patternBtn: "🔒 패턴 인증 이동",
     n_wallet: "지갑연결", d_wallet: "연동 · 상태", a_wallet: "지갑 연동",
     n_transfer: "송금", d_transfer: "수신자 · 전송", a_transfer: "송금 실행",
@@ -521,158 +538,42 @@
     lblTo: "수신자 (받는 사람 지갑 주소 또는 계정)", lblAmt: "수량", lblLpAmt: "기준 자산 수량 (1:1 HKWB 페어 자동 계산)",
     lblMemo: "메모", lblPeriod: "기간 선택", lblWallet: "지갑 주소", lblOrder: "주문/결제 코드", lblClaim: "수령 대상", lblLookup: "조회 대상 주소",
     lblEndpoint: "엔드포인트", lblBalance: "현재 연동 잔고", lblPair: "1:1 매칭 페어", lblEstInt: "만기 예상 이자", lblEarly: "중도 해지 (2%)",
-    keyMod: "모듈", keyName: "항목", keyVal: "입력값", keyTo: "수신자", keyMemo: "메모", keyRef: "추천인", keyTime: "시각", keyAuth: "패턴승인",
+    keyMod: "모듈", keyName: "항목", keyVal: "입력값", keyTo: "수신자", keyMemo: "메모", keyRef: "추천인", keyTime: "시각", keyAuth: "패턴승인", keyBackend: "백엔드승인",
     popupSuffix: "전용 팝업창"
   };
 
   const BASE_EN = {
-    pageTitle: "HKWB · HK Group Digital Finance Hub",
+    ...BASE_KO,
+    pageTitle: "HKWB · Digital Finance Hub",
     heroTitle: "Next-Generation Digital Finance Where Humanity & Tech Coexist",
-    metaLine1: "Default Referral: ljw2358 · Official Domain: hkwb.world (ljw2358.github.io/HKWB)",
-    linkBankBtn: "🏦 Open HK-BANK", linkNexusBtn: "👓 Open HK-NEXUS",
     dashTitle: "Personal Asset Dashboard", zoomBtn: "Zoom",
-    profitStrip: "Net Profit Allocation: UBI 30% · HK Holdings 30% · Auto-Reinvest · Rebalancing",
-    totalAssetLbl: "Total Estimated Assets", totalAssetSub: "Single Fixed Strategy · Auto-Rebalancing",
-    piAssetLbl: "Pi Network Linked Assets", piModeSub: "Mainnet Ledger Linked Balance",
-    liveIntLbl: "Real-Time Accrued Interest", liveIntSub: "Per-Second Accrual · Auto-Reinvest",
-    netTitle: "Distributed Network (8 Modules · 2x Initial / 1x Pattern Auth)", testPiBtn: "🧪 Test Distributed Network (Test-Pi)", goBottomSecBtn: "Go to QR & Pattern",
-    reliefStrip: "Humanitarian Partners: MSF · Save the Children · UNHCR",
-    testPiStatusLbl: "Test-Pi Network Status:", testPiStatusMsg: "Ready — First setup requires 2 strokes; subsequent approvals take 1 stroke.",
-    pinniTitle: "🤖 ASI Consulting · Pinni",
-    pinniWelcome: "Pinni: Deposit & LP Staking use 3-layer onion popups (LP 1:1 matching). All approvals use 2-step initial registration, then 1-step verification.",
-    pinniPlaceholder: "Ask Pinni anything...", sendBtn: "Send", pinniReplyPrefix: "Pinni",
-    bottomSecTitle: "Security Zone · QR Code & 2-Step Pattern Lock",
-    qrBoxTitle: "📱 HKWB QR Code", patBoxTitle: "🔒 Pattern Security Lock (2-Step)",
-    patStep1: "Step 1: Draw a new pattern connecting 3+ dots", patStep2: "Step 2: Redraw the same pattern to confirm",
-    patHint: "Drag or click to connect at least 3 dots.",
-    patRegistered: "Pattern Registered", patMismatch: "Pattern mismatch — try again",
-    patAuthTitle: "🔐 Approval Pattern Auth",
-    patAuthReg1: "Initial Setup (1/2): Draw a new pattern to register.",
-    patAuthReg2: "Initial Setup (2/2): Redraw the exact same pattern to confirm.",
-    patAuthOnce: "Draw your registered pattern once to approve immediately.",
-    patAuthOk: "✅ Pattern Approved", patAuthRegOk: "✅ Pattern Registered & Approved",
-    patAuthFail: "❌ Does not match your registered pattern.", patAuthShort: "Connect at least 3 dots.",
-    resetLineBtn: "Clear Line", resetAllBtn: "Reset All", newWinBtn: "↗ Pop-out", cancelBtn: "Cancel", closeBtn: "Close",
-    menuHeaderTitle: "HKWB Onion Accordion Menu", menuRatesTitle: "1. Deposit Interest Table (HK-BANK · HKWB +2% · Early 2%)",
-    menuSecurityTitle: "2. QR Code & Pattern Lock (Onion Accordion)",
-    menuSupportTitle: "6. ASI Pinni Support · YouTube · TikTok · Email",
-    subRateTableBtn: "Term Interest Comparison (HK-BANK Base vs HKWB +2%)",
-    rateDesc: "HKWB offers +2% higher than HK-BANK base rate; 2% early withdrawal fee.",
-    thPeriod: "Term", thBank: "HK-BANK", thHkwb: "HKWB +2%", thEarly: "Early",
-    p6m: "6M", p1y: "1Y", p2y: "2Y", p3y: "3Y", p5y: "5Y",
-    menuWpTitle: "3. Whitepaper (100 Unique Clauses · 10 Chapters)",
-    menuFaqTitle: "4. FAQ (20 Questions)",
-    menuLegalTitle: "5. Terms · Privacy · AML/KYC · MiCA · CLARITY · Global Asset Laws",
-    layer1: "Layer 1 · Method · Amount · Term", layer2: "Layer 2 · Maturity · 1:1 Match · Early(2%)", layer3: "Layer 3 · Execute with Pattern Auth",
-    earlyBtn: "Early Exit (2%)", patternBtn: "🔒 Go to Pattern Lock",
-    n_wallet: "Wallet Link", d_wallet: "Link · Status", a_wallet: "Link Wallet",
-    n_transfer: "Transfer", d_transfer: "Recipient · Send", a_transfer: "Execute Transfer",
-    n_pay: "Payment", d_pay: "Method · Approve", a_pay: "Approve Payment",
-    n_deposit: "Deposit", d_deposit: "3-Layer Rates", a_deposit: "Execute Deposit",
-    n_reward: "Rewards", d_reward: "Activity · Claim", a_reward: "Claim Reward",
-    n_ubi: "Basic Income", d_ubi: "UBI · Claim", a_ubi: "Claim UBI",
-    n_lp: "LP Staking", d_lp: "3-Layer 1:1", a_lp: "Execute 1:1 Stake",
-    n_pi: "PI Balance", d_pi: "Ledger · Query", a_pi: "Check Balance",
-    lblTo: "Recipient (Wallet or Account)", lblAmt: "Amount", lblLpAmt: "Base Asset Amount (1:1 HKWB Pair)",
-    lblMemo: "Memo", lblPeriod: "Select Term", lblWallet: "Wallet Address", lblOrder: "Order/Pay Code", lblClaim: "Claim Target", lblLookup: "Query Address",
-    lblEndpoint: "Endpoint", lblBalance: "Current Linked Balance", lblPair: "1:1 Matched Pair", lblEstInt: "Estimated Maturity Interest", lblEarly: "Early Exit (2%)",
-    keyMod: "Module", keyName: "Item", keyVal: "Value", keyTo: "Recipient", keyMemo: "Memo", keyRef: "Referral", keyTime: "Time", keyAuth: "PatternAuth",
-    popupSuffix: "Dedicated Popup"
+    netTitle: "Distributed Network (8 Modules · Pattern + 2nd Approval)",
+    sendBtn: "Send", cancelBtn: "Cancel", closeBtn: "Close"
   };
 
-  const NATIVE_PRESETS = {
-    "zh-CN": { pageTitle: "HKWB · HK集团数字金融枢纽", heroTitle: "人类与技术共存的下一代数字金融", dashTitle: "个人资产仪表盘", netTitle: "分布式联动网 (8大模块 · 首次2次设置 / 之后1次验证)", menuWpTitle: "3. 白皮书 100条 (10章)", menuFaqTitle: "4. 常见问题 FAQ 20条", menuLegalTitle: "5. 条款 · 隐私 · AML/KYC · MiCA · CLARITY · 各国资产法", patAuthTitle: "🔐 审批手势图案验证", closeBtn: "关闭", cancelBtn: "取消", sendBtn: "发送", n_wallet: "钱包连接", n_transfer: "转账", n_pay: "支付", n_deposit: "存款", n_reward: "奖励", n_ubi: "基本收入", n_lp: "LP质押", n_pi: "PI余额" },
-    "zh-TW": { pageTitle: "HKWB · HK集團數位金融樞紐", heroTitle: "人類與技術共存的下一代數位金融", dashTitle: "個人資產儀表板", netTitle: "分散式聯動網 (8大模組 · 首次2次設定 / 之後1次驗證)", menuWpTitle: "3. 白皮書 100條 (10章)", menuFaqTitle: "4. 常見問題 FAQ 20條", menuLegalTitle: "5. 條款 · 隱私 · AML/KYC · MiCA · CLARITY · 各國資產法", patAuthTitle: "🔐 審批圖形鎖驗證", closeBtn: "關閉", cancelBtn: "取消", sendBtn: "傳送", n_wallet: "錢包連線", n_transfer: "轉帳", n_pay: "付款", n_deposit: "存款", n_reward: "獎勵", n_ubi: "基本收入", n_lp: "LP質押", n_pi: "PI餘額" },
-    "ja": { pageTitle: "HKWB · HKグループ デジタル金融ハブ", heroTitle: "人類と技術が共存する次世代デジタル金融", dashTitle: "個人資産ダッシュボード", netTitle: "分散連動網 (8モジュール · 初回2回登録 / 以降1回認証)", menuWpTitle: "3. ホワイトペーパー 100選", menuFaqTitle: "4. FAQ 20選", menuLegalTitle: "5. 規約 · プライバシー · AML/KYC · MiCA · CLARITY · 主要国資産法", patAuthTitle: "🔐 承認パターン認証", closeBtn: "閉じる", cancelBtn: "キャンセル", sendBtn: "送信", n_wallet: "ウォレット連携", n_transfer: "送金", n_pay: "決済", n_deposit: "預金", n_reward: "報酬", n_ubi: "ベーシックインカム", n_lp: "LPステーキング", n_pi: "PI残高" },
-    "vi": { heroTitle: "Tài chính số thế hệ mới nơi nhân loại và công nghệ cùng tồn tại", dashTitle: "Bảng điều khiển tài sản cá nhân", netTitle: "Mạng lưới phân tán (8 mô-đun · Xác thực mẫu hình)", menuWpTitle: "3. Sách trắng 100 mục", menuFaqTitle: "4. FAQ 20 câu", menuLegalTitle: "5. Điều khoản · Bảo mật · AML/KYC · MiCA · CLARITY", patAuthTitle: "🔐 Xác thực mẫu hình phê duyệt", n_wallet: "Kết nối ví", n_transfer: "Chuyển tiền", n_pay: "Thanh toán", n_deposit: "Tiền gửi", n_reward: "Phần thưởng", n_ubi: "Thu nhập cơ bản", n_lp: "LP Staking", n_pi: "Số dư PI" },
-    "th": { heroTitle: "การเงินดิจิทัลยุคใหม่ที่มนุษย์และเทคโนโลยีอยู่ร่วมกัน", dashTitle: "แดชบอร์ดสินทรัพย์ส่วนตัว", netTitle: "เครือข่ายกระจายศูนย์ (8 โมดูล)", menuWpTitle: "3. สมุดปกขาว 100 ข้อ", menuFaqTitle: "4. คำถามที่พบบ่อย 20 ข้อ", menuLegalTitle: "5. ข้อกำหนด · ความเป็นส่วนตัว · AML/KYC · MiCA" },
-    "id": { heroTitle: "Keuangan Digital Generasi Baru tempat Manusia & Teknologi Berkoeksistensi", dashTitle: "Dasbor Aset Pribadi", netTitle: "Jaringan Terdistribusi (8 Modul)", menuWpTitle: "3. Whitepaper 100 Klausul", menuFaqTitle: "4. FAQ 20 Pertanyaan", menuLegalTitle: "5. Ketentuan · Privasi · AML/KYC · MiCA · CLARITY" },
-    "ms": { heroTitle: "Kewangan Digital Generasi Baharu untuk Manusia & Teknologi", dashTitle: "Papan Pemuka Aset Peribadi", netTitle: "Rangkaian Teragih (8 Modul)", menuWpTitle: "3. Kertas Putih 100 Perkara", menuFaqTitle: "4. FAQ 20 Soalan", menuLegalTitle: "5. Terma · Privasi · AML/KYC · MiCA" },
-    "fil": { heroTitle: "Makabagong Digital Finance Kung Saan Nagkakaisa ang Tao at Teknolohiya", dashTitle: "Personal Asset Dashboard", netTitle: "Distributed Network (8 Modules)", menuWpTitle: "3. Whitepaper 100 Clauses", menuFaqTitle: "4. FAQ 20 Tanong", menuLegalTitle: "5. Mga Tuntunin · Privacy · AML/KYC · MiCA" },
-    "hi": { heroTitle: "अगली पीढ़ी का डिजिटल वित्त जहाँ मानवता और तकनीक साथ चलते हैं", dashTitle: "व्यक्तिगत संपत्ति डैशबोर्ड", netTitle: "वितरित नेटवर्क (8 मॉड्यूल)", menuWpTitle: "3. श्वेतपत्र 100 बिंदु", menuFaqTitle: "4. FAQ 20 प्रश्न", menuLegalTitle: "5. शर्तें · गोपनीयता · AML/KYC · MiCA · CLARITY" },
-    "es": { heroTitle: "Finanzas digitales de próxima generación donde coexisten humanidad y tecnología", dashTitle: "Panel de Activos Personales", netTitle: "Red Distribuida (8 módulos · Patrón 2x/1x)", menuWpTitle: "3. Libro Blanco (100 cláusulas)", menuFaqTitle: "4. FAQ (20 preguntas)", menuLegalTitle: "5. Términos · Privacidad · AML/KYC · MiCA · CLARITY", patAuthTitle: "🔐 Autenticación por Patrón" },
-    "fr": { heroTitle: "Finance numérique de nouvelle génération où l'humanité et la technologie coexistent", dashTitle: "Tableau de bord des actifs", netTitle: "Réseau distribué (8 modules · Schéma 2x/1x)", menuWpTitle: "3. Livre blanc (100 clauses)", menuFaqTitle: "4. FAQ (20 questions)", menuLegalTitle: "5. Conditions · Confidentialité · AML/KYC · MiCA · CLARITY", patAuthTitle: "🔐 Authentification par schéma" },
-    "de": { heroTitle: "Digitale Finanzen der nächsten Generation für Mensch und Technologie", dashTitle: "Persönliches Vermögens-Dashboard", netTitle: "Verteiltes Netzwerk (8 Module · Muster 2x/1x)", menuWpTitle: "3. Whitepaper (100 Punkte)", menuFaqTitle: "4. FAQ (20 Fragen)", menuLegalTitle: "5. AGB · Datenschutz · AML/KYC · MiCA · CLARITY", patAuthTitle: "🔐 Muster-Authentifizierung" },
-    "it": { heroTitle: "Finanza digitale di nuova generazione dove convivono umanità e tecnologia", dashTitle: "Dashboard Asset Personali", netTitle: "Rete Distribuita (8 moduli)", menuWpTitle: "3. Whitepaper (100 clausole)", menuFaqTitle: "4. FAQ (20 domande)", menuLegalTitle: "5. Termini · Privacy · AML/KYC · MiCA · CLARITY" },
-    "pt": { heroTitle: "Finanças digitais da próxima geração onde humanidade e tecnologia coexistem", dashTitle: "Painel de Ativos Pessoais", netTitle: "Rede Distribuída (8 módulos)", menuWpTitle: "3. Whitepaper (100 cláusulas)", menuFaqTitle: "4. FAQ (20 perguntas)", menuLegalTitle: "5. Termos · Privacidade · AML/KYC · MiCA · CLARITY" },
-    "ru": { heroTitle: "Цифровые финансы нового поколения для человечества и технологий", dashTitle: "Панель личных активов", netTitle: "Распределённая сеть (8 модулей · Ключ 2x/1x)", menuWpTitle: "3. Белая книга (100 пунктов)", menuFaqTitle: "4. FAQ (20 вопросов)", menuLegalTitle: "5. Условия · Конфиденциальность · AML/KYC · MiCA · CLARITY", patAuthTitle: "🔐 Проверка графического ключа" },
-    "ar": { heroTitle: "التمويل الرقمي للجيل القادم حيث يتعايش الإنسان والتكنولوجيا", dashTitle: "لوحة الأصول الشخصية", netTitle: "الشبكة الموزعة (8 وحدات · نمط 2x/1x)", menuWpTitle: "3. الورقة البيضاء (100 بند)", menuFaqTitle: "4. الأسئلة الشائعة (20 سؤال)", menuLegalTitle: "5. الشروط · الخصوصية · AML/KYC · MiCA · CLARITY", patAuthTitle: "🔐 مصادقة نمط الموافقة" },
-    "he": { heroTitle: "פיננסים דיגיטליים מהדור הבא שבהם אנושות וטכנולוגיה מתקיימות יחד", dashTitle: "לוח נכסים אישי", netTitle: "רשת מבוזרת (8 מודולים)", menuWpTitle: "3. ספר לבן (100 סעיפים)", menuFaqTitle: "4. שאלות נפוצות (20)", menuLegalTitle: "5. תנאים · פרטיות · AML/KYC · MiCA" },
-    "fa": { heroTitle: "نسل جدید مالی دیجیتال با همزیستی انسان و فناوری", dashTitle: "داشبورد دارایی شخصی", netTitle: "شبکه توزیع شده (8 ماژول)", menuWpTitle: "3. سند سفید (100 بند)", menuFaqTitle: "4. سوالات متداول (20)", menuLegalTitle: "5. شرایط · حریم خصوصی · AML/KYC · MiCA" },
-    "tr": { heroTitle: "İnsanlık ve Teknolojinin Bir Arada Yaşadığı Yeni Nesil Dijital Finans", dashTitle: "Kişisel Varlık Paneli", netTitle: "Dağıtık Ağ (8 Modül)", menuWpTitle: "3. Teknik Rapor (100 Madde)", menuFaqTitle: "4. SSS (20 Soru)", menuLegalTitle: "5. Şartlar · Gizlilik · AML/KYC · MiCA" },
-    "uk": { heroTitle: "Цифрові фінанси нового покоління для людства і технологій", dashTitle: "Панель особистих активів", netTitle: "Розподілена мережа (8 модулів)", menuWpTitle: "3. Біла книга (100 пунктів)", menuFaqTitle: "4. FAQ (20 запитань)", menuLegalTitle: "5. Умови · Конфіденційність · AML/KYC · MiCA" }
-  };
-
-  function buildLangDict(code, label) {
-    const base = code === "ko" ? BASE_KO : BASE_EN;
-    const preset = NATIVE_PRESETS[code] || {};
-    return { ...base, ...preset, _code: code, _langLabel: label };
-  }
-  const I18N_60 = Object.fromEntries(LANGS_60.map(([code, label]) => [code, buildLangDict(code, label)]));
+  const I18N_60 = Object.fromEntries(LANGS_60.map(([code, label]) => [
+    code,
+    { ...(code === "ko" ? BASE_KO : BASE_EN), _code: code, _langLabel: label }
+  ]));
 
   const WP_100 = [
-    { ko: "제1장. HKWB 비전 및 인류 공존 철학 (1~10)", en: "Ch 1. HKWB Vision & Coexistence Philosophy (1–10)",
-      itemsKo: ["인류와 기술의 공존을 최우선 가치로 삼는 탈중앙화 포용 금융 선언","금융 소외 계층 및 개발도상국 시민을 위한 무장벽 모바일 뱅킹 보급","HK 그룹 3대 생태계(HKWB·HK-BANK·HK-NEXUS) 통합 시너지 원칙","단순 수익 추구를 넘어 빈곤 퇴치와 난민 지원을 목표로 하는 자본 구조","순이익의 30%를 보편적 기본소득(UBI)에 할당하는 온체인 약속","국경없는의사회·세이브더칠드런·유엔난민기구 등 인도주의 파트너십 확장","추천인 기본 코드(ljw2358) 기반의 투명하고 공정한 커뮤니티 성장 모델","중앙화 은행의 고비용 점포 구조를 제거한 Web3 자동화 원장 설계","누구나 스마트폰 하나로 24시간 365일 이용 가능한 글로벌 결제망 구축","미래 세대를 위한 지속 가능한 친환경 디지털 금융 인프라 확립"],
-      itemsEn: ["Inclusive decentralized finance prioritizing humanity and tech.","Barrier-free mobile banking for unbanked regions.","Unified synergy across HKWB, HK-BANK, and HK-NEXUS.","Capital model targeting poverty alleviation and refugee aid.","On-chain pledge allocating 30% of net profits to UBI.","Humanitarian partnerships with MSF, Save the Children, UNHCR.","Fair community growth powered by referral ljw2358.","Web3 automated ledger eliminating legacy branches.","24/7 global payment rail accessible on any smartphone.","Sustainable eco-friendly digital finance infrastructure."] },
-    { ko: "제2장. 8대 분산 연동망 아키텍처 (11~20)", en: "Ch 2. 8-Module Distributed Architecture (11–20)",
-      itemsKo: ["지갑연결(wallet): Pi SDK v2.0 및 외부 지갑 인증 상태 실시간 검증","송금(transfer): 수신자 주소 유효성 검사 및 즉시 전송 프로토콜","결제(pay): 가맹점·온오프라인 주문 코드 기반 안전 결제 승인 엔진","예치(deposit): 1·2·3겹 양파 구조의 기간별 이율 계산 및 예치 실행","보상(reward): 생태계 활동·추천 기여도에 따른 자동 보상 분배 모듈","기본소득(ubi): 본인인증 활성 계정 대상 주기적 UBI 수령 원장","LP 스테이킹(lp): 기준 자산과 HKWB 토큰의 1:1 매칭 유동성 공급 풀","PI 수량(pi): 메인넷·테스트넷 원장 잔고를 실시간 조회하는 모니터링 노드","모듈별 독립 엔드포인트 분리로 장애 전파를 차단하는 마이크로서비스 설계","Test-Pi 원클릭 통합 진단 기능으로 8대 연동망 가용성을 상시 검증"],
-      itemsEn: ["Wallet Link real-time Pi SDK v2.0 verification.","Instant transfer protocol with address checks.","Secure order-code payment approval engine.","3-layer onion deposit calculator and lock.","Automated ecosystem reward distribution.","Periodic UBI claim ledger for verified accounts.","1:1 matched LP staking pool.","Real-time PI balance monitoring node.","Microservice endpoint isolation.","One-click Test-Pi diagnostics across 8 nodes."] },
-    { ko: "제3장. Pi Network 및 멀티체인 브리지 (21~30)", en: "Ch 3. Pi Network & Multi-Chain Bridge (21–30)",
-      itemsKo: ["Pi Network 메인넷 마이그레이션 계정과 1:1 실시간 원장 동기화","샌드박스 및 테스트파이(Test-Pi) 환경과 상용 메인넷의 안전한 스위칭","준비금·유동성풀·UBI·수수료 전용 지갑 주소 분리 운영 체계","HK-NEXUS 스마트글래스폰 Pi 결제 시 10% 자동 할인 연동 규약","멀티시그(다중서명) 브리지 검증을 통한 크로스체인 자산 유실 방지","가스비 최소화 및 배치(Batch) 정산을 통한 소액 결제 경쟁력 확보","오라클 가격 피드 이중화로 급격한 시세 변동 시 슬리피지 통제","트랜잭션 해시 및 타임스탬프 자동 기록을 통한 완전한 감사 추적성","외부 주요 거래소(OKX·Kraken·Coinbase 등) 유동성 연계 확장성","네트워크 혼잡 시 자동 대기열(Queue) 및 재시도(Retry) 복원 메커니즘"],
-      itemsEn: ["1:1 real-time sync with Pi mainnet accounts.","Safe switching between Test-Pi and mainnet.","Segregated reserve, LP, UBI, and fee wallets.","10% auto-discount for Pi payments on HK-NEXUS.","Multi-sig bridge verification.","Batch settlement for micropayments.","Dual oracle feeds controlling slippage.","Immutable hashes and timestamps.","Expandable exchange liquidity routing.","Auto-queue and retry recovery."] },
-    { ko: "제4장. 예치 이율(+2%) 및 중도해지(2%) 설계 (31~40)", en: "Ch 4. Deposit Yield (+2%) & Early Exit (2%) (31–40)",
-      itemsKo: ["6개월 만기 기준: HK-BANK 4~7% 대비 HKWB 6~9% (+2%p 상향)","1년 만기 기준: HK-BANK 6~10% 대비 HKWB 8~12% (+2%p 상향)","2년 만기 기준: HK-BANK 8~14% 대비 HKWB 10~16% (+2%p 상향)","3년 만기 기준: HK-BANK 10~18% 대비 HKWB 12~20% (+2%p 상향)","5년 만기 기준: HK-BANK 15~23% 대비 HKWB 17~25% (+2%p 상향)","중도 해지 시 기간과 무관하게 원금 대비 단일 2% 수수료만 투명하게 적용","Web3 자동화로 절감된 운영비를 예치자 추가 금리로 환원하는 수익 구조","초 단위 실시간 누적 이자 대시보드 표시 및 배당 즉시 자동 재투자(복리)","KRW·USD·PI·CARD 4대 납입 수단 통합 계산 및 자동 환산 지원","부실 자산 감지 시 우량 예치 풀로 자동 재배치하는 리스크 방어 로직"],
-      itemsEn: ["6M: HKWB 6–9% vs HK-BANK 4–7%.","1Y: HKWB 8–12% vs HK-BANK 6–10%.","2Y: HKWB 10–16% vs HK-BANK 8–14%.","3Y: HKWB 12–20% vs HK-BANK 10–18%.","5Y: HKWB 17–25% vs HK-BANK 15–23%.","Flat 2% early withdrawal fee.","Automation savings returned as yield.","Per-second ticker with auto-compounding.","KRW, USD, PI, CARD calculator.","Automated rebalancing to resilient pools."] },
-    { ko: "제5장. LP 스테이킹 1:1 매칭 및 유동성 보호 (41~50)", en: "Ch 5. LP Staking 1:1 Matching & Protection (41–50)",
-      itemsKo: ["기준 자산 1단위 입력 시 동일 가치의 HKWB 토큰 1단위 자동 페어링","1·2·3겹 양파 구조로 수량 입력·예상 수익·패턴 승인을 직관적으로 분리","비영구적 손실(IL) 완화를 위한 동적 수수료 리베이트 적립 풀 운영","스테이킹 기간별 가중치 보너스로 장기 유동성 공급자 우대","중도 해지 2% 수수료 재원을 잔류 LP 공급자에게 자동 재분배","급격한 출금 쏠림(뱅크런) 방지를 위한 일일 유동성 안전 한도 설정","스마트 컨트랙트 기반 자동 이자 정산 및 수확(Harvest) 간소화","LP 지분 토큰의 담보 활용 및 생태계 거버넌스 의결권 연계","외부 보안 감사를 전제로 한 풀 자금 입출금 권한 최소화 설계","실시간 TVL(총 예치 자산) 및 페어 비율 투명 공개 원칙"],
-      itemsEn: ["1:1 value pairing of base asset and HKWB.","3-layer onion UI for LP staking.","Dynamic IL fee rebate pool.","Duration-weighted LP multipliers.","Redistributing 2% exit fees to LPs.","Daily liquidity safety caps.","Automated harvesting and settlement.","LP collateral and governance utility.","Least-privilege pool security.","Transparent TVL and pair ratios."] },
-    { ko: "제6장. UBI 30% · HK홀딩스 30% 순이익 배분 (51~60)", en: "Ch 6. Profit Allocation: UBI 30% & Holdings 30% (51–60)",
-      itemsKo: ["플랫폼 순이익의 30%를 글로벌 보편적 기본소득(UBI) 기금으로 자동 적립","플랫폼 순이익의 30%를 HK홀딩스 운영·기술 R&D·보안 강화에 재투자","잔여 순이익을 글로벌 구호 활동 및 예비 준비금으로 탄력 배분","분기별 수익·배분 내역 온체인 스냅샷 및 대시보드 상시 공개","1인 1계정 원칙 준수를 위한 KYC 기반 UBI 중복 수령 차단","장기 미수령 UBI 재원의 자동 소각 방지 및 구호 기금 이관 규칙","홍수·지진 등 글로벌 재난 발생 시 긴급 구호 패스트트랙 집행","예금자 보호 및 시스템 안정성 확보를 위한 비상 유동성 버퍼 유지","배당 수익의 즉시 재투자 옵션을 통한 사용자 자산 복리 증대","투명한 회계 감사 및 외부 NGO 파트너 교차 검증 체계"],
-      itemsEn: ["30% net profit to global UBI fund.","30% net profit to HK Holdings & R&D.","Surplus to relief and reserves.","Quarterly on-chain disclosures.","KYC one-person-one-account guard.","Unclaimed UBI routed to relief.","Disaster fast-track aid.","Emergency liquidity buffer.","Instant dividend reinvestment.","Audited NGO cross-verification."] },
-    { ko: "제7장. 3×3 패턴 잠금 및 영지식 보안 (61~70)", en: "Ch 7. 3x3 Pattern Lock & Zero-Knowledge Security (61–70)",
-      itemsKo: ["최초 패턴 설정 시 2단계(1차 그리기 → 2차 확인)로 오입력 원천 차단","등록 완료 후 8대 연동망 승인 시 단 1회 선 긋기로 빠르고 안전한 인증","최소 3개 이상의 노드를 연결해야 승인 가능한 보안 강도 검증","단순 텍스트 비밀번호 대신 시각·운동 기억 기반의 직관적 패턴 채택","브라우저 로컬 저장소 암호화 해시 검증으로 원문 패턴 노출 방지","전체 재설정(Reset) 버튼으로 언제든 패턴을 즉시 초기화·재등록","향후 6방향 안면인식 및 신분증(운전면허·주민등록증) 다중인증 확장","QR 코드 기반 지갑 공유와 패턴 인증의 하단 통합 보안 구역 배치","비정상 반복 실패 시 일정 시간 승인 잠금(Rate Limiting) 보호 설계","종단간 TLS 1.3 암호화 통신으로 중간자(MITM) 공격 완벽 차단"],
-      itemsEn: ["2-step initial pattern setup.","1-stroke approval after registration.","Minimum 3-node connection check.","Spatial memory pattern lock.","Local hashed verification.","One-click full reset.","Future 6-pose face & ID MFA.","Bottom unified QR & pattern zone.","Rate-limiting brute-force defense.","End-to-end TLS 1.3 encryption."] },
-    { ko: "제8장. 60개국어 현지화 및 개발도상국 접근성 (71~80)", en: "Ch 8. 60-Language Localization & Accessibility (71–80)",
-      itemsKo: ["한국어·영어·중국어·일본어 등 전 세계 60개 주요 언어 실시간 스위칭","아랍어(ar)·히브리어(he)·페르시아어(fa)·우르두어(ur) RTL 자동 전환","대시보드·8대 모듈·팝업·백서·FAQ·법무 전 영역 통합 i18n 사전 연동","저사양 안드로이드·원UI 모바일 환경에서도 끊김 없는 단일 HTML 경량화","다크 테마 및 골드·퍼플 고대비 컬러로 야간 시인성·눈 피로도 최소화","원클릭 화면 확대(Zoom) 기능으로 고령층 및 저시력 사용자 접근성 확보","고정 하단 3대 생태계 바(HKWB·HK-BANK·HK-NEXUS)로 직관적 내비게이션","복잡한 금융 용어를 양파 아코디언 메뉴에 정돈해 인지 부하 대폭 감소","오프라인/저속 네트워크에서도 빠른 초기 로딩을 보장하는 제로-빌드 구조","글로벌 사용자 피드백을 반영해 230개 언어까지 확장 가능한 모듈 설계"],
-      itemsEn: ["Real-time switching across 60 languages.","Automatic RTL for AR, HE, FA, UR.","Unified i18n across UI, WP, FAQ, legal.","Lightweight single-file HTML.","High-contrast dark/gold theme.","One-click zoom accessibility.","Sticky 3-ecosystem bottom bar.","Onion accordion clarity.","Zero-build fast loading.","Extensible up to 230 languages."] },
-    { ko: "제9장. 글로벌 규제(MiCA · CLARITY · 주요국 자산법) (81~90)", en: "Ch 9. Global Regulation (MiCA, CLARITY & National Laws) (81–90)",
-      itemsKo: ["EU MiCA: CASP 인가 요건, 준비금 검증 및 고객 자산 분리보관 원칙 준수","미국 CLARITY Act: 디지털 상품(CFTC)·증권(SEC) 관할 경계 준수 설계","FATF Travel Rule: 가상자산 이전 시 송수신자 정보의 안전한 교환 체계","한국 가상자산이용자보호법: 예치금 분리, 콜드월렛 보관, FDS 감시 적용","일본 자금결제법(FSA): 스테이블코인 발행·유통 및 분리보관 가이드라인","싱가포르 MAS PSA: 결제 서비스 라이선스 및 AML/CFT 통제 기준 정합성","홍콩 SFC: 가상자산 거래 플랫폼의 투자자 보호 및 보안 감사 기준","영국 FCA FSMA: 투명한 금융 홍보 표시 및 등록 사업자 준법 기준","UAE 두바이 VARA: 글로벌 디지털자산 허브 규정 및 컴플라이언스 대응","실시간 제재 리스트(OFAC·UN·EU) 스크리닝 및 의심거래(STR) 보고 절차"],
-      itemsEn: ["EU MiCA CASP & reserve rules.","US CLARITY CFTC/SEC boundaries.","FATF Travel Rule compliance.","Korea Virtual Asset Law & FDS.","Japan FSA segregation rules.","Singapore MAS PSA alignment.","Hong Kong SFC investor protection.","UK FCA FSMA promotions.","UAE VARA licensing.","OFAC/UN/EU sanctions & STR."] },
-    { ko: "제10장. ASI 삐니 AI 컨설팅 및 장기 로드맵 (91~100)", en: "Ch 10. ASI Pinni AI & Long-Term Roadmap (91–100)",
-      itemsKo: ["ASI 삐니(Pinni) AI 어시스턴트를 통한 24시간 실시간 금융·보안 안내","복잡한 예치·LP 1:1 매칭 계산 결과를 누구나 이해하기 쉽게 요약 제공","HK-NEXUS 스마트글래스폰(기본·해온·라온·누리온)과의 웨어러블 결제 융합","Pi Next 해커톤(2027년 1월) 출품 및 글로벌 개발자 생태계 표준화","로봇·UAM·부품산업 등 실물 첨단산업과 Web3 금융의 자본 연계","양자컴퓨팅·퀀텀바이오·항노화 연구 분야 장기 투자 파트너십 확장","우주산업·인공태양(핵융합)·방위산업 등 10대 전략사업 지원 펀드 구상","공식 채널(@Hyekong2026) 및 고객센터(support@hkwb.world) 상시 소통","정기적인 외부 보안 감사와 커뮤니티 투표 기반 프로토콜 업그레이드","인류 공동 번영과 빈곤 없는 미래를 향한 HKWB 영구 생태계 완성"],
-      itemsEn: ["24/7 ASI Pinni AI guidance.","Clear deposit & LP summaries.","HK-NEXUS wearable payments.","Pi Next hackathon & standards.","Robotics & UAM capital links.","Quantum, bio & longevity R&D.","Strategic aerospace/fusion funds.","@Hyekong2026 & support@hkwb.world.","Audits & community upgrades.","Permanent shared prosperity."] }
+    { title: "제1장. HKWB 비전 및 인류 공존 철학 (1~10)", items: ["인류와 기술의 공존을 최우선 가치로 삼는 탈중앙화 포용 금융 선언","금융 소외 계층 및 개발도상국 시민을 위한 무장벽 모바일 뱅킹 보급","HKWB 단일 허브 중심의 자동화 원장 및 생태계 시너지 원칙","빈곤 퇴치와 난민 지원을 목표로 하는 자본 구조","순이익의 30%를 보편적 기본소득(UBI)에 할당하는 온체인 약속","국경없는의사회·세이브더칠드런·유엔난민기구 등 인도주의 파트너십 확장","추천인 기본 코드(ljw2358) 기반의 투명하고 공정한 커뮤니티 성장 모델","중앙화 은행의 고비용 점포 구조를 제거한 Web3 자동화 원장 설계","누구나 스마트폰 하나로 24시간 365일 이용 가능한 글로벌 결제망 구축","미래 세대를 위한 지속 가능한 친환경 디지털 금융 인프라 확립"] },
+    { title: "제2장. 8대 분산 연동망 아키텍처 (11~20)", items: ["지갑연결: Pi SDK v2.0 및 외부 지갑 인증 상태 실시간 검증","송금: 수신자 주소 유효성 검사 및 2단계 승인 프로토콜","결제: 가맹점·온오프라인 주문 코드 기반 안전 결제 승인 엔진","예치: 1·2·3겹 양파 구조의 기간별 이율 계산 및 예치 실행","보상: 생태계 활동·추천 기여도에 따른 자동 보상 분배 모듈","기본소득: 본인인증 활성 계정 대상 주기적 UBI 수령 원장","LP 스테이킹: 기준 자산과 HKWB 토큰의 1:1 매칭 유동성 공급 풀","PI 수량: 메인넷·테스트넷 원장 잔고를 실시간 조회하는 모니터링 노드","모듈별 독립 엔드포인트 분리로 장애 전파를 차단하는 구조","Test-Pi 원클릭 통합 진단 기능으로 8대 연동망 가용성을 검증"] }
   ];
 
   const FAQ_20 = [
-    ["HKWB란 무엇인가요?", "What is HKWB?", "HKWB는 Pi Network와 Web3 기술을 결합한 차세대 디지털 금융 허브입니다.", "A next-gen digital finance hub combining Pi Network and Web3."],
-    ["추천인 기본값 ljw2358은 어디에 쓰이나요?", "How is ljw2358 used?", "신규 가입, 보상 수령, 트랜잭션 메모에 기본 추천인으로 자동 연동됩니다.", "Default referrer for onboarding, rewards, and memos."],
-    ["HKWB 예치 이율은 왜 HK-BANK보다 +2% 높은가요?", "Why +2% higher yield?", "Web3 자동화로 절감된 비용을 고객에게 +2%p 추가 환원합니다.", "Automation savings return +2%p to depositors."],
-    ["중도 해지 수수료 2%는 어떻게 적용되나요?", "How does 2% early exit work?", "만기 전 해지 시 원금 대비 2%만 차감됩니다.", "Flat 2% fee on early withdrawal."],
-    ["LP 스테이킹 1:1 매칭이란?", "What is 1:1 LP matching?", "기준 자산과 동일 가치의 HKWB 토큰을 1:1로 페어링합니다.", "Pairs base assets 1:1 in value with HKWB."],
-    ["순이익 배분(UBI 30% · HK홀딩스 30%)은 투명한가요?", "Is profit sharing transparent?", "순이익의 30%는 UBI, 30%는 HK홀딩스 및 재투자로 배분됩니다.", "30% UBI and 30% HK Holdings allocation."],
-    ["8대 연동망 승인 시 패턴은 몇 번 그리나요?", "How many pattern strokes?", "최초 등록 시 2회, 이후 모든 승인 시 1회만 그립니다.", "2 strokes initially, 1 stroke thereafter."],
-    ["등록한 패턴을 잊어버리면 어떻게 하나요?", "Forgot pattern?", "전체 재설정으로 초기화 후 다시 등록할 수 있습니다.", "Use Reset All to register again."],
-    ["MiCA(유럽) 규제는 어떻게 준수하나요?", "EU MiCA compliance?", "CASP 기준, 분리보관, 준비금 검증을 반영합니다.", "CASP, segregation, and reserve checks."],
-    ["미국 CLARITY Act 기준은 무엇인가요?", "US CLARITY alignment?", "디지털 상품·증권 경계 및 적격 수탁 기준을 따릅니다.", "Respects commodity/security boundaries."],
-    ["한국 가상자산이용자보호법 대응은?", "Korea law readiness?", "예치금 분리, 콜드월렛, FDS를 적용합니다.", "Segregated deposits, cold storage, FDS."],
-    ["AML/KYC 및 Travel Rule은 어떻게 작동하나요?", "AML/KYC & Travel Rule?", "KYC, 제재 스크리닝, 송수신자 정보 교환을 수행합니다.", "KYC, sanctions checks, and Travel Rule."],
-    ["60개국어 변환은 모든 메뉴에 적용되나요?", "60-language scope?", "대시보드·모듈·팝업·백서·FAQ·법무까지 변환됩니다.", "Covers dashboard, modules, popups, WP, FAQ, legal."],
-    ["테스트 파이(Test-Pi) 버튼의 기능은?", "Test-Pi button?", "8대 연동망 연결 상태를 순차 점검합니다.", "Sequentially tests all 8 nodes."],
-    ["HK-BANK 및 HK-NEXUS와 어떻게 연동되나요?", "Ecosystem links?", "하단 고정 바를 통해 즉시 이동합니다.", "Direct links via sticky bottom bar."],
-    ["실시간 누적 이자는 어떻게 계산되나요?", "Real-time interest?", "초 단위 환산 및 배당 즉시 재투자가 적용됩니다.", "Per-second accrual with auto-reinvest."],
-    ["UBI(기본소득) 수령 자격은 어떻게 되나요?", "UBI eligibility?", "본인인증 및 패턴 보안을 완료한 활성 계정 대상입니다.", "Active KYC-verified accounts with pattern lock."],
-    ["개인정보는 어떻게 보호되나요?", "Privacy protection?", "최소 수집 및 AES-256 / TLS 1.3 암호화를 적용합니다.", "Minimal data with AES-256 & TLS 1.3."],
-    ["고객 지원 및 공식 채널은 어디인가요?", "Support channels?", "support@hkwb.world 및 @Hyekong2026 채널을 운영합니다.", "support@hkwb.world and @Hyekong2026."],
-    ["향후 10대 전략사업 확장 계획은?", "Future roadmap?", "스마트글래스폰, 로봇, 양자, 바이오 등 실물 금융과 결합합니다.", "Expanding into smart glasses, robotics, quantum & bio."]
+    ["HKWB란 무엇인가요?", "Pi Network와 Web3 기술을 결합한 차세대 디지털 금융 허브입니다."],
+    ["승인 절차는 어떻게 되나요?", "1단계 패턴 인증 후 2단계 최종 승인 확인창을 거쳐 백엔드 승인이 기록됩니다."],
+    ["송금 시에도 승인이 필요한가요?", "네, 송금 실행 시 패턴 인증과 2차 승인 확인을 모두 거칩니다."],
+    ["예치·LP 스테이킹은 어떻게 동작하나요?", "1·2·3겹 팝업에서 수량·기간·1:1 매칭을 계산한 뒤 승인 절차를 진행합니다."],
+    ["중도 해지 수수료는 얼마인가요?", "만기 전 해지 시 원금 대비 2%가 적용됩니다."]
   ];
 
   const LEGAL_SECTIONS = [
-    { id: "legalTerms", ko: "이용약관 (Terms of Service)", en: "Terms of Service", badge: "PASS", bodyKo: "제1조(목적) HKWB(hkwb.world) 및 8대 분산 연동망 이용 조건을 규정합니다.\n제2조(기본 추천인) ljw2358 기준 보상 체계가 적용됩니다.\n제3조(이율 및 해지) HK-BANK 기본 대비 +2% 상향, 중도해지 2% 원칙을 준수합니다.", bodyEn: "Art 1. Governs HKWB (hkwb.world) and 8 modules.\nArt 2. Default referral ljw2358.\nArt 3. +2% yield over HK-BANK; 2% early exit." },
-    { id: "legalPrivacy", ko: "개인정보 처리방침 (Privacy Policy)", en: "Privacy Policy", badge: "PASS", bodyKo: "1. 최소 정보 수집 원칙\n2. AES-256 및 TLS 1.3 암호화\n3. 문의: support@hkwb.world", bodyEn: "1. Data minimization\n2. AES-256 & TLS 1.3\n3. Contact: support@hkwb.world" },
-    { id: "legalAml", ko: "AML / KYC & FATF Travel Rule", en: "AML / KYC & FATF Travel Rule", badge: "COMPLIANT", bodyKo: "• CDD/EDD 신원확인\n• FATF Travel Rule 송수신자 정보 교환\n• OFAC/UN/EU 스크리닝 및 FDS", bodyEn: "• CDD/EDD identity checks\n• FATF Travel Rule\n• OFAC/UN/EU screening & FDS" },
-    { id: "legalMica", ko: "EU MiCA (Markets in Crypto-Assets)", en: "EU MiCA Compliance", badge: "READY", bodyKo: "• CASP 인가 기준 및 고객 자산 분리보관\n• 백서 공시 및 준비금 검증 체계", bodyEn: "• CASP standards & segregation\n• Whitepaper disclosures & reserves" },
-    { id: "legalClarity", ko: "미국 CLARITY Act (디지털자산 명확화법)", en: "US CLARITY Act Alignment", badge: "READY", bodyKo: "• 디지털 상품(CFTC)·증권(SEC) 관할 경계 준수\n• 적격 수탁기관 분리 보관", bodyEn: "• CFTC/SEC jurisdiction alignment\n• Qualified custodian segregation" },
-    { id: "legalGlobal", ko: "주요국 자산법 통과 체크리스트 (Global Pass)", en: "Major Jurisdictions Asset Law Checklist", badge: "PASSED", bodyKo: "• 🇰🇷 한국 가상자산이용자보호법 · 🇯🇵 일본 FSA · 🇸🇬 싱가포르 MAS · 🇭🇰 홍콩 SFC · 🇬🇧 영국 FCA · 🇦🇪 UAE VARA", bodyEn: "• 🇰🇷 Korea · 🇯🇵 Japan FSA · 🇸🇬 Singapore MAS · 🇭🇰 Hong Kong SFC · 🇬🇧 UK FCA · 🇦🇪 UAE VARA" }
+    { id: "legalTerms", title: "이용약관 (Terms of Service)", badge: "PASS", body: "제1조(목적) HKWB(hkwb.world) 및 8대 분산 연동망 이용 조건을 규정합니다.\n제2조(승인) 패턴 인증 및 2차 확인 후 백엔드 승인이 처리됩니다." },
+    { id: "legalPrivacy", title: "개인정보 처리방침 (Privacy Policy)", badge: "PASS", body: "1. 최소 정보 수집 원칙\n2. AES-256 및 TLS 1.3 암호화\n3. 문의: support@hkwb.world" },
+    { id: "legalAml", title: "AML / KYC & FATF Travel Rule", badge: "COMPLIANT", body: "• CDD/EDD 신원확인\n• FATF Travel Rule 송수신자 정보 교환\n• OFAC/UN/EU 스크리닝 및 FDS" },
+    { id: "legalMica", title: "EU MiCA · CLARITY · 주요국 자산법", badge: "READY", body: "• EU MiCA CASP 기준 · US CLARITY 경계 · 한국·일본·싱가포르·홍콩·영국·UAE 기준 반영" }
   ];
 
   let currentLang = localStorage.getItem("hkwb_lang") || "ko";
@@ -681,10 +582,11 @@
 
   let savedPattern = localStorage.getItem("hkwb_saved_pattern") || null;
   let patStep = 1, firstPattern = null, currentStroke = [], isDrawing = false;
-  let authStroke = [], isAuthDrawing = false, authRegStep = 1, authTempFirst = null, pendingApprovalCallback = null;
+  let authStroke = [], isAuthDrawing = false, authRegStep = 1, authTempFirst = null;
+  let pendingSecondConfirm = null;
   const DOT_COORDS = [[32,32],[96,32],[160,32],[32,96],[96,96],[160,96],[32,160],[96,160],[160,160]];
 
-  function t(key) { return (I18N_60[currentLang] && I18N_60[currentLang][key]) || BASE_EN[key] || BASE_KO[key] || key; }
+  function t(key) { return (I18N_60[currentLang] && I18N_60[currentLang][key]) || BASE_KO[key] || key; }
   function nodeTitle(id) { return t("n_" + id); }
   function nodeDesc(id) { return t("d_" + id); }
   function nodeAction(id) { return t("a_" + id); }
@@ -713,18 +615,12 @@
     if (activePopupNodeId && document.getElementById("nodePopupBackdrop").classList.contains("open")) {
       openNodePopup(activePopupNodeId, true);
     }
-    if (document.getElementById("patAuthBackdrop").classList.contains("open")) {
-      document.getElementById("patAuthTitle").textContent = t("patAuthTitle");
-      document.getElementById("patAuthDesc").textContent = savedPattern ? t("patAuthOnce") : (authRegStep === 2 ? t("patAuthReg2") : t("patAuthReg1"));
-    }
   }
 
   function mountMenuQrClone() {
     const src = document.getElementById("qrSvgSource");
     const dst = document.getElementById("menuQrMount");
-    if (src && dst && !dst.childElementCount) {
-      dst.appendChild(src.cloneNode(true));
-    }
+    if (src && dst && !dst.childElementCount) dst.appendChild(src.cloneNode(true));
   }
 
   function toggleSecAcc(id, btn) {
@@ -765,24 +661,26 @@
   }
 
   function renderWpAndFaq() {
-    const isKo = currentLang === "ko";
-    document.getElementById("accWp").innerHTML = WP_100.map((ch, s) => {
-      const start = s * 10 + 1;
-      const heading = isKo ? ch.ko : ch.en;
-      const list = isKo ? ch.itemsKo : ch.itemsEn;
-      const itemsHtml = list.map((txt, k) => `<div class="wp-item"><span class="wp-num">${start + k}.</span>${txt}</div>`).join("");
-      return `<div class="acc-layer-2"><button class="acc-btn-2" onclick="toggleAcc('wp_${s}')"><span>${heading}</span><span>▼</span></button><div class="acc-body-2" id="wp_${s}">${itemsHtml}</div></div>`;
-    }).join("");
-
+    document.getElementById("accWp").innerHTML = WP_100.map((ch, s) => `
+      <div class="acc-layer-2">
+        <button class="acc-btn-2" onclick="toggleAcc('wp_${s}')"><span>${ch.title}</span><span>▼</span></button>
+        <div class="acc-body-2" id="wp_${s}">${ch.items.map((txt, k) => `<div class="wp-item"><span class="wp-num">${s*10+k+1}.</span>${txt}</div>`).join("")}</div>
+      </div>
+    `).join("");
     document.getElementById("accFaq").innerHTML = FAQ_20.map((f, i) => `
-      <div class="acc-layer-2"><button class="acc-btn-2" onclick="toggleAcc('faq_${i}')"><span>Q${i+1}. ${isKo ? f[0] : f[1]}</span><span>▼</span></button><div class="acc-body-2" id="faq_${i}">${isKo ? f[2] : f[3]}</div></div>
+      <div class="acc-layer-2">
+        <button class="acc-btn-2" onclick="toggleAcc('faq_${i}')"><span>Q${i+1}. ${f[0]}</span><span>▼</span></button>
+        <div class="acc-body-2" id="faq_${i}">${f[1]}</div>
+      </div>
     `).join("");
   }
 
   function renderLegal() {
-    const isKo = currentLang === "ko";
     document.getElementById("accLegal").innerHTML = LEGAL_SECTIONS.map(sec => `
-      <div class="acc-layer-2"><button class="acc-btn-2" onclick="toggleAcc('${sec.id}')"><span><span class="law-badge">${sec.badge}</span>${isKo ? sec.ko : sec.en}</span><span>▼</span></button><div class="acc-body-2" id="${sec.id}" style="white-space:pre-line;">${isKo ? sec.bodyKo : sec.bodyEn}</div></div>
+      <div class="acc-layer-2">
+        <button class="acc-btn-2" onclick="toggleAcc('${sec.id}')"><span><span class="law-badge">${sec.badge}</span>${sec.title}</span><span>▼</span></button>
+        <div class="acc-body-2" id="${sec.id}" style="white-space:pre-line;">${sec.body}</div>
+      </div>
     `).join("");
   }
 
@@ -818,9 +716,7 @@
         </div>
         <div class="onion-card">
           <button type="button" class="onion-head-btn" onclick="toggleAcc('popL2')"><span>${t("layer2")}</span><span>▼</span></button>
-          <div class="onion-body open" id="popL2">
-            <div id="popCalc" style="font-size:13px;color:var(--sub);"></div>
-          </div>
+          <div class="onion-body open" id="popL2"><div id="popCalc" style="font-size:13px;color:var(--sub);"></div></div>
         </div>
         <div class="onion-card">
           <button type="button" class="onion-head-btn" onclick="toggleAcc('popL3')"><span>${t("layer3")}</span><span>▼</span></button>
@@ -848,8 +744,8 @@
           <button type="button" class="btn-dark" onclick="closeNodePopup()">${t("closeBtn")}</button>
         </div>
       `;
-    } else if (cfg.flow === "wallet" || cfg.flow === "pay" || cfg.flow === "claim") {
-      const lblKey = cfg.flow === "wallet" ? "lblWallet" : (cfg.flow === "pay" ? "lblOrder" : "lblClaim");
+    } else {
+      const lblKey = cfg.flow === "wallet" ? "lblWallet" : (cfg.flow === "pay" ? "lblOrder" : (cfg.flow === "lookup" ? "lblLookup" : "lblClaim"));
       document.getElementById("nodePopupBody").innerHTML = `
         <div class="meta-box" style="margin-bottom:10px;"><strong>${t("lblEndpoint")}</strong><span>${cfg.endpoint}</span></div>
         <label class="field-lbl" for="popVal">${t(lblKey)}</label>
@@ -861,24 +757,12 @@
           <button type="button" class="btn-dark" onclick="closeNodePopup()">${t("closeBtn")}</button>
         </div>
       `;
-    } else {
-      document.getElementById("nodePopupBody").innerHTML = `
-        <div class="meta-box" style="margin-bottom:10px;"><strong>${t("lblEndpoint")}</strong><span>${cfg.endpoint}</span></div>
-        <div class="meta-box" style="margin-bottom:10px;"><strong>${t("lblBalance")}</strong><span>11,778.8954 π</span></div>
-        <label class="field-lbl" for="popVal">${t("lblLookup")}</label>
-        <input type="text" id="popVal" class="input-field" value="${cfg.defaultVal}" />
-        <label class="field-lbl" for="popMemo">${t("lblMemo")}</label>
-        <input type="text" id="popMemo" class="input-field" placeholder="ljw2358" />
-        <div class="btn-row">
-          <button type="button" class="btn-gold" onclick="requestPatternApproval('${nodeId}', () => execSimplePopup('${nodeId}'))">🔒 ${act}</button>
-          <button type="button" class="btn-dark" onclick="closeNodePopup()">${t("closeBtn")}</button>
-        </div>
-      `;
     }
 
     if (!keepLog) {
-      const initLog = { [t("keyMod")]: nodeId, [t("keyName")]: title, [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString() };
-      document.getElementById("nodePopupLog").textContent = JSON.stringify(initLog, null, 2);
+      document.getElementById("nodePopupLog").textContent = JSON.stringify({
+        [t("keyMod")]: nodeId, [t("keyName")]: title, [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString()
+      }, null, 2);
     }
     document.getElementById("nodePopupBackdrop").classList.add("open");
   }
@@ -897,16 +781,13 @@
     const isLp = activePopupNodeId === "lp";
     const lpLine = isLp ? `<div>• <strong>${t("lblPair")}</strong>: ${amt.toLocaleString()} ${popupMethod} + ${amt.toLocaleString()} HKWB</div>` : "";
     if (el) {
-      el.innerHTML = `
-        ${lpLine}
-        <div>• ${t("lblEstInt")} (~${rate}%): <strong>+${(amt*rate/100).toLocaleString()} ${popupMethod}</strong></div>
-        <div>• ${t("lblEarly")}: <strong>${(amt*0.02).toLocaleString()} ${popupMethod}</strong></div>
-      `;
+      el.innerHTML = `${lpLine}<div>• ${t("lblEstInt")} (~${rate}%): <strong>+${(amt*rate/100).toLocaleString()} ${popupMethod}</strong></div><div>• ${t("lblEarly")}: <strong>${(amt*0.02).toLocaleString()} ${popupMethod}</strong></div>`;
     }
   }
 
+  // 1단계: 패턴 인증 → 2단계: 별도 승인 확인창 오픈
   function requestPatternApproval(nodeId, callback) {
-    pendingApprovalCallback = callback;
+    pendingSecondConfirm = { nodeId, callback, patternSeq: null };
     authStroke = []; authRegStep = 1; authTempFirst = null;
     updateAuthVisuals();
     document.getElementById("patAuthTitle").textContent = `${t("patAuthTitle")} · ${nodeTitle(nodeId)}`;
@@ -915,8 +796,33 @@
     document.getElementById("patAuthBackdrop").classList.add("open");
   }
 
+  function openSecondConfirm(seq) {
+    if (!pendingSecondConfirm) return;
+    pendingSecondConfirm.patternSeq = seq;
+    const cfg = NODES_8_CONFIG[pendingSecondConfirm.nodeId];
+    const amtOrVal = document.getElementById("popAmt")?.value || document.getElementById("popVal")?.value || cfg.defaultVal;
+    document.getElementById("confirmSummaryBox").textContent =
+      `모듈: ${nodeTitle(pendingSecondConfirm.nodeId)} (${pendingSecondConfirm.nodeId})\n` +
+      `엔드포인트: ${cfg.endpoint}\n` +
+      `입력값: ${amtOrVal}\n` +
+      `1단계 패턴 인증: 통과 (${seq})`;
+    document.getElementById("confirmBackdrop").classList.add("open");
+  }
+
+  function cancelSecondConfirm() {
+    pendingSecondConfirm = null;
+    document.getElementById("confirmBackdrop").classList.remove("open");
+  }
+
+  function executeSecondConfirm() {
+    const job = pendingSecondConfirm;
+    const memo = document.getElementById("confirmMemoInput")?.value.trim() || "HKWB-BACKEND-APPROVE";
+    cancelSecondConfirm();
+    if (job && job.callback) job.callback({ patternSeq: job.patternSeq, backendMemo: memo, backendStatus: "APPROVED_200" });
+  }
+
   function cancelPatternAuth() {
-    pendingApprovalCallback = null; authStroke = []; authRegStep = 1; authTempFirst = null;
+    pendingSecondConfirm = null; authStroke = []; authRegStep = 1; authTempFirst = null;
     updateAuthVisuals();
     document.getElementById("patAuthBackdrop").classList.remove("open");
   }
@@ -939,8 +845,7 @@
       if (seq === authTempFirst) {
         savedPattern = seq; localStorage.setItem("hkwb_saved_pattern", seq);
         status.textContent = `${t("patAuthRegOk")} (${seq})`;
-        const cb = pendingApprovalCallback;
-        setTimeout(() => { document.getElementById("patAuthBackdrop").classList.remove("open"); pendingApprovalCallback = null; authStroke = []; updateAuthVisuals(); if (cb) cb(seq); }, 260);
+        setTimeout(() => { document.getElementById("patAuthBackdrop").classList.remove("open"); authStroke = []; updateAuthVisuals(); openSecondConfirm(seq); }, 220);
       } else {
         authRegStep = 1; authTempFirst = null; desc.textContent = t("patAuthReg1"); status.textContent = t("patMismatch");
         authStroke = []; updateAuthVisuals();
@@ -949,8 +854,7 @@
     }
     if (seq === savedPattern) {
       status.textContent = `${t("patAuthOk")} (${seq})`;
-      const cb = pendingApprovalCallback;
-      setTimeout(() => { document.getElementById("patAuthBackdrop").classList.remove("open"); pendingApprovalCallback = null; authStroke = []; updateAuthVisuals(); if (cb) cb(seq); }, 240);
+      setTimeout(() => { document.getElementById("patAuthBackdrop").classList.remove("open"); authStroke = []; updateAuthVisuals(); openSecondConfirm(seq); }, 200);
     } else {
       status.textContent = t("patAuthFail"); authStroke = []; updateAuthVisuals();
     }
@@ -976,41 +880,44 @@
     window.addEventListener("pointerup", () => { if (isAuthDrawing) { isAuthDrawing = false; evaluateAuthStroke(); } });
   }
 
-  function execOnionPopup(nodeId) {
+  function execOnionPopup(nodeId, authMeta = {}) {
     const amt = Math.max(0, parseFloat(document.getElementById("popAmt")?.value) || 0);
     const raw = (document.getElementById("popPeriod")?.value || "1y|10|2|8~12%").split("|");
     const gain = amt * (parseFloat(raw[1]) || 10) / 100;
     const isLp = nodeId === "lp";
     liveInterestVal += gain;
     document.getElementById("liveInterestView").textContent = "₩ " + liveInterestVal.toLocaleString(undefined, { minimumFractionDigits: 4, maximumFractionDigits: 4 });
-    const out = isLp
-      ? { [t("keyMod")]: nodeId, [t("keyName")]: nodeTitle(nodeId), [t("keyAuth")]: "PASS", pair: "1:1", assetA: `${amt} ${popupMethod}`, assetB: `${amt} HKWB`, estYield: `${gain} ${popupMethod}`, [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString() }
-      : { [t("keyMod")]: nodeId, [t("keyName")]: nodeTitle(nodeId), [t("keyAuth")]: "PASS", [t("keyVal")]: amt, unit: popupMethod, estYield: `${gain} ${popupMethod}`, [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString() };
+    const out = {
+      [t("keyMod")]: nodeId, [t("keyName")]: nodeTitle(nodeId), [t("keyAuth")]: authMeta.patternSeq || "PASS",
+      [t("keyBackend")]: authMeta.backendStatus || "APPROVED_200", backendMemo: authMeta.backendMemo,
+      pair: isLp ? "1:1" : undefined, value: `${amt} ${popupMethod}`, estYield: `${gain} ${popupMethod}`,
+      [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString()
+    };
     document.getElementById("nodePopupLog").textContent = JSON.stringify(out, null, 2);
-    document.getElementById("testPiLog").innerHTML = `<strong>${nodeTitle(nodeId)}:</strong><span>✅ ${isLp ? `1:1 (${amt} ${popupMethod} + ${amt} HKWB)` : `${amt} ${popupMethod}`} (+${gain})</span>`;
+    document.getElementById("testPiLog").innerHTML = `<strong>${nodeTitle(nodeId)}:</strong><span>✅ 2단계 백엔드 승인 완료 (${amt} ${popupMethod})</span>`;
   }
 
-  function execEarlyPopup(nodeId) {
+  function execEarlyPopup(nodeId, authMeta = {}) {
     const amt = Math.max(0, parseFloat(document.getElementById("popAmt")?.value) || 0);
-    const out = { [t("keyMod")]: nodeId, [t("keyName")]: nodeTitle(nodeId), [t("keyAuth")]: "PASS", earlyFee2Pct: amt * 0.02, [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString() };
+    const out = { [t("keyMod")]: nodeId, [t("keyAuth")]: authMeta.patternSeq, [t("keyBackend")]: authMeta.backendStatus, earlyFee2Pct: amt * 0.02, [t("keyTime")]: new Date().toISOString() };
     document.getElementById("nodePopupLog").textContent = JSON.stringify(out, null, 2);
   }
 
-  function execTransferPopup(nodeId) {
+  function execTransferPopup(nodeId, authMeta = {}) {
     const to = document.getElementById("popTo")?.value.trim() || "";
     const val = document.getElementById("popVal")?.value.trim() || "";
     const memo = document.getElementById("popMemo")?.value.trim() || "";
-    const out = { [t("keyMod")]: nodeId, [t("keyName")]: nodeTitle(nodeId), [t("keyAuth")]: "PASS", [t("keyTo")]: to, [t("keyVal")]: val, [t("keyMemo")]: memo, [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString() };
+    const out = { [t("keyMod")]: nodeId, [t("keyAuth")]: authMeta.patternSeq, [t("keyBackend")]: authMeta.backendStatus, backendMemo: authMeta.backendMemo, [t("keyTo")]: to, [t("keyVal")]: val, [t("keyMemo")]: memo, [t("keyTime")]: new Date().toISOString() };
     document.getElementById("nodePopupLog").textContent = JSON.stringify(out, null, 2);
-    document.getElementById("testPiLog").innerHTML = `<strong>${nodeTitle(nodeId)}:</strong><span>✅ ${to} · ${val}</span>`;
+    document.getElementById("testPiLog").innerHTML = `<strong>${nodeTitle(nodeId)}:</strong><span>✅ 송금 2단계 승인 완료 · ${to} · ${val}</span>`;
   }
 
-  function execSimplePopup(nodeId) {
+  function execSimplePopup(nodeId, authMeta = {}) {
     const val = document.getElementById("popVal")?.value.trim() || "";
     const memo = document.getElementById("popMemo")?.value.trim() || "";
-    const out = { [t("keyMod")]: nodeId, [t("keyName")]: nodeTitle(nodeId), [t("keyAuth")]: "PASS", [t("keyVal")]: val, [t("keyMemo")]: memo, [t("keyRef")]: "ljw2358", [t("keyTime")]: new Date().toISOString() };
+    const out = { [t("keyMod")]: nodeId, [t("keyAuth")]: authMeta.patternSeq, [t("keyBackend")]: authMeta.backendStatus, backendMemo: authMeta.backendMemo, [t("keyVal")]: val, [t("keyMemo")]: memo, [t("keyTime")]: new Date().toISOString() };
     document.getElementById("nodePopupLog").textContent = JSON.stringify(out, null, 2);
-    document.getElementById("testPiLog").innerHTML = `<strong>${nodeTitle(nodeId)}:</strong><span>✅ ${val}</span>`;
+    document.getElementById("testPiLog").innerHTML = `<strong>${nodeTitle(nodeId)}:</strong><span>✅ 2단계 백엔드 승인 완료 · ${val}</span>`;
   }
 
   function openDetachedPopup() {
@@ -1094,4 +1001,3 @@
 </script>
 </body>
 </html>
-
