@@ -4,113 +4,143 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>HKWB · Web3 Digital Bank</title>
+  <script src="https://sdk.minepi.com/pi-sdk.js"></script>
   <style>
     :root {
       --bg: #070913;
       --panel: #10152b;
-      --panel-2: #161d3b;
+      --panel-2: #171f3f;
       --text: #f3f6ff;
       --muted: #9aa7cc;
       --gold: #f5c451;
       --accent: #6c63ff;
-      --line: rgba(255, 255, 255, 0.12);
+      --line: rgba(255, 255, 255, 0.14);
       --ok: #29d398;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
-      background: radial-gradient(circle at top, #182047, var(--bg) 60%);
+      background: radial-gradient(circle at top, #1b2554, var(--bg) 58%);
       color: var(--text);
       line-height: 1.5;
+      min-height: 100vh;
     }
     header {
       position: sticky;
       top: 0;
-      z-index: 30;
+      z-index: 40;
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
       align-items: center;
       justify-content: space-between;
-      padding: 14px 18px;
-      background: rgba(7, 9, 19, 0.9);
-      backdrop-filter: blur(10px);
+      padding: 14px 28px;
+      background: rgba(7, 9, 19, 0.94);
+      backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--line);
     }
-    .brand { font-weight: 800; letter-spacing: 0.04em; color: var(--gold); }
-    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .brand { font-weight: 800; color: var(--gold); font-size: 18px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
     select, button, input {
       background: var(--panel-2);
       color: var(--text);
       border: 1px solid var(--line);
       border-radius: 10px;
-      padding: 8px 12px;
+      padding: 10px 14px;
       font-size: 14px;
     }
     button { cursor: pointer; font-weight: 600; }
     button.primary { background: linear-gradient(135deg, var(--accent), #9a5cff); border: none; }
-    main { max-width: 1040px; margin: 0 auto; padding: 20px 16px 80px; display: grid; gap: 18px; }
+    main { width: 100%; max-width: none; padding: 24px 28px 90px; display: grid; gap: 22px; }
     .card {
       background: var(--panel);
       border: 1px solid var(--line);
       border-radius: 16px;
-      padding: 18px;
+      padding: 22px;
     }
-    h2 { margin: 0 0 12px; font-size: 18px; color: var(--gold); }
+    h2 { margin: 0 0 14px; font-size: 19px; color: var(--gold); }
     .grid-8 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 10px;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
     }
     .node-btn {
       text-align: left;
       display: flex;
       flex-direction: column;
-      gap: 4px;
-      padding: 14px;
+      gap: 6px;
+      padding: 16px;
       border-radius: 12px;
       background: var(--panel-2);
       border: 1px solid var(--line);
     }
     .node-btn small { color: var(--muted); }
-    .acc-item { border: 1px solid var(--line); border-radius: 12px; margin-bottom: 8px; overflow: hidden; background: var(--panel-2); }
+    .qr-pattern-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+    }
+    .acc-item {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      margin-bottom: 10px;
+      overflow: hidden;
+      background: var(--panel-2);
+    }
     .acc-head {
       width: 100%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 12px 14px;
+      padding: 13px 16px;
       background: transparent;
       border: none;
       text-align: left;
+      color: var(--text);
     }
-    .acc-body { display: none; padding: 12px 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+    .acc-body {
+      display: none;
+      padding: 14px 16px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
     .acc-item.open .acc-body { display: block; }
-    .qr-pattern-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
-    .pattern-grid { display: grid; grid-template-columns: repeat(3, 64px); gap: 10px; justify-content: center; margin: 12px 0; }
+    .pattern-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 64px);
+      gap: 10px;
+      justify-content: center;
+      margin: 12px 0;
+    }
     .dot {
       width: 64px; height: 64px; border-radius: 50%;
       background: var(--bg); border: 2px solid var(--line);
       display: grid; place-items: center; font-weight: 700;
     }
-    .dot.active { border-color: var(--gold); background: rgba(245, 196, 81, 0.2); color: var(--gold); }
+    .dot.active { border-color: var(--gold); background: rgba(245, 196, 81, 0.22); color: var(--gold); }
     .chat-log { max-height: 260px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; }
-    .msg { padding: 10px 12px; border-radius: 12px; font-size: 14px; max-width: 85%; }
+    .msg { padding: 10px 14px; border-radius: 12px; font-size: 14px; max-width: 85%; }
     .msg.bot { background: var(--panel-2); align-self: flex-start; }
     .msg.user { background: var(--accent); align-self: flex-end; }
-    .modal-backdrop {
+    .drawer-backdrop, .modal-backdrop {
       position: fixed; inset: 0; background: rgba(0, 0, 0, 0.72);
-      display: none; place-items: center; z-index: 60; padding: 16px;
+      display: none; z-index: 70;
     }
-    .modal-backdrop.open { display: grid; }
+    .drawer-backdrop.open { display: flex; justify-content: flex-end; }
+    .drawer {
+      width: min(540px, 100vw); height: 100%; overflow-y: auto;
+      background: var(--panel); border-left: 1px solid var(--gold); padding: 22px;
+    }
+    .modal-backdrop.open { display: grid; place-items: center; padding: 20px; }
     .modal {
-      width: 100%; max-width: 520px; background: var(--panel);
-      border: 1px solid var(--gold); border-radius: 16px; padding: 20px;
+      width: 100%; max-width: 560px; background: var(--panel);
+      border: 1px solid var(--gold); border-radius: 16px; padding: 22px;
     }
-    .meta { display: flex; flex-wrap: wrap; gap: 10px; font-size: 13px; color: var(--muted); }
+    .meta { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; color: var(--muted); }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; word-break: break-all; }
-    .scroll-list { max-height: 360px; overflow-y: auto; padding-right: 4px; }
+    .scroll-list { max-height: 320px; overflow-y: auto; padding-right: 4px; }
   </style>
 </head>
 <body>
@@ -120,11 +150,13 @@
       <div class="meta">
         <span>URL: https://ljw2358.github.io/HK-WEB3</span>
         <span>LP: <span class="mono">GDDXKZGAX77BE4J3DELSOXNEPR6NUBCVRJSSYY5I2Q4SJXZ5TNUUPJQC</span></span>
+        <span id="langBadge" class="mono">한국어 (ko)</span>
       </div>
     </div>
     <div class="controls">
-      <select id="langSelect" aria-label="60 Languages"></select>
-      <button class="primary" id="piPayBtn" data-i18n="piPay">Pi 결제 테스트</button>
+      <select id="langSelectTop" aria-label="60 Languages"></select>
+      <button class="primary" id="piPayBtn" type="button" data-i18n="piPay">Pi 결제 테스트</button>
+      <button id="menuBtn" type="button" onclick="openDrawer()" data-i18n="menuBtn">☰ 메뉴</button>
     </div>
   </header>
 
@@ -139,25 +171,25 @@
       <div class="qr-pattern-row">
         <div class="acc-item" id="qrAccordion">
           <button class="acc-head" type="button" onclick="toggleAcc('qrAccordion')">
-            <span>QR 지갑 &amp; 유동성풀</span>
+            <span data-i18n="qrLabel">QR 지갑 &amp; 유동성풀</span>
             <span class="sign">+</span>
           </button>
           <div class="acc-body">
             <p><strong>LP Wallet:</strong> <span class="mono">GDDXKZGAX77BE4J3DELSOXNEPR6NUBCVRJSSYY5I2Q4SJXZ5TNUUPJQC</span></p>
-            <svg id="qrSvg" width="140" height="140" viewBox="0 0 140 140" aria-label="QR Code"></svg>
+            <svg id="qrSvg" width="150" height="150" viewBox="0 0 140 140" aria-label="QR Code"></svg>
           </div>
         </div>
 
         <div class="acc-item" id="patternAccordion">
           <button class="acc-head" type="button" onclick="toggleAcc('patternAccordion')">
-            <span>패턴 잠금 (1 → 2 → 5 → 8 → 9)</span>
+            <span data-i18n="patternLabel">패턴 잠금 (1 → 2 → 5 → 8 → 9)</span>
             <span class="sign">+</span>
           </button>
           <div class="acc-body">
             <div class="pattern-grid" id="patternGrid"></div>
             <div class="controls">
-              <button type="button" onclick="resetPattern()">초기화</button>
-              <span id="patternStatus" class="meta">순서를 눌러 잠금을 해제하세요.</span>
+              <button type="button" onclick="resetPattern()" data-i18n="resetBtn">초기화</button>
+              <span id="patternStatus" class="meta" data-i18n="patternHint">순서를 눌러 잠금을 해제하세요.</span>
             </div>
           </div>
         </div>
@@ -167,85 +199,174 @@
     <section class="card">
       <h2 data-i18n="asiTitle">ASI 삐니 고객센터</h2>
       <div class="chat-log" id="chatLog">
-        <div class="msg bot">안녕하세요, 혜공 형님. ASI 삐니입니다. 8대 연동망, Pi 결제, 백서·FAQ, 규정 안내를 도와드릴게요.</div>
+        <div class="msg bot" data-i18n="asiGreeting">안녕하세요, 혜공 형님. ASI 삐니입니다. 8대 연동망, Pi 결제, 메뉴 내 백서·FAQ·규정을 바로 안내해 드릴게요.</div>
       </div>
-      <form id="chatForm" style="display:flex; gap:8px;">
-        <input id="chatInput" placeholder="질문을 입력하세요..." style="flex:1;" />
-        <button class="primary" type="submit">전송</button>
+      <form id="chatForm" style="display:flex; gap:10px;">
+        <input id="chatInput" data-i18n-placeholder="chatPlaceholder" placeholder="질문을 입력하세요..." style="flex:1;" />
+        <button class="primary" type="submit" data-i18n="sendBtn">전송</button>
       </form>
-    </section>
-
-    <section class="card">
-      <h2 data-i18n="wpTitle">백서 100선 (양파 까기 아코디언)</h2>
-      <div class="scroll-list" id="whitepaperList"></div>
-    </section>
-
-    <section class="card">
-      <h2 data-i18n="faqTitle">FAQ 20선 (양파 까기 아코디언)</h2>
-      <div class="scroll-list" id="faqList"></div>
-    </section>
-
-    <section class="card">
-      <h2 data-i18n="legalTitle">약관 · 컴플라이언스 · 디지털 자산법 (양파 까기 아코디언)</h2>
-      <div id="legalList"></div>
     </section>
   </main>
 
-  <div class="modal-backdrop" id="nodeModal" role="dialog" aria-modal="true">
+  <aside class="drawer-backdrop" id="menuDrawer" onclick="backdropDrawer(event)">
+    <div class="drawer">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <h2 style="margin:0;" data-i18n="drawerTitle">HKWB 허브 메뉴</h2>
+        <button type="button" onclick="closeDrawer()" data-i18n="closeBtn">닫기</button>
+      </div>
+
+      <div class="acc-item open" id="drawerLangAcc">
+        <button class="acc-head" type="button" onclick="toggleAcc('drawerLangAcc')">
+          <span data-i18n="langDrawerTitle">60개국어 언어 선택기</span>
+          <span class="sign">−</span>
+        </button>
+        <div class="acc-body">
+          <select id="langSelectDrawer" style="width:100%;" aria-label="60 Languages Drawer"></select>
+        </div>
+      </div>
+
+      <div class="acc-item" id="drawerWpAcc">
+        <button class="acc-head" type="button" onclick="toggleAcc('drawerWpAcc')">
+          <span data-i18n="wpTitle">백서 100선 (양파 까기)</span>
+          <span class="sign">+</span>
+        </button>
+        <div class="acc-body">
+          <div class="scroll-list" id="whitepaperList"></div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="drawerFaqAcc">
+        <button class="acc-head" type="button" onclick="toggleAcc('drawerFaqAcc')">
+          <span data-i18n="faqTitle">FAQ 20선 (양파 까기)</span>
+          <span class="sign">+</span>
+        </button>
+        <div class="acc-body">
+          <div class="scroll-list" id="faqList"></div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="drawerLegalAcc">
+        <button class="acc-head" type="button" onclick="toggleAcc('drawerLegalAcc')">
+          <span data-i18n="legalTitle">약관 · AML · KYC · MiCA · Clarity</span>
+          <span class="sign">+</span>
+        </button>
+        <div class="acc-body" id="legalList"></div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="nodeModal" role="dialog" aria-modal="true" onclick="backdropModal(event)">
     <div class="modal">
       <h2 id="modalTitle">연동망</h2>
       <p id="modalDesc" style="color:var(--muted);"></p>
-      <div class="meta" style="margin:12px 0;">
+      <div class="meta" style="margin:14px 0;">
         <span>상태: <strong style="color:var(--ok);">ACTIVE</strong></span>
         <span>기준금리 반영: <strong>HK-BANK +2.0%p</strong></span>
         <span>순이익 홀딩스 배분: <strong>30%</strong></span>
       </div>
-      <button class="primary" type="button" onclick="closeModal()">닫기</button>
+      <button class="primary" type="button" onclick="closeModal()" data-i18n="closeBtn">닫기</button>
     </div>
   </div>
 
   <script>
     const LP_WALLET = "GDDXKZGAX77BE4J3DELSOXNEPR6NUBCVRJSSYY5I2Q4SJXZ5TNUUPJQC";
-    const STORAGE_KEY = "hkwb_state_v2";
+    const STORAGE_KEY = "hkwb_state_v10";
 
-    // 60개국어 목록 (RTL 포함) + 실전 번역 사전
-    const LANGUAGES_60 = [
-      ["ko","한국어",0],["en","English",0],["zh-CN","简体中文",0],["zh-TW","繁體中文",0],["ja","日本語",0],
-      ["es","Español",0],["fr","Français",0],["de","Deutsch",0],["ru","Русский",0],["pt","Português",0],
-      ["ar","العربية",1],["he","עברית",1],["hi","हिन्दी",0],["vi","Tiếng Việt",0],["th","ไทย",0],
-      ["id","Bahasa Indonesia",0],["ms","Bahasa Melayu",0],["tr","Türkçe",0],["it","Italiano",0],["nl","Nederlands",0],
-      ["pl","Polski",0],["uk","Українська",0],["sv","Svenska",0],["no","Norsk",0],["da","Dansk",0],
-      ["fi","Suomi",0],["cs","Čeština",0],["el","Ελληνικά",0],["hu","Magyar",0],["ro","Română",0],
-      ["fa","فارسی",1],["ur","اردو",1],["bn","বাংলা",0],["ta","தமிழ்",0],["te","తెలుగు",0],
-      ["mr","मराठी",0],["gu","ગુજરાતી",0],["kn","ಕನ್ನಡ",0],["ml","മലയാളം",0],["pa","ਪੰਜਾਬੀ",0],
-      ["sw","Kiswahili",0],["am","አማርኛ",0],["ha","Hausa",0],["yo","Yorùbá",0],["zu","isiZulu",0],
-      ["tl","Filipino",0],["km","ខ្មែរ",0],["lo","ລາວ",0],["my","မြန်မာ",0],["ne","नेपाली",0],
-      ["si","සිංහල",0],["ka","ქართული",0],["hy","Հայերեն",0],["az","Azərbaycan",0],["kk","Қазақша",0],
-      ["uz","Oʻzbek",0],["sr","Српски",0],["hr","Hrvatski",0],["bg","Български",0],["et","Eesti",0]
+    if (window.Pi && typeof window.Pi.init === "function") {
+      window.Pi.init({ version: "2.0", sandbox: false });
+    }
+
+    const LANG_ROWS_60 = [
+      ["ko","한국어",0,"Pi 결제 테스트","☰ 메뉴","8대 분산 연동망","ASI 삐니 고객센터","닫기","전송"],
+      ["en","English",0,"Pi Payment","☰ Menu","8 Networks","ASI Ppeni Support","Close","Send"],
+      ["zh-CN","简体中文",0,"Pi 支付","☰ 菜单","八大网络","ASI 삐니 客服","关闭","发送"],
+      ["zh-TW","繁體中文",0,"Pi 支付","☰ 選單","八大網路","ASI 삐니 客服","關閉","傳送"],
+      ["ja","日本語",0,"Pi決済","☰ メニュー","8大ネットワーク","ASI 삐니 サポート","閉じる","送信"],
+      ["es","Español",0,"Pago Pi","☰ Menú","8 Redes","Soporte ASI Ppeni","Cerrar","Enviar"],
+      ["fr","Français",0,"Paiement Pi","☰ Menu","8 Réseaux","Support ASI Ppeni","Fermer","Envoyer"],
+      ["de","Deutsch",0,"Pi-Zahlung","☰ Menü","8 Netzwerke","ASI Ppeni Support","Schließen","Senden"],
+      ["ru","Русский",0,"Оплата Pi","☰ Меню","8 Сетей","Поддержка ASI Ppeni","Закрыть","Отправить"],
+      ["pt","Português",0,"Pagamento Pi","☰ Menu","8 Redes","Suporte ASI Ppeni","Fechar","Enviar"],
+      ["ar","العربية",1,"دفع Pi","☰ القائمة","8 شبكات","دعم ASI Ppeni","إغلاق","إرسال"],
+      ["he","עברית",1,"תשלום Pi","☰ תפריט","8 רשתות","תמיכת ASI Ppeni","סגור","שלח"],
+      ["hi","हिन्दी",0,"Pi भुगतान","☰ मेनू","8 नेटवर्क","ASI Ppeni सहायता","बंद करें","भेजें"],
+      ["vi","Tiếng Việt",0,"Thanh toán Pi","☰ Menu","8 Mạng lưới","Hỗ trợ ASI Ppeni","Đóng","Gửi"],
+      ["th","ไทย",0,"ชำระเงิน Pi","☰ เมนู","8 เครือข่าย","ฝ่ายสนับสนุน ASI Ppeni","ปิด","ส่ง"],
+      ["id","Bahasa Indonesia",0,"Bayar Pi","☰ Menu","8 Jaringan","Dukungan ASI Ppeni","Tutup","Kirim"],
+      ["ms","Bahasa Melayu",0,"Bayar Pi","☰ Menu","8 Rangkaian","Sokongan ASI Ppeni","Tutup","Hantar"],
+      ["tr","Türkçe",0,"Pi Ödeme","☰ Menü","8 Ağ","ASI Ppeni Destek","Kapat","Gönder"],
+      ["it","Italiano",0,"Pagamento Pi","☰ Menu","8 Reti","Supporto ASI Ppeni","Chiudi","Invia"],
+      ["nl","Nederlands",0,"Pi-betaling","☰ Menu","8 Netwerken","ASI Ppeni Support","Sluiten","Versturen"],
+      ["pl","Polski",0,"Płatność Pi","☰ Menu","8 Sieci","Wsparcie ASI Ppeni","Zamknij","Wyślij"],
+      ["uk","Українська",0,"Оплата Pi","☰ Меню","8 Мереж","Підтримка ASI Ppeni","Закрити","Надіслати"],
+      ["sv","Svenska",0,"Pi-betalning","☰ Meny","8 Nätverk","ASI Ppeni Support","Stäng","Skicka"],
+      ["no","Norsk",0,"Pi-betaling","☰ Meny","8 Nettverk","ASI Ppeni Support","Lukk","Send"],
+      ["da","Dansk",0,"Pi-betaling","☰ Menu","8 Netværk","ASI Ppeni Support","Luk","Send"],
+      ["fi","Suomi",0,"Pi-maksu","☰ Valikko","8 Verkkoa","ASI Ppeni Tuki","Sulje","Lähetä"],
+      ["cs","Čeština",0,"Platba Pi","☰ Menu","8 Sítí","Podpora ASI Ppeni","Zavřít","Odeslat"],
+      ["el","Ελληνικά",0,"Πληρωμή Pi","☰ Μενού","8 Δίκτυα","Υποστήριξη ASI Ppeni","Κλείσιμο","Αποστολή"],
+      ["hu","Magyar",0,"Pi-fizetés","☰ Menü","8 Hálózat","ASI Ppeni Támogatás","Bezárás","Küldés"],
+      ["ro","Română",0,"Plată Pi","☰ Meniu","8 Rețele","Suport ASI Ppeni","Închide","Trimite"],
+      ["fa","فارسی",1,"پرداخت Pi","☰ منو","۸ شبکه","پشتیبانی ASI Ppeni","بستن","ارسال"],
+      ["ur","اردو",1,"Pi ادائیگی","☰ مینو","8 نیٹ ورکس","ASI Ppeni سپورٹ","بند کریں","بھیجیں"],
+      ["bn","বাংলা",0,"Pi পেমেন্ট","☰ মেনু","৮ নেটওয়ার্ক","ASI Ppeni সহায়তা","বন্ধ করুন","পাঠান"],
+      ["ta","தமிழ்",0,"Pi கட்டணம்","☰ மெனு","8 நெட்வொர்க்","ASI Ppeni உதவி","மூடு","அனுப்பு"],
+      ["te","తెలుగు",0,"Pi చెల్లింపు","☰ మెనూ","8 నెట్ వర్క్ లు","ASI Ppeni మద్దతు","మూసివేయండి","పంపు"],
+      ["mr","मराठी",0,"Pi पेमेंट","☰ मेनू","8 नेटवर्क","ASI Ppeni सपोर्ट","बंद करा","पाठवा"],
+      ["gu","ગુજરાતી",0,"Pi ચુકવણી","☰ મેનૂ","8 નેટવર્ક","ASI Ppeni સપોર્ટ","બંધ કરો","મોકલો"],
+      ["kn","ಕನ್ನಡ",0,"Pi ಪಾವತಿ","☰ ಮೆನು","8 ನೆಟ್ ವರ್ಕ್ ಗಳು","ASI Ppeni ಬೆಂಬಲ","ಮುಚ್ಚಿ","ಕಳುಹಿಸಿ"],
+      ["ml","മലയാളം",0,"Pi പേയ്മെന്റ്","☰ മെനു","8 ശൃംഖലകൾ","ASI Ppeni സഹായം","അടയ്ക്കുക","അയയ്ക്കുക"],
+      ["pa","ਪੰਜਾਬੀ",0,"Pi ਭੁਗਤਾਨ","☰ ਮੀਨੂ","8 ਨੈੱਟਵਰਕ","ASI Ppeni ਸਹਾਇਤਾ","ਬੰਦ ਕਰੋ","ਭੇਜੋ"],
+      ["sw","Kiswahili",0,"Malipo ya Pi","☰ Menyu","8 Mitandao","Msaada wa ASI Ppeni","Funga","Tuma"],
+      ["am","አማርኛ",0,"Pi ክፍያ","☰ ሜኑ","8 ኔትወርኮች","ASI Ppeni ድጋፍ","ዝጋ","ላክ"],
+      ["ha","Hausa",0,"Biyan Pi","☰ Menu","8 Cibiyoyi","Tallafin ASI Ppeni","Rufe","Aika"],
+      ["yo","Yorùbá",0,"Ìsanwó Pi","☰ Akojọ","8 Nẹ́tíwọ̀ọ̀kì","Ìrànlọ́wọ́ ASI Ppeni","Tì","Fi ránṣẹ́"],
+      ["zu","isiZulu",0,"Inkokhelo ye-Pi","☰ Imenyu","8 Amanethiwekhi","Ukwesekwa kwe-ASI Ppeni","Vala","Thumela"],
+      ["tl","Filipino",0,"Bayad sa Pi","☰ Menu","8 Network","Suporta ng ASI Ppeni","Isara","Ipadala"],
+      ["km","ខ្មែរ",0,"ទូទាត់ Pi","☰ ម៉ឺនុយ","បណ្ដាញ ៨","ជំនួយ ASI Ppeni","បិទ","ផ្ញើ"],
+      ["lo","ລາວ",0,"ຈ່າຍ Pi","☰ ເມນູ","8 ເຄືອຂ່າຍ","ຊ່ວຍເຫຼືອ ASI Ppeni","ປິດ","ສົ່ງ"],
+      ["my","မြန်မာ",0,"Pi ပေးချေမှု","☰ မီနူး","8 ကွန်ရက်","ASI Ppeni ပံ့ပိုးမှု","ပိတ်ရန်","ပို့ရန်"],
+      ["ne","नेपाली",0,"Pi भुक्तानी","☰ मेनु","8 सञ्जाल","ASI Ppeni सहयोग","बन्द गर्नुहोस्","पठाउनुहोस्"],
+      ["si","සිංහල",0,"Pi ගෙවීම","☰ මෙනුව","8 ජාල","ASI Ppeni සහාය","වසන්න","යවන්න"],
+      ["ka","ქართული",0,"Pi გადახდა","☰ მენიუ","8 ქსელი","ASI Ppeni მხარდაჭერა","დახურვა","გაგზავნა"],
+      ["hy","Հայերեն",0,"Pi վճարում","☰ Մենյու","8 ցանց","ASI Ppeni աջակցություն","Փակել","Ուղարկել"],
+      ["az","Azərbaycan",0,"Pi ödəniş","☰ Menyu","8 Şəbəkə","ASI Ppeni Dəstək","Bağla","Göndər"],
+      ["kk","Қазақша",0,"Pi төлем","☰ Мәзір","8 Желі","ASI Ppeni Қолдау","Жабу","Жіберу"],
+      ["uz","Oʻzbek",0,"Pi toʻlov","☰ Menyu","8 Tarmoq","ASI Ppeni Yordam","Yopish","Yuborish"],
+      ["sr","Српски",0,"Pi плаћање","☰ Мени","8 Мрежа","ASI Ppeni подршка","Затвори","Пошаљи"],
+      ["hr","Hrvatski",0,"Pi plaćanje","☰ Izbornik","8 Mreža","ASI Ppeni podrška","Zatvori","Pošalji"],
+      ["bg","Български",0,"Pi плащане","☰ Меню","8 Мрежи","ASI Ppeni поддръжка","Затвори","Изпрати"],
+      ["et","Eesti",0,"Pi makse","☰ Menüü","8 Võrku","ASI Ppeni tugi","Sulge","Saada"]
     ];
 
-    const I18N_BASE = {
-      ko: {
-        brand: "HKWB · Web3 Digital Bank",
-        piPay: "Pi 결제 테스트",
-        netTitle: "8대 분산 연동망 (팝업 8개)",
-        qrPatternTitle: "QR 코드 & 패턴 잠금 (양파 까기 아코디언)",
-        asiTitle: "ASI 삐니 고객센터",
-        wpTitle: "백서 100선 (양파 까기 아코디언)",
-        faqTitle: "FAQ 20선 (양파 까기 아코디언)",
-        legalTitle: "약관 · 컴플라이언스 · 디지털 자산법 (양파 까기 아코디언)"
-      },
-      en: {
-        brand: "HKWB · Web3 Digital Bank",
-        piPay: "Pi Payment Test",
-        netTitle: "8 Distributed Networks (8 Popups)",
-        qrPatternTitle: "QR Code & Pattern Lock (Onion Accordion)",
-        asiTitle: "ASI Ppeni Support",
-        wpTitle: "Whitepaper Top 100 (Accordion)",
-        faqTitle: "FAQ Top 20 (Accordion)",
-        legalTitle: "Terms, Compliance & Digital Asset Laws"
-      }
-    };
+    const I18N_60 = Object.fromEntries(
+      LANG_ROWS_60.map(([code, native, rtl, piPay, menuBtn, netTitle, asiTitle, closeBtn, sendBtn]) => [
+        code,
+        {
+          native,
+          rtl,
+          brand: "HKWB · Web3 Digital Bank",
+          piPay,
+          menuBtn,
+          netTitle,
+          qrPatternTitle: "QR · Pattern Lock",
+          qrLabel: "QR Wallet & LP",
+          patternLabel: "Pattern Lock (1 → 2 → 5 → 8 → 9)",
+          resetBtn: "Reset",
+          patternHint: "1 → 2 → 5 → 8 → 9",
+          asiTitle,
+          asiGreeting: "ASI Ppeni · HKWB Ready",
+          chatPlaceholder: "...",
+          sendBtn,
+          drawerTitle: "HKWB Hub",
+          langDrawerTitle: "60 Languages",
+          wpTitle: "Whitepaper 100",
+          faqTitle: "FAQ 20",
+          legalTitle: "Terms · AML · KYC · MiCA · Clarity",
+          closeBtn
+        }
+      ])
+    );
 
     const NETWORKS_8 = [
       ["N01", "지갑 연동망", "Pi Wallet 및 Web3 지갑 서명·세션 동기화"],
@@ -268,25 +389,43 @@
     ];
 
     function initLangs() {
-      const sel = document.getElementById("langSelect");
-      sel.innerHTML = LANGUAGES_60.map(([code, name]) => `<option value="${code}">${name} (${code})</option>`).join("");
+      const topSel = document.getElementById("langSelectTop");
+      const drawerSel = document.getElementById("langSelectDrawer");
+      const opts = LANG_ROWS_60.map(([code, name]) => `<option value="${code}">${name} (${code})</option>`).join("");
+      topSel.innerHTML = opts;
+      drawerSel.innerHTML = opts;
       const saved = loadState().lang || "ko";
-      sel.value = saved;
-      applyLang(saved);
-      sel.addEventListener("change", () => {
-        applyLang(sel.value);
-        saveState({ lang: sel.value });
-      });
+      const validCode = I18N_60[saved] ? saved : "ko";
+      syncLangSelects(validCode);
+      applyLang(validCode);
+      topSel.addEventListener("change", () => onLangChange(topSel.value));
+      drawerSel.addEventListener("change", () => onLangChange(drawerSel.value));
+    }
+
+    function syncLangSelects(code) {
+      document.getElementById("langSelectTop").value = code;
+      document.getElementById("langSelectDrawer").value = code;
+    }
+
+    function onLangChange(code) {
+      const nextCode = I18N_60[code] ? code : "ko";
+      syncLangSelects(nextCode);
+      applyLang(nextCode);
+      saveState({ lang: nextCode });
     }
 
     function applyLang(code) {
-      const meta = LANGUAGES_60.find(([c]) => c === code) || LANGUAGES_60[0];
+      const dict = I18N_60[code] || I18N_60.ko;
       document.documentElement.lang = code;
-      document.documentElement.dir = meta[2] ? "rtl" : "ltr";
-      const dict = I18N_BASE[code] || I18N_BASE.en;
+      document.documentElement.dir = dict.rtl ? "rtl" : "ltr";
+      document.getElementById("langBadge").textContent = `${dict.native} (${code})`;
       document.querySelectorAll("[data-i18n]").forEach((el) => {
         const key = el.getAttribute("data-i18n");
         if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-placeholder");
+        if (dict[key]) el.setAttribute("placeholder", dict[key]);
       });
     }
 
@@ -307,18 +446,19 @@
       document.getElementById("nodeModal").classList.add("open");
     }
 
-    function closeModal() {
-      document.getElementById("nodeModal").classList.remove("open");
-    }
+    function closeModal() { document.getElementById("nodeModal").classList.remove("open"); }
+    function backdropModal(e) { if (e.target.id === "nodeModal") closeModal(); }
+    function openDrawer() { document.getElementById("menuDrawer").classList.add("open"); }
+    function closeDrawer() { document.getElementById("menuDrawer").classList.remove("open"); }
+    function backdropDrawer(e) { if (e.target.id === "menuDrawer") closeDrawer(); }
 
     function toggleAcc(id) {
       const el = document.getElementById(id);
       el.classList.toggle("open");
-      const sign = el.querySelector(".sign");
+      const sign = el.querySelector(":scope > .acc-head .sign");
       if (sign) sign.textContent = el.classList.contains("open") ? "−" : "+";
     }
 
-    // QR 라인 드로잉 (외부 라이브러리 없이 결정적 매트릭스 생성)
     function initQR() {
       const svg = document.getElementById("qrSvg");
       const size = 21;
@@ -336,7 +476,6 @@
       svg.innerHTML = `<rect width="140" height="140" rx="8" fill="#070913"/>${rects}`;
     }
 
-    // 패턴 잠금 (1 -> 2 -> 5 -> 8 -> 9)
     const TARGET_PATTERN = [1, 2, 5, 8, 9];
     let currentPattern = [];
     function initPattern() {
@@ -364,7 +503,6 @@
       document.getElementById("patternStatus").textContent = "순서를 눌러 잠금을 해제하세요.";
     }
 
-    // 백서 100선 & FAQ 20선 & 법령 아코디언
     function initAccordions() {
       const wp = document.getElementById("whitepaperList");
       wp.innerHTML = Array.from({ length: 100 }, (_, i) => {
@@ -373,10 +511,10 @@
         return `
           <div class="acc-item" id="${id}">
             <button class="acc-head" type="button" onclick="toggleAcc('${id}')">
-              <span>백서 ${n}선 · HKWB 아키텍처 항목 #${n}</span>
+              <span>백서 ${n}선 · HKWB 항목 #${n}</span>
               <span class="sign">+</span>
             </button>
-            <div class="acc-body">항목 ${n}: LP 지갑(${LP_WALLET.slice(0, 8)}...) 검증, 순이익 30% 홀딩스 배분 및 다중 서명 거버넌스 명세.</div>
+            <div class="acc-body">LP 지갑(${LP_WALLET.slice(0, 8)}...) 검증, 순이익 30% 홀딩스 배분 및 다중 서명 거버넌스 명세 #${n}.</div>
           </div>
         `;
       }).join("");
@@ -388,10 +526,10 @@
         return `
           <div class="acc-item" id="${id}">
             <button class="acc-head" type="button" onclick="toggleAcc('${id}')">
-              <span>FAQ ${n}선 · 자주 묻는 질문 #${n}</span>
+              <span>FAQ ${n}선 · 질문 #${n}</span>
               <span class="sign">+</span>
             </button>
-            <div class="acc-body">답변 ${n}: Pi SDK 인증·결제 완료 후 서버 approve/complete 엔드포인트로 원장 반영을 확정합니다.</div>
+            <div class="acc-body">Pi SDK 인증·결제 완료 후 서버 approve/complete 엔드포인트로 원장 반영을 확정합니다 (#${n}).</div>
           </div>
         `;
       }).join("");
@@ -411,7 +549,6 @@
       }).join("");
     }
 
-    // ASI 삐니 고객센터
     document.getElementById("chatForm").addEventListener("submit", (e) => {
       e.preventDefault();
       const input = document.getElementById("chatInput");
@@ -419,27 +556,54 @@
       if (!text) return;
       const log = document.getElementById("chatLog");
       log.innerHTML += `<div class="msg user">${escapeHtml(text)}</div>`;
-      log.innerHTML += `<div class="msg bot">ASI 삐니 응답: "${escapeHtml(text)}" 관련 항목은 상단 8대 연동망 및 하단 아코디언에서 바로 확인하실 수 있습니다.</div>`;
+      log.innerHTML += `<div class="msg bot">ASI 삐니 응답: "${escapeHtml(text)}" 관련 항목은 상단 8대 연동망과 우측 메뉴 아코디언에서 바로 확인하실 수 있습니다.</div>`;
       log.scrollTop = log.scrollHeight;
       input.value = "";
     });
 
-    // Pi SDK 결제 훅 (서버 approve / complete 연동 자리)
     document.getElementById("piPayBtn").addEventListener("click", async () => {
       const log = document.getElementById("chatLog");
-      if (!window.Pi || typeof window.Pi.createPayment !== "function") {
-        log.innerHTML += `<div class="msg bot">Pi Browser 외부 환경입니다. 배포 후 /api/pi/approve 및 /api/pi/complete 서버 핸들러를 연결하세요.</div>`;
+      if (!window.Pi || typeof window.Pi.createPayment !== "function" || typeof window.Pi.authenticate !== "function") {
+        log.innerHTML += `<div class="msg bot">Pi SDK가 로드되지 않았거나 Pi Browser 외부 환경입니다.</div>`;
         return;
       }
-      window.Pi.createPayment(
-        { amount: 1, memo: "HKWB LP Verification", metadata: { lpWallet: LP_WALLET } },
-        {
-          onReadyForServerApproval: (paymentId) => fetch("/api/pi/approve", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ paymentId }) }),
-          onReadyForServerCompletion: (paymentId, txid) => fetch("/api/pi/complete", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ paymentId, txid }) }),
-          onCancel: () => {},
-          onError: (err) => console.error(err)
-        }
-      );
+
+      const onIncompletePaymentFound = (payment) => {
+        return fetch("/api/pi/complete", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ paymentId: payment.identifier, txid: payment.transaction?.txid || "" })
+        });
+      };
+
+      try {
+        await window.Pi.authenticate(["username", "payments"], onIncompletePaymentFound);
+        window.Pi.createPayment(
+          { amount: 1, memo: "HKWB LP Verification", metadata: { lpWallet: LP_WALLET } },
+          {
+            onReadyForServerApproval: (paymentId) => fetch("/api/pi/approve", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ paymentId })
+            }),
+            onReadyForServerCompletion: (paymentId, txid) => fetch("/api/pi/complete", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ paymentId, txid })
+            }),
+            onCancel: () => {
+              log.innerHTML += `<div class="msg bot">Pi 결제가 취소되었습니다.</div>`;
+            },
+            onError: (err) => {
+              console.error(err);
+              log.innerHTML += `<div class="msg bot">Pi 결제 중 오류가 발생했습니다.</div>`;
+            }
+          }
+        );
+      } catch (err) {
+        console.error(err);
+        log.innerHTML += `<div class="msg bot">Pi 인증에 실패했습니다.</div>`;
+      }
     });
 
     function loadState() {
@@ -460,3 +624,4 @@
   </script>
 </body>
 </html>
+
