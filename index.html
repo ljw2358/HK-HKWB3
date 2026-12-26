@@ -12,7 +12,7 @@
     --card-bg: rgba(18, 24, 56, 0.92); --card-soft: rgba(29, 24, 68, 0.86);
     --line-gold: rgba(255, 212, 94, 0.36); --line-soft: rgba(255, 255, 255, 0.12);
     --gold: #ffd45e; --gold-deep: #f59e0b; --cyan: #5eead4; --green: #34d399;
-    --purple-btn: #7c3aed; --blue-btn: #2563eb; --emerald-btn: #059669;
+    --blue-btn: #2563eb;
     --text: #f8fafc; --sub: #cbd5e1; --muted: #94a3b8;
     --r-lg: 18px; --r-md: 12px; --r-sm: 8px;
   }
@@ -23,7 +23,7 @@
     color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Malgun Gothic", sans-serif;
     line-height: 1.5; overflow-x: hidden;
   }
-  .wrap { max-width: 1140px; margin: 0 auto; padding: 12px 14px 128px 14px; }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 12px 14px 112px 14px; }
   .wrap.zoomed { zoom: 1.12; }
   .topbar {
     position: sticky; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 10px;
@@ -152,15 +152,13 @@
 
   .eco-bar {
     position: fixed !important; left: 0 !important; right: 0 !important; bottom: 0 !important;
-    z-index: 2147483647 !important; display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    gap: 8px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom, 0px)) 10px;
+    z-index: 2147483647 !important; display: grid !important; grid-template-columns: 1fr !important;
+    gap: 8px; padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px)) 12px;
     background: rgba(6, 10, 24, 0.98) !important; backdrop-filter: blur(12px);
     border-top: 1px solid var(--line-gold); visibility: visible !important; opacity: 1 !important;
   }
-  .eco-btn { padding: 11px 6px; border-radius: 12px; text-decoration: none; color: #ffffff; font-size: 12px; font-weight: 900; text-align: center; display: flex; align-items: center; justify-content: center; }
+  .eco-btn { padding: 12px 10px; border-radius: 12px; text-decoration: none; color: #ffffff; font-size: 13px; font-weight: 900; text-align: center; display: flex; align-items: center; justify-content: center; }
   .eco-btn.hkwb { background: var(--blue-btn); }
-  .eco-btn.bank { background: var(--emerald-btn); }
-  .eco-btn.nexus { background: var(--purple-btn); }
 
   .node-popup-backdrop {
     position: fixed; inset: 0; z-index: 120; background: rgba(2, 6, 18, 0.78); backdrop-filter: blur(5px);
@@ -199,19 +197,19 @@
 
   <div class="acc-layer-1">
     <button class="acc-btn-1" onclick="toggleAcc('accRates')">
-      <span data-i18n="menuRatesTitle">1. 기간별 예치 이율표 (HK-BANK 기본 · HKWB +2% · 중도 2%)</span><span>▼</span>
+      <span data-i18n="menuRatesTitle">1. 기간별 예치 이율표 (기준 +2% · 중도 2%)</span><span>▼</span>
     </button>
     <div class="acc-body-1 open" id="accRates">
       <div class="acc-layer-2">
         <button class="acc-btn-2" onclick="toggleAcc('subRateTable')">
-          <span data-i18n="subRateTableBtn">기간별 금리 비교표 (HK-BANK 기본 구상 vs HKWB +2% 상향)</span><span>▼</span>
+          <span data-i18n="subRateTableBtn">기간별 금리 비교표 (기준 vs HKWB +2% 상향)</span><span>▼</span>
         </button>
         <div class="acc-body-2 open" id="subRateTable">
-          <p data-i18n="rateDesc">HK-BANK 기본 이율 대비 HKWB +2% 상향, 중도 해지 2% 적용.</p>
+          <p data-i18n="rateDesc">기준 이율 대비 HKWB +2% 상향, 중도 해지 2% 적용.</p>
           <table>
             <thead>
               <tr>
-                <th data-i18n="thPeriod">기간</th><th data-i18n="thBank">HK-BANK</th>
+                <th data-i18n="thPeriod">기간</th><th data-i18n="thBase">기준</th>
                 <th data-i18n="thHkwb">HKWB +2%</th><th data-i18n="thEarly">중도</th>
               </tr>
             </thead>
@@ -368,7 +366,7 @@
             <rect x="8" y="8" width="26" height="26" fill="#091026"/><rect x="13" y="13" width="16" height="16" fill="#fff"/><rect x="17" y="17" width="8" height="8" fill="#091026"/>
             <rect x="66" y="8" width="26" height="26" fill="#091026"/><rect x="71" y="13" width="16" height="16" fill="#fff"/><rect x="75" y="17" width="8" height="8" fill="#091026"/>
             <rect x="8" y="66" width="26" height="26" fill="#091026"/><rect x="13" y="71" width="16" height="16" fill="#fff"/><rect x="17" y="75" width="8" height="8" fill="#091026"/>
-            <rect x="44" y="14" width="12" height="12" fill="#091026"/><rect x="44" y="44" width="12" height="12" fill="#7c3aed"/>
+            <rect x="44" y="14" width="12" height="12" fill="#091026"/><rect x="44" y="44" width="12" height="12" fill="#2563eb"/>
           </svg>
           <div style="font-size:11px; color:var(--sub); margin-top:8px;">support@hkwb.world</div>
         </div>
@@ -450,10 +448,8 @@
   </div>
 </div>
 
-<nav class="eco-bar" aria-label="생태계 바로가기">
+<nav class="eco-bar" aria-label="HKWB 바로가기">
   <a href="https://hkwb.world" target="_blank" rel="noopener noreferrer" class="eco-btn hkwb">HKWB</a>
-  <a href="https://ljw2358.github.io/HK-BANK" target="_blank" rel="noopener noreferrer" class="eco-btn bank">HK-BANK</a>
-  <a href="https://ljw2358.github.io/HK-NEXUS" target="_blank" rel="noopener noreferrer" class="eco-btn nexus">HK-NEXUS</a>
 </nav>
 
 <script>
@@ -515,12 +511,12 @@
     patAuthRegOk: "✅ 패턴 등록 및 1단계 인증 완료",
     patAuthFail: "❌ 등록된 패턴과 일치하지 않습니다.", patAuthShort: "최소 3개 이상의 점을 연결하세요.",
     resetLineBtn: "선 초기화", resetAllBtn: "전체 재설정", newWinBtn: "↗ 새 팝업창", cancelBtn: "취소", closeBtn: "닫기",
-    menuHeaderTitle: "HKWB 양파 아코디언 메뉴", menuRatesTitle: "1. 기간별 예치 이율표 (HK-BANK 기본 · HKWB +2% · 중도 2%)",
+    menuHeaderTitle: "HKWB 양파 아코디언 메뉴", menuRatesTitle: "1. 기간별 예치 이율표 (기준 +2% · 중도 2%)",
     menuSecurityTitle: "2. QR 코드 & 패턴 잠금 (양파 아코디언)",
     menuSupportTitle: "6. ASI 삐니 고객센터 · 유튜브 · 틱톡 · 메일",
-    subRateTableBtn: "기간별 금리 비교표 (HK-BANK 기본 구상 vs HKWB +2% 상향)",
-    rateDesc: "HK-BANK 기본 이율 대비 HKWB +2% 상향, 중도 해지 2% 적용.",
-    thPeriod: "기간", thBank: "HK-BANK", thHkwb: "HKWB +2%", thEarly: "중도",
+    subRateTableBtn: "기간별 금리 비교표 (기준 vs HKWB +2% 상향)",
+    rateDesc: "기준 이율 대비 HKWB +2% 상향, 중도 해지 2% 적용.",
+    thPeriod: "기간", thBase: "기준", thHkwb: "HKWB +2%", thEarly: "중도",
     p6m: "6개월", p1y: "1년", p2y: "2년", p3y: "3년", p5y: "5년",
     menuWpTitle: "3. 백서 100선 (10개 챕터 · 100개 고유 조항)",
     menuFaqTitle: "4. FAQ 20선",
@@ -542,29 +538,34 @@
     popupSuffix: "전용 팝업창"
   };
 
-  const BASE_EN = {
-    ...BASE_KO,
-    pageTitle: "HKWB · Digital Finance Hub",
-    heroTitle: "Next-Generation Digital Finance Where Humanity & Tech Coexist",
-    dashTitle: "Personal Asset Dashboard", zoomBtn: "Zoom",
-    netTitle: "Distributed Network (8 Modules · Pattern + 2nd Approval)",
-    sendBtn: "Send", cancelBtn: "Cancel", closeBtn: "Close"
+  const NATIVE_PRESETS = {
+    "en": { heroTitle: "Next-Generation Digital Finance Where Humanity & Tech Coexist", dashTitle: "Personal Asset Dashboard", zoomBtn: "Zoom", netTitle: "Distributed Network (8 Modules · Pattern + 2nd Approval)", sendBtn: "Send", cancelBtn: "Cancel", closeBtn: "Close" },
+    "zh-CN": { heroTitle: "人类与技术共存的下一代数字金融 · 餐厅与支付", dashTitle: "个人资产仪表盘", netTitle: "分布式联动网 (8大模块 · 图案 + 二次确认)" },
+    "zh-TW": { heroTitle: "人類與技術共存的下一代數位金融 · 餐廳與支付", dashTitle: "個人資產儀表板", netTitle: "分散式聯動網 (8大模組 · 圖形 + 二次確認)" },
+    "ja": { heroTitle: "人類と技術が共存する次世代デジタル金融 · 飲食店決済", dashTitle: "個人資産ダッシュボード", netTitle: "分散連動網 (8モジュール · パターン + 二次確認)" },
+    "vi": { heroTitle: "Tài chính số thế hệ mới · Hỗ trợ nhà hàng & thanh toán", dashTitle: "Bảng điều khiển tài sản", netTitle: "Mạng lưới phân tán (8 mô-đun)" },
+    "th": { heroTitle: "การเงินดิจิทัลยุคใหม่ · รองรับร้านอาหารและการชำระเงิน", dashTitle: "แดชบอร์ดสินทรัพย์", netTitle: "เครือข่ายกระจายศูนย์ (8 โมดูล)" },
+    "id": { heroTitle: "Keuangan Digital Generasi Baru · Restoran & Pembayaran", dashTitle: "Dasbor Aset", netTitle: "Jaringan Terdistribusi (8 Modul)" },
+    "ar": { heroTitle: "التمويل الرقمي للجيل القادم · المطاعم والدفع", dashTitle: "لوحة الأصول الشخصية", netTitle: "الشبكة الموزعة (8 وحدات)" },
+    "he": { heroTitle: "פיננסים דיגיטליים מהדור הבא · מסעדות ותשלומים", dashTitle: "לוח נכסים אישי", netTitle: "רשת מבוזרת (8 מודולים)" },
+    "fa": { heroTitle: "نسل جدید مالی دیجیتال · رستوران و پرداخت", dashTitle: "داشبورد دارایی شخصی", netTitle: "شبکه توزیع شده (8 ماژول)" },
+    "ur": { heroTitle: "اگلی نسل کی ڈیجیٹل فنانس · ریستوران اور ادائیگی", dashTitle: "ذاتی اثاثہ ڈیش بورڈ", netTitle: "تقسیم شدہ نیٹ ورک (8 ماڈیولز)" }
   };
 
   const I18N_60 = Object.fromEntries(LANGS_60.map(([code, label]) => [
     code,
-    { ...(code === "ko" ? BASE_KO : BASE_EN), _code: code, _langLabel: label }
+    { ...BASE_KO, ...(NATIVE_PRESETS[code] || {}), _code: code, _langLabel: label }
   ]));
 
   const WP_100 = [
     { title: "제1장. HKWB 비전 및 인류 공존 철학 (1~10)", items: ["인류와 기술의 공존을 최우선 가치로 삼는 탈중앙화 포용 금융 선언","금융 소외 계층 및 개발도상국 시민을 위한 무장벽 모바일 뱅킹 보급","HKWB 단일 허브 중심의 자동화 원장 및 생태계 시너지 원칙","빈곤 퇴치와 난민 지원을 목표로 하는 자본 구조","순이익의 30%를 보편적 기본소득(UBI)에 할당하는 온체인 약속","국경없는의사회·세이브더칠드런·유엔난민기구 등 인도주의 파트너십 확장","추천인 기본 코드(ljw2358) 기반의 투명하고 공정한 커뮤니티 성장 모델","중앙화 은행의 고비용 점포 구조를 제거한 Web3 자동화 원장 설계","누구나 스마트폰 하나로 24시간 365일 이용 가능한 글로벌 결제망 구축","미래 세대를 위한 지속 가능한 친환경 디지털 금융 인프라 확립"] },
-    { title: "제2장. 8대 분산 연동망 아키텍처 (11~20)", items: ["지갑연결: Pi SDK v2.0 및 외부 지갑 인증 상태 실시간 검증","송금: 수신자 주소 유효성 검사 및 2단계 승인 프로토콜","결제: 가맹점·온오프라인 주문 코드 기반 안전 결제 승인 엔진","예치: 1·2·3겹 양파 구조의 기간별 이율 계산 및 예치 실행","보상: 생태계 활동·추천 기여도에 따른 자동 보상 분배 모듈","기본소득: 본인인증 활성 계정 대상 주기적 UBI 수령 원장","LP 스테이킹: 기준 자산과 HKWB 토큰의 1:1 매칭 유동성 공급 풀","PI 수량: 메인넷·테스트넷 원장 잔고를 실시간 조회하는 모니터링 노드","모듈별 독립 엔드포인트 분리로 장애 전파를 차단하는 구조","Test-Pi 원클릭 통합 진단 기능으로 8대 연동망 가용성을 검증"] }
+    { title: "제2장. 8대 분산 연동망 아키텍처 (11~20)", items: ["지갑연결: Pi SDK v2.0 및 외부 지갑 인증 상태 실시간 검증","송금: 수신자 주소 유효성 검사 및 2단계 승인 프로토콜","결제: 음식점·가맹점·온오프라인 주문 코드 기반 안전 결제 승인 엔진","예치: 1·2·3겹 양파 구조의 기간별 이율 계산 및 예치 실행","보상: 생태계 활동·추천 기여도에 따른 자동 보상 분배 모듈","기본소득: 본인인증 활성 계정 대상 주기적 UBI 수령 원장","LP 스테이킹: 기준 자산과 HKWB 토큰의 1:1 매칭 유동성 공급 풀","PI 수량: 메인넷·테스트넷 원장 잔고를 실시간 조회하는 모니터링 노드","모듈별 독립 엔드포인트 분리로 장애 전파를 차단하는 구조","Test-Pi 원클릭 통합 진단 기능으로 8대 연동망 가용성을 검증"] }
   ];
 
   const FAQ_20 = [
     ["HKWB란 무엇인가요?", "Pi Network와 Web3 기술을 결합한 차세대 디지털 금융 허브입니다."],
     ["승인 절차는 어떻게 되나요?", "1단계 패턴 인증 후 2단계 최종 승인 확인창을 거쳐 백엔드 승인이 기록됩니다."],
-    ["송금 시에도 승인이 필요한가요?", "네, 송금 실행 시 패턴 인증과 2차 승인 확인을 모두 거칩니다."],
+    ["송금·음식점 결제 시에도 승인이 필요한가요?", "네, 송금과 결제 실행 시 패턴 인증과 2차 승인 확인을 모두 거칩니다."],
     ["예치·LP 스테이킹은 어떻게 동작하나요?", "1·2·3겹 팝업에서 수량·기간·1:1 매칭을 계산한 뒤 승인 절차를 진행합니다."],
     ["중도 해지 수수료는 얼마인가요?", "만기 전 해지 시 원금 대비 2%가 적용됩니다."]
   ];
@@ -722,9 +723,9 @@
           <button type="button" class="onion-head-btn" onclick="toggleAcc('popL3')"><span>${t("layer3")}</span><span>▼</span></button>
           <div class="onion-body open" id="popL3">
             <div class="btn-row-3">
-              <button type="button" class="btn-gold" onclick="requestPatternApproval('${nodeId}', () => execOnionPopup('${nodeId}'))">🔒 ${act}</button>
+              <button type="button" class="btn-gold" onclick="requestPatternApproval('${nodeId}', (meta) => execOnionPopup('${nodeId}', meta))">🔒 ${act}</button>
               <button type="button" class="btn-dark" onclick="closeNodePopup();scrollToBottomSec();">${t("patternBtn")}</button>
-              <button type="button" class="btn-dark" onclick="requestPatternApproval('${nodeId}', () => execEarlyPopup('${nodeId}'))">${t("earlyBtn")}</button>
+              <button type="button" class="btn-dark" onclick="requestPatternApproval('${nodeId}', (meta) => execEarlyPopup('${nodeId}', meta))">${t("earlyBtn")}</button>
             </div>
           </div>
         </div>
@@ -740,7 +741,7 @@
         <label class="field-lbl" for="popMemo">${t("lblMemo")}</label>
         <input type="text" id="popMemo" class="input-field" placeholder="ljw2358" />
         <div class="btn-row">
-          <button type="button" class="btn-gold" onclick="requestPatternApproval('${nodeId}', () => execTransferPopup('${nodeId}'))">🔒 ${act}</button>
+          <button type="button" class="btn-gold" onclick="requestPatternApproval('${nodeId}', (meta) => execTransferPopup('${nodeId}', meta))">🔒 ${act}</button>
           <button type="button" class="btn-dark" onclick="closeNodePopup()">${t("closeBtn")}</button>
         </div>
       `;
@@ -753,7 +754,7 @@
         <label class="field-lbl" for="popMemo">${t("lblMemo")}</label>
         <input type="text" id="popMemo" class="input-field" placeholder="ljw2358" />
         <div class="btn-row">
-          <button type="button" class="btn-gold" onclick="requestPatternApproval('${nodeId}', () => execSimplePopup('${nodeId}'))">🔒 ${act}</button>
+          <button type="button" class="btn-gold" onclick="requestPatternApproval('${nodeId}', (meta) => execSimplePopup('${nodeId}', meta))">🔒 ${act}</button>
           <button type="button" class="btn-dark" onclick="closeNodePopup()">${t("closeBtn")}</button>
         </div>
       `;
@@ -785,7 +786,6 @@
     }
   }
 
-  // 1단계: 패턴 인증 → 2단계: 별도 승인 확인창 오픈
   function requestPatternApproval(nodeId, callback) {
     pendingSecondConfirm = { nodeId, callback, patternSeq: null };
     authStroke = []; authRegStep = 1; authTempFirst = null;
