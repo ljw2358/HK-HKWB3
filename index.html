@@ -37,8 +37,13 @@
     cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
   }
   .brand-hk { font-size: 18px; font-weight: 900; letter-spacing: 0.04em; color: var(--gold); white-space: nowrap; }
+  .lang-wrap { display: flex; align-items: center; gap: 6px; min-width: 0; }
+  .lang-badge {
+    font-size: 11px; font-weight: 800; color: var(--gold); background: rgba(255, 212, 94, 0.14);
+    border: 1px solid var(--line-gold); border-radius: 8px; padding: 5px 7px; white-space: nowrap;
+  }
   .lang-select {
-    max-width: 255px; padding: 8px 10px; border-radius: 12px; border: 1px solid var(--line-gold);
+    max-width: 240px; padding: 8px 10px; border-radius: 12px; border: 1px solid var(--line-gold);
     background: #141b3d; color: var(--text); font-size: 12px; font-weight: 700; cursor: pointer;
   }
   .card {
@@ -275,7 +280,10 @@
       <button class="hamburger-btn" onclick="toggleDrawer(true)" aria-label="Menu">☰</button>
       <div class="brand-hk">HKWB</div>
     </div>
-    <select class="lang-select" id="langSelect" aria-label="60 Languages" onchange="setLanguage(this.value)"></select>
+    <div class="lang-wrap">
+      <span class="lang-badge" id="langCountBadge">60개국어</span>
+      <select class="lang-select" id="langSelect" aria-label="60 Languages" onchange="setLanguage(this.value)"></select>
+    </div>
   </header>
 
   <section class="card">
@@ -477,8 +485,7 @@
     testPiStatusLbl: "테스트 파이(Test-Pi) 연동망 상태:", testPiStatusMsg: "대기 중 — 최초 등록은 2회 확인, 이후 모든 승인 실행은 패턴 1회 그리기로 즉시 완료됩니다.",
     pinniTitle: "🤖 ASI 컨설팅 · 삐니",
     pinniWelcome: "삐니: 예치·LP 스테이킹은 1·2·3겹 팝업(LP 1:1 매칭), 나머지 6개 모듈은 전용 기능으로 분리되어 있으며 승인 시 최초 2회 등록 후 1회 패턴 인증으로 간편하게 실행됩니다.",
-    pinniPlaceholder: "삐니에게 문의할 내용을 입력하세요", sendBtn: "전송",
-    pinniReplyPrefix: "삐니 응답",
+    pinniPlaceholder: "삐니에게 문의할 내용을 입력하세요", sendBtn: "전송", pinniReplyPrefix: "삐니 응답",
     bottomSecTitle: "하단 보안 영역 · QR 코드 & 2단계 선 긋기 패턴 잠금",
     qrBoxTitle: "📱 HKWB QR 코드", patBoxTitle: "🔒 패턴 보안 잠금 (2단계 선 긋기)",
     patStep1: "1단계: 새 패턴을 선으로 이어 그리세요", patStep2: "2단계: 같은 패턴을 다시 그리세요",
@@ -533,8 +540,7 @@
     testPiStatusLbl: "Test-Pi Network Status:", testPiStatusMsg: "Ready — First setup requires 2 strokes; subsequent approvals take 1 stroke.",
     pinniTitle: "🤖 ASI Consulting · Pinni",
     pinniWelcome: "Pinni: Deposit & LP Staking use 3-layer onion popups (LP 1:1 matching). All approvals use 2-step initial registration, then 1-step verification.",
-    pinniPlaceholder: "Ask Pinni anything...", sendBtn: "Send",
-    pinniReplyPrefix: "Pinni",
+    pinniPlaceholder: "Ask Pinni anything...", sendBtn: "Send", pinniReplyPrefix: "Pinni",
     bottomSecTitle: "Security Zone · QR Code & 2-Step Pattern Lock",
     qrBoxTitle: "📱 HKWB QR Code", patBoxTitle: "🔒 Pattern Security Lock (2-Step)",
     patStep1: "Step 1: Draw a new pattern connecting 3+ dots", patStep2: "Step 2: Redraw the same pattern to confirm",
@@ -685,13 +691,17 @@
 
   function initLangSelect() {
     const sel = document.getElementById("langSelect");
+    if (!sel) return;
     sel.innerHTML = LANGS_60.map(([code, label]) => `<option value="${code}">${label}</option>`).join("");
-    sel.value = currentLang;
+    sel.value = I18N_60[currentLang] ? currentLang : "ko";
+    const badge = document.getElementById("langCountBadge");
+    if (badge) badge.textContent = `${LANGS_60.length}개국어`;
   }
 
   function setLanguage(lang) {
     currentLang = I18N_60[lang] ? lang : "ko";
     localStorage.setItem("hkwb_lang", currentLang);
+    initLangSelect();
     document.title = t("pageTitle");
     document.documentElement.lang = currentLang;
     document.documentElement.dir = (currentLang === "ar" || currentLang === "he" || currentLang === "fa" || currentLang === "ur") ? "rtl" : "ltr";
@@ -1084,5 +1094,4 @@
 </script>
 </body>
 </html>
-
 
